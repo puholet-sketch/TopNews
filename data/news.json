@@ -1,11 +1,10 @@
 {
-  "updatedAt": "2026-11-28T22:18:14.201Z",
-  "lastRunAt": "2026-11-28T22:18:14.201Z",
+  "updatedAt": "2026-11-29T04:19:34.629Z",
+  "lastRunAt": "2026-11-29T04:19:34.629Z",
   "totalCategories": 26,
   "fetchedNow": [
     "it",
     "ai",
-    "cybersecurity",
     "business",
     "startups",
     "science",
@@ -18,24 +17,25 @@
     "gaming",
     "entertainment",
     "sports",
-    "football-russia",
-    "skiing",
     "mma",
     "basketball",
     "politics",
     "svo",
     "security-services",
-    "law"
-  ],
-  "skippedNow": [
     "education",
     "realestate",
     "travel"
   ],
+  "skippedNow": [
+    "cybersecurity",
+    "football-russia",
+    "skiing",
+    "law"
+  ],
   "failedNow": [],
   "categories": {
     "it": {
-      "lastFetchAt": "2026-11-28T22:16:26.430Z",
+      "lastFetchAt": "2026-11-29T04:18:13.852Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -43,8 +43,20 @@
       "slug": "it",
       "articles": [
         {
-          "id": "it-0-1795896020000",
-          "title": "Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера",
+          "id": "it-0-1795923737000",
+          "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
+          "summary": "20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini. Открытые веса, лицензия Apache 2.0, 26,4 млрд пар",
+          "url": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_campaign=1113662&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/7b/b4/1b/7bb41b355d0ef2695385724e6a768b4e.jpg",
+          "publishedAt": "2026-11-29T03:42:17.000Z",
+          "source": "Хабр",
+          "categoryId": "it",
+          "categoryName": "IT и технологии",
+          "categorySlug": "it"
+        },
+        {
+          "id": "it-1-1795896020000",
+          "title": "Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера",
           "summary": "Привет! Мы делаем «Сферу» — язык программирования, в котором пишется на русском языке всё: ключевые слова, типы, стандартная библиотека и сообщения об ошибках. Компилятор написан на Rust и собирает программы в настоящий ",
           "url": "https://habr.com/ru/articles/1113624/?utm_campaign=1113624&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/48/93/90/489390f7077716efea06983d2d0f8174.png",
@@ -55,7 +67,7 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-1-1795876433000",
+          "id": "it-2-1795876433000",
           "title": "После хайпа ИИ‑агенты оставят рутину коду",
           "summary": "Хайп вокруг «ИИ-трансформации» схлопнется, когда бизнес перестанет платить за слова. Качество моделей тут ни при чём. Останется конкретный процесс с болью и метрикой, а слово «ИИ» в его описании станет необязательным. В ",
           "url": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
@@ -67,8 +79,8 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-2-1795874166000",
-          "title": "Пересел с Claude Code на Antigravity, мои впечатления через неделю использования",
+          "id": "it-3-1795874166000",
+          "title": "Пересел с Claude Code на Antigravity, мои впечатления через неделю использования",
           "summary": "Неделю назад я целиком переехал с Claude Code и Opus 5.5 на Google Antigravity и Gemini 4 Neon за $200. Первые два дня я был в шаге от того, чтобы плюнуть и вернуться к Anthropic: агент намертво зависал и рвал запись фай",
           "url": "https://habr.com/ru/articles/1113558/?utm_campaign=1113558&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/a9/2d/32/a92d322dbed0437e95f60ea17b0b5c71.jpg",
@@ -79,7 +91,7 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-3-1795871128000",
+          "id": "it-4-1795871128000",
           "title": "[Перевод] 64 PR до обеда: как ИИ‑агенты ускорили разработку, а я стал узким местом",
           "summary": "64 пулл-реквеста за два часа — впечатляющий результат работы ИИ‑агентов. Но чем быстрее агенты пишут и объединяют код, тем острее становится вопрос контроля качества: как убедиться, что изменения действительно готовы к р",
           "url": "https://habr.com/ru/companies/otus/articles/1108096/?utm_campaign=1108096&utm_source=habrahabr&utm_medium=rss",
@@ -89,23 +101,11 @@
           "categoryId": "it",
           "categoryName": "IT и технологии",
           "categorySlug": "it"
-        },
-        {
-          "id": "it-4-1795861018000",
-          "title": "Если. История одного условия на языке Rust",
-          "summary": "Что общего между условной конструкцией в Rust, человеческим выбором и временем? Начнём с установки компилятора, познакомимся с булевой логикой, напишем первые программы и постепенно попробуем разобраться, почему человече",
-          "url": "https://habr.com/ru/articles/1113510/?utm_campaign=1113510&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habr.com/share/publication/1113510/53b8e9d2e3a7440eef117378696662d4/",
-          "publishedAt": "2026-11-28T10:16:58.000Z",
-          "source": "Хабр",
-          "categoryId": "it",
-          "categoryName": "IT и технологии",
-          "categorySlug": "it"
         }
       ]
     },
     "ai": {
-      "lastFetchAt": "2026-11-28T22:16:28.199Z",
+      "lastFetchAt": "2026-11-29T04:18:15.628Z",
       "intervalHours": 6,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -113,8 +113,20 @@
       "slug": "ai",
       "articles": [
         {
-          "id": "ai-0-1795899055000",
-          "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+          "id": "ai-0-1795923737000",
+          "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
+          "summary": "20 ноября случилось то, из-за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати выпустила Inkling 2 Mini. Открытые веса, лицензия Apache 2.0, 26,4 млрд пар",
+          "url": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_campaign=1113662&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/7b/b4/1b/7bb41b355d0ef2695385724e6a768b4e.jpg",
+          "publishedAt": "2026-11-29T03:42:17.000Z",
+          "source": "Хабр",
+          "categoryId": "ai",
+          "categoryName": "Искусственный интеллект",
+          "categorySlug": "ai"
+        },
+        {
+          "id": "ai-1-1795899055000",
+          "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
           "summary": "Однажды утром Claude Code не ответил на первый же запрос. Вместо ответа пришло вежливое This organization has been disabled, а в почте — письмо от Anthropic’s Safeguards Team: «An internal investigation of suspicious sig",
           "url": "https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/a6/a6/1f/a6a61fd14e09f16aca4fa0ca51a86d34.jpg",
@@ -125,8 +137,8 @@
           "categorySlug": "ai"
         },
         {
-          "id": "ai-1-1795895926000",
-          "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP-приложению",
+          "id": "ai-2-1795895926000",
+          "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
           "summary": "Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API. Однако возможности AI становятся гораздо интереснее, когда модели могут использовать в",
           "url": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/32/9e/74/329e743b1e960719107c4872b870da0c.png",
@@ -137,7 +149,7 @@
           "categorySlug": "ai"
         },
         {
-          "id": "ai-2-1795893522000",
+          "id": "ai-3-1795893522000",
           "title": "Кино и муравьи",
           "summary": "Всё начинается с вопроса: видит ли муравейник своё внутреннее кино? У меня есть внутреннее кино, сиречь — переживание субъективного опыта. У тебя есть внутреннее кино. У собаки, у мухи и у муравья есть (предположительно,",
           "url": "https://habr.com/ru/articles/1106638/?utm_campaign=1106638&utm_source=habrahabr&utm_medium=rss",
@@ -149,24 +161,12 @@
           "categorySlug": "ai"
         },
         {
-          "id": "ai-3-1795876433000",
+          "id": "ai-4-1795876433000",
           "title": "После хайпа ИИ‑агенты оставят рутину коду",
           "summary": "Хайп вокруг «ИИ-трансформации» схлопнется, когда бизнес перестанет платить за слова. Качество моделей тут ни при чём. Останется конкретный процесс с болью и метрикой, а слово «ИИ» в его описании станет необязательным. В ",
           "url": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/4a/bc/09/4abc0967071f3d7c5fab441a7333e5fe.jpg",
           "publishedAt": "2026-11-28T14:33:53.000Z",
-          "source": "Хабр",
-          "categoryId": "ai",
-          "categoryName": "Искусственный интеллект",
-          "categorySlug": "ai"
-        },
-        {
-          "id": "ai-4-1795875418000",
-          "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
-          "summary": "Представьте ситуацию: у вас под рукой рабочая станция мечты. Внутри - свежий i9 Core Ultra (285K), профессиональная видеокарта NVIDIA RTX 4000 Ada / Blackwell (24 ГБ VRAM), два скоростных Samsung 990 Pro по 2 ТБ и “барск",
-          "url": "https://habr.com/ru/articles/1113562/?utm_campaign=1113562&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habr.com/share/publication/1113562/108987b47b7f1c9e660e634dc706915a/",
-          "publishedAt": "2026-11-28T14:16:58.000Z",
           "source": "Хабр",
           "categoryId": "ai",
           "categoryName": "Искусственный интеллект",
@@ -245,7 +245,7 @@
       ]
     },
     "business": {
-      "lastFetchAt": "2026-11-28T22:16:33.471Z",
+      "lastFetchAt": "2026-11-29T04:18:21.033Z",
       "intervalHours": 2,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -315,7 +315,7 @@
       ]
     },
     "startups": {
-      "lastFetchAt": "2026-11-28T22:16:36.038Z",
+      "lastFetchAt": "2026-11-29T04:18:23.501Z",
       "intervalHours": 4,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -335,7 +335,19 @@
           "categorySlug": "startups"
         },
         {
-          "id": "startups-1-1795767501000",
+          "id": "startups-1-1795857731000",
+          "title": "OpenAI подала ответный иск к Apple за «кражу» наработок готовящегося ИИ-устройства и давление на поставщиков",
+          "summary": "Летом 2026 года Apple подала в суд на OpenAI и своих бывших сотрудников за передачу коммерческих тайн.",
+          "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss",
+          "image": "https://leonardo.osnova.io/ebaa700a-eaba-5347-87c0-6a2370239e27/",
+          "publishedAt": "2026-11-28T09:22:11.000Z",
+          "source": "VC.ru",
+          "categoryId": "startups",
+          "categoryName": "Стартапы",
+          "categorySlug": "startups"
+        },
+        {
+          "id": "startups-2-1795767501000",
           "title": "«Яндекс» до конца 2026 года начнёт тестировать доставку с использованием человекоподобных роботов «в четырёх локациях» — «Ъ»",
           "summary": "Ровер будет довозить заказ до входа в здание, а робот передавать его «в руки», рассказал собеседник газеты.",
           "url": "https://vc.ru/services/3282152-dostavka-s-pomoshchyu-chelovekopodobnykh-robotov-ot-yandeksa?from=rss",
@@ -347,24 +359,12 @@
           "categorySlug": "startups"
         },
         {
-          "id": "startups-2-1795796906000",
+          "id": "startups-3-1795796906000",
           "title": "«СПБ Биржа» анонсировала торги криптовалютами с 1 декабря 2026 года",
           "summary": "На старте будут доступны биткоин, ETH и USDT в торговых парах с рублём.",
           "url": "https://vc.ru/crypto/3283547-spb-birzha-torgi-kriptovalyutami?from=rss",
-          "image": "https://api.vc.ru/v2.9/cover/fb/c/3283547/1795904195/cover.jpg",
+          "image": "https://api.vc.ru/v2.9/cover/fb/c/3283547/1795925903/cover.jpg",
           "publishedAt": "2026-11-27T16:28:26.000Z",
-          "source": "VC.ru",
-          "categoryId": "startups",
-          "categoryName": "Стартапы",
-          "categorySlug": "startups"
-        },
-        {
-          "id": "startups-3-1795857731000",
-          "title": "OpenAI подала ответный иск к Apple за «кражу» наработок готовящегося ИИ-устройства и давление на поставщиков",
-          "summary": "Летом 2026 года Apple подала в суд на OpenAI и своих бывших сотрудников за передачу коммерческих тайн.",
-          "url": "https://vc.ru/legal/3284492-openai-podala-isk-k-apple-za-krazhu-dannyh?from=rss",
-          "image": "https://leonardo.osnova.io/ebaa700a-eaba-5347-87c0-6a2370239e27/",
-          "publishedAt": "2026-11-28T09:22:11.000Z",
           "source": "VC.ru",
           "categoryId": "startups",
           "categoryName": "Стартапы",
@@ -385,7 +385,7 @@
       ]
     },
     "science": {
-      "lastFetchAt": "2026-11-28T22:16:36.292Z",
+      "lastFetchAt": "2026-11-29T04:18:23.698Z",
       "intervalHours": 6,
       "source": "N+1",
       "siteUrl": "https://nplus1.ru",
@@ -455,7 +455,7 @@
       ]
     },
     "medicine": {
-      "lastFetchAt": "2026-11-28T22:16:40.241Z",
+      "lastFetchAt": "2026-11-29T04:18:28.993Z",
       "intervalHours": 4,
       "source": "МедРоссия",
       "siteUrl": "https://medrussia.org",
@@ -525,7 +525,7 @@
       ]
     },
     "health": {
-      "lastFetchAt": "2026-11-28T22:16:41.830Z",
+      "lastFetchAt": "2026-11-29T04:18:30.581Z",
       "intervalHours": 6,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -533,7 +533,19 @@
       "slug": "health",
       "articles": [
         {
-          "id": "health-0-1795876200000",
+          "id": "health-0-1795920318000",
+          "title": "Врач прокомментировал мифы о безвредности никотина и алкоголя в малых дозах",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/11/29/vrach-prokommentiroval-mify-o-bezvrednosti-nikotina-i-alkogolya-v-malyh-dozah/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/05/20261129054422212/pic_a6f9c35b060d8f876df00a90740aed94.jpg",
+          "publishedAt": "2026-11-29T02:45:18.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "health",
+          "categoryName": "Здоровье",
+          "categorySlug": "health"
+        },
+        {
+          "id": "health-1-1795876200000",
           "title": "Врач опровергла главное заблуждение об отказе от сахара",
           "summary": "",
           "url": "https://lenta.ru/news/2026/11/28/mif-ob-otkaze-ot-sahara/",
@@ -543,47 +555,11 @@
           "categoryId": "health",
           "categoryName": "Здоровье",
           "categorySlug": "health"
-        },
-        {
-          "id": "health-1-1795866120000",
-          "title": "Вышедший на обед врач-анестезиолог попал под мобилизацию на Украине",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/11/28/vyshedshiy-na-obed-vrach-anesteziolog-popal-pod-mobilizatsiyu-na-ukraine/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/14/20261128144522156/pic_47218ee30da78626694de1bb970613bc.jpg",
-          "publishedAt": "2026-11-28T11:42:00.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
-        },
-        {
-          "id": "health-2-1795858860000",
-          "title": "При атаке украинского беспилотника на машину больницы погибли медсестра и водитель",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/11/28/pri-atake-ukrainskogo-bespilotnika-na-mashinu-bolnitsy-pogibli-medsestra-i-voditel/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/12/20261128124051313/pic_94ebc4aeb7a4ca2c0358f250f1191042.jpg",
-          "publishedAt": "2026-11-28T09:41:00.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
-        },
-        {
-          "id": "health-3-1795855860000",
-          "title": "Врачи по ошибке удалили мужчине половой орган",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/11/28/vrachi-po-oshibke-umuzhchine-udalili-polovoy-organ/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/11/20261128113709634/pic_50bad00b91eb2fc31d3998a8be016b82.jpg",
-          "publishedAt": "2026-11-28T08:51:00.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
         }
       ]
     },
     "environment": {
-      "lastFetchAt": "2026-11-28T22:16:54.403Z",
+      "lastFetchAt": "2026-11-29T04:18:41.682Z",
       "intervalHours": 4,
       "source": "Росгидромет, НИА Экология, РИА",
       "siteUrl": "https://www.meteorf.gov.ru",
@@ -689,7 +665,7 @@
       ]
     },
     "energy": {
-      "lastFetchAt": "2026-11-28T22:16:59.283Z",
+      "lastFetchAt": "2026-11-29T04:18:45.913Z",
       "intervalHours": 6,
       "source": "Коммерсантъ",
       "siteUrl": "https://www.kommersant.ru",
@@ -697,60 +673,60 @@
       "slug": "energy",
       "articles": [
         {
-          "id": "energy-0-1795903364000",
-          "title": "На горящем складе в Химках обрушилась кровля после взрыва газовых баллонов",
-          "summary": "Площадь пожара на складе в Химках выросла до 5 тыс. кв. м. Обрушилась кровля. Внутри складского помещения начали взрываться баллоны с газом.",
-          "url": "https://www.kommersant.ru/doc/9145144",
-          "image": "https://im2.kommersant.ru/SocialPics/9145144_49_0_1226684508",
-          "publishedAt": "2026-11-28T22:02:44.000Z",
+          "id": "energy-0-1795923154000",
+          "title": "Соцфонд: пособие по беременности для студенток достигло 100 тыс. рублей",
+          "summary": "Социальный фонд России сообщил, что в 2026 году пособие по беременности и родам для студенток и аспиранток очного отделения составляет почти 100 тыс. руб. Об этом «РИА Новости» рассказали в пресс-службе фонда. По данным ",
+          "url": "https://www.kommersant.ru/doc/9145162",
+          "image": "https://im2.kommersant.ru/SocialPics/9145162_49_0_898578318",
+          "publishedAt": "2026-11-29T03:32:34.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-1-1795902610000",
-          "title": "WP: Иран использовал Starlink для ударов по базам США",
-          "summary": "Иран задействовал спутниковый интернет Starlink Илона Маска для поддержки военных операций против американских сил на Ближнем Востоке. Об этом сообщает The Washington Post со ссылкой на четыре источника.",
-          "url": "https://www.kommersant.ru/doc/9145143",
-          "image": "https://im2.kommersant.ru/SocialPics/9145143_49_0_880159458",
-          "publishedAt": "2026-11-28T21:50:10.000Z",
+          "id": "energy-1-1795922907000",
+          "title": "Россиянин Виталий Безродных оказался совладельцем криптокомпании Tether",
+          "summary": "Российский венчурный инвестор Виталий Безродных владеет долей в криптокомпании Tether на несколько миллиардов долларов, сообщает Financial Times со ссылкой на источники. Ранее информация о его участии в капитале эмитента",
+          "url": "https://www.kommersant.ru/doc/9145161",
+          "image": "https://im2.kommersant.ru/SocialPics/9145161_49_0_2054097847",
+          "publishedAt": "2026-11-29T03:28:27.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-2-1795901798000",
-          "title": "Ведерников: эстонские пограничники оставили автобус с людьми без еды до утра",
-          "summary": "На пункте пропуска «Койдула» эстонские пограничники опустили шлагбаум перед рейсовым автобусом и оставили 62 пассажира и водителя до утра на нейтральной полосе без еды и удобств, сообщил губернатор Псковской области Миха",
-          "url": "https://www.kommersant.ru/doc/9145142",
-          "image": "https://im2.kommersant.ru/SocialPics/9145142_49_0_201161610",
-          "publishedAt": "2026-11-28T21:36:38.000Z",
+          "id": "energy-2-1795919251000",
+          "title": "Экзамен по истории для 9-х классов сделают в форме зачета",
+          "summary": "Глава Минпросвещения Сергей Кравцов сообщил «РИА Новости», что школьники девятых классов при сдаче первого устного экзамена по истории смогут получить зачет или незачет. По его словам, оцениваться испытание будет именно ",
+          "url": "https://www.kommersant.ru/doc/9145158",
+          "image": "https://im2.kommersant.ru/SocialPics/9145158_49_0_1984036034",
+          "publishedAt": "2026-11-29T02:27:31.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-3-1795899996000",
-          "title": "В подмосковных Химках загорелся склад на 4 тыс. кв. м",
-          "summary": "В подмосковных Химках загорелся склад на площади 4 тыс. кв. м. Об этом сообщили в главном управлении МЧС России. Как следует из сообщения ведомства, склад загорелся на улице Заводская.",
-          "url": "https://www.kommersant.ru/doc/9145141",
-          "image": "https://im2.kommersant.ru/SocialPics/9145141_49_0_847695992",
-          "publishedAt": "2026-11-28T21:06:36.000Z",
+          "id": "energy-3-1795918970000",
+          "title": "На подлете к Москве сбили 36 беспилотников",
+          "summary": "Силы противовоздушной обороны сбили еще 19 украинских беспилотников, летевших на Москву, сообщил мэр города Сергей Собянин. «Специалисты экстренных служб работают на месте падения обломков», — написал мэр в «Макс» в 04:5",
+          "url": "https://www.kommersant.ru/doc/9145157",
+          "image": "https://im2.kommersant.ru/SocialPics/9145157_49_0_2112624274",
+          "publishedAt": "2026-11-29T02:22:50.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-4-1795899054000",
-          "title": "Google заинтересовалась расширением аренды вычислительных мощностей у SpaceX",
-          "summary": "Основатель SpaceX Илон Маск сообщил в соцсети X, что Google выразила заинтересованность в аренде дополнительных вычислительных мощностей у компании. По его словам, Google уже получает облачные услуги и теперь изучает воз",
-          "url": "https://www.kommersant.ru/doc/9145140",
-          "image": "https://im2.kommersant.ru/SocialPics/9145140_49_0_877347892",
-          "publishedAt": "2026-11-28T20:50:54.000Z",
+          "id": "energy-4-1795917353000",
+          "title": "Маск обвинил USAID в гибели людей и подкупе журналистов",
+          "summary": "Глава SpaceX Илон Маск заявил в соцсети X, что Агентство США по международному развитию (USAID) несет ответственность за гибель людей и подкупало журналистов за счет американских налогоплательщиков. Доказательств в подтв",
+          "url": "https://www.kommersant.ru/doc/9145156",
+          "image": "https://im2.kommersant.ru/SocialPics/9145156_49_0_523021612",
+          "publishedAt": "2026-11-29T01:55:53.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
@@ -759,7 +735,7 @@
       ]
     },
     "space": {
-      "lastFetchAt": "2026-11-28T22:17:00.892Z",
+      "lastFetchAt": "2026-11-29T04:18:46.911Z",
       "intervalHours": 6,
       "source": "3DNews",
       "siteUrl": "https://3dnews.ru",
@@ -829,7 +805,7 @@
       ]
     },
     "automotive": {
-      "lastFetchAt": "2026-11-28T22:17:03.055Z",
+      "lastFetchAt": "2026-11-29T04:18:49.165Z",
       "intervalHours": 6,
       "source": "Motor.ru",
       "siteUrl": "https://motor.ru",
@@ -899,7 +875,7 @@
       ]
     },
     "gaming": {
-      "lastFetchAt": "2026-11-28T22:17:04.982Z",
+      "lastFetchAt": "2026-11-29T04:18:50.688Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -907,7 +883,19 @@
       "slug": "gaming",
       "articles": [
         {
-          "id": "gaming-0-1795885652000",
+          "id": "gaming-0-1795922518000",
+          "title": "Выпуск Wine 11.23",
+          "summary": "28 ноября 2026 года вышла новая экспериментальная версия открытой реализации программного интерфейса Windows Win32 API для ОС на базе Linux, macOS и BSD Wine 11.23. Выпуск Wine 10.0 состоялся в январе 2025 года. Релиз Wi",
+          "url": "https://habr.com/ru/articles/1113480/?utm_campaign=1113480&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/da/1c/6e/da1c6e9e2c00b2a93573191124e03686.png",
+          "publishedAt": "2026-11-29T03:21:58.000Z",
+          "source": "Хабр",
+          "categoryId": "gaming",
+          "categoryName": "Игры",
+          "categorySlug": "gaming"
+        },
+        {
+          "id": "gaming-1-1795885652000",
           "title": "Консоли против Интернета: хроника 26 лет, когда приставки выходили в сеть — и почему ни одна не дотянула до Chrome 2027?",
           "summary": "Разбор всех игровых консолей 1989–2015 годов с нативным выходом в Интернет, честный аудит их браузеров и попытка понять: можно ли «доработать» древний браузер до уровня современного движка. Спойлер: нельзя. Но не везде. ",
           "url": "https://habr.com/ru/articles/1113594/?utm_campaign=1113594&utm_source=habrahabr&utm_medium=rss",
@@ -919,7 +907,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-1-1795862836000",
+          "id": "gaming-2-1795862836000",
           "title": "Программа Razer 7.1 Surround Sound для гарнитуры BlackShark V3 X Hyperspeed пишет данные на системный SSD",
           "summary": "Nvidia недавно оказалась под шквалом критики из‑за выпуска обновлений драйверов Game Ready (версии 621.14 и 621.24), которые приводили к чрезмерной записи данных на SSD. Хотя в версии 621.40 эта проблема, по‑видимому, бы",
           "url": "https://habr.com/ru/articles/1113516/?utm_campaign=1113516&utm_source=habrahabr&utm_medium=rss",
@@ -931,7 +919,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-2-1795747821000",
+          "id": "gaming-3-1795747821000",
           "title": "Выпуск открытого проекта Segra 2.0.0 для записи игр на ПК с Windows",
           "summary": "В конце ноября 2026 года разработчик Олоф Сегергрен выпустил обновление 2.0.0 открытого проекта Segra для записи игр на ПК с Windows. Исходный код решения написан на C# и TypeScript и опубликован на GitHub под лицензией ",
           "url": "https://habr.com/ru/articles/1112526/?utm_campaign=1112526&utm_source=habrahabr&utm_medium=rss",
@@ -943,7 +931,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-3-1795743184000",
+          "id": "gaming-4-1795743184000",
           "title": "Две недели, 10 часов в день и 181 микросекунда: как живёт мой проект Domain OS изнутри",
           "summary": "Две недели от первой строчки кода до релиза, больше 10 часов в день, совладелец, сообщество, письменное разрешение от FACEIT и одно “улучшение”, которое увеличило задержки в пять раз. Рассказываю в формате интервью, как ",
           "url": "https://habr.com/ru/articles/1112902/?utm_campaign=1112902&utm_source=habrahabr&utm_medium=rss",
@@ -953,23 +941,11 @@
           "categoryId": "gaming",
           "categoryName": "Игры",
           "categorySlug": "gaming"
-        },
-        {
-          "id": "gaming-4-1795700231000",
-          "title": "Valve открыла приём номинантов на десятую премию The Steam Awards 2026",
-          "summary": "Valve 23 ноября открыла приём номинантов на юбилейную десятую премию The Steam Awards 2026. Кроме того, в честь юбилея компания расширила список доступных категорий до четырнадцати. Читать далее",
-          "url": "https://habr.com/ru/articles/1112748/?utm_campaign=1112748&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/31/4d/0c/314d0c84ff7df87073d56a6a24184f3a.JPG",
-          "publishedAt": "2026-11-26T13:37:11.000Z",
-          "source": "Хабр",
-          "categoryId": "gaming",
-          "categoryName": "Игры",
-          "categorySlug": "gaming"
         }
       ]
     },
     "entertainment": {
-      "lastFetchAt": "2026-11-28T22:17:07.344Z",
+      "lastFetchAt": "2026-11-29T04:18:52.218Z",
       "intervalHours": 4,
       "source": "Коммерсантъ",
       "siteUrl": "https://www.kommersant.ru",
@@ -981,7 +957,7 @@
           "title": "Умер автор «Кабачка 13 стульев» Александр Каневский // Умер брат Леонида Каневского, писатель Александр Каневский",
           "summary": "Умер советский прозаик, поэт и драматург, киносценарист Александр Каневский. Ему было 93 года.",
           "url": "https://www.kommersant.ru/doc/9145087",
-          "image": "https://im2.kommersant.ru/SocialPics/9145087_49_3262629_2039746785",
+          "image": "https://im2.kommersant.ru/SocialPics/9145087_49_3262629_555486769",
           "publishedAt": "2026-11-28T14:20:08.000Z",
           "source": "Коммерсантъ",
           "categoryId": "entertainment",
@@ -993,7 +969,7 @@
           "title": "Мемуары Байдена разошлись хуже воспоминаний Обамы и Клинтона",
           "summary": "За первую неделю продаж мемуаров бывшего президента США Джо Байдена «Обещай мне, Америка» (Promise Me, America) было куплено около 21 тыс. печатных экземпляров книги. Такие данные обнародовала аналитическая компания Circ",
           "url": "https://www.kommersant.ru/doc/9145027",
-          "image": "https://im2.kommersant.ru/SocialPics/9145027_49_3262551_2036193936",
+          "image": "https://im2.kommersant.ru/SocialPics/9145027_49_3262551_464104365",
           "publishedAt": "2026-11-28T10:37:45.000Z",
           "source": "Коммерсантъ",
           "categoryId": "entertainment",
@@ -1017,7 +993,7 @@
           "title": "Гитара Рика Парфитта ушла с молотка за $126 тысяч",
           "summary": "Фирменная электрогитара ритм-гитариста британской рок-группы Status Quo Рика Парфитта продана на аукционе в Лондоне за $126,4 тыс. Об этом сообщил аукционный дом Bonhams.",
           "url": "https://www.kommersant.ru/doc/9144912",
-          "image": "https://im2.kommersant.ru/SocialPics/9144912_49_0_33608890",
+          "image": "https://im2.kommersant.ru/SocialPics/9144912_49_0_1799980938",
           "publishedAt": "2026-11-28T02:32:18.000Z",
           "source": "Коммерсантъ",
           "categoryId": "entertainment",
@@ -1039,7 +1015,7 @@
       ]
     },
     "sports": {
-      "lastFetchAt": "2026-11-28T22:17:10.478Z",
+      "lastFetchAt": "2026-11-29T04:18:54.644Z",
       "intervalHours": 2,
       "source": "Sports.ru",
       "siteUrl": "https://www.sports.ru",
@@ -1047,60 +1023,60 @@
       "slug": "sports",
       "articles": [
         {
-          "id": "sports-0-1795903560000",
-          "title": "Ротен не верит, что Шевалье выиграет конкуренцию у Сафонова: «Матвей, даже не совершая сейвов, внушает защитникам уверенность. С Люка ворота становятся как будто больше»",
-          "summary": "Бывший полузащитник « ПСЖ » Жером Ротен выразил сомнения, что Люка Шевалье удастся выиграть конкуренцию у Матвея Сафонова в воротах «ПСЖ». «Он [Шевалье] проявил самодовольство. С самого начала Сафонов, даже не совершая с",
-          "url": "https://www.sports.ru/football/1117452070-roten-ne-verit-chto-shevale-vyigraet-konkurencziyu-u-safonova-matvej-d.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/745/207/0/share/903eeb_no_logo_no_text.jpg",
-          "publishedAt": "2026-11-28T22:06:00.000Z",
+          "id": "sports-0-1795925400000",
+          "title": "«Зенит» разгромил ЦСКА в Москве, «МЮ» и «Реал» проиграли дома, Трусова выступит в финале Гран-при, Дикиджи – нет, Овечкин снова не забил, БАТЭ впервые вылетел и другие новости",
+          "summary": "1. В 16-м туре Альфа-Банк РПЛ «Зенит» разгромил ЦСКА (4:1) в Москве благодаря дублю Максима Глушенкова и голам Александра Соболева и Луиса Энрике. Армейцы не только продлили в чемпионате серию без побед , но и подверглис",
+          "url": "https://www.sports.ru/football/1117452082-zenit-razgromil-czska-v-moskve-myu-i-real-proigrali-doma-trusova-vystu.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/745/208/2/share/ed5404_no_logo_no_text.jpg",
+          "publishedAt": "2026-11-29T04:10:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-1-1795903560000",
-          "title": "«Палмейрас» выиграл Кубок Либертадорес в 4-й раз и впервые с 2021-го. В финале бразильцы победили «Эстудиантес» – 1:0",
-          "summary": "« Палмейрас » обыграл « Эстудиантес » в финале Кубка Либертадорес – 1:0. Встреча проходила в уругвайском Монтевидео на стадионе «Сентенарио». Единственный гол забил на 52-й минуте Рамон Соса. Он принес «Палмейрасу» перву",
-          "url": "https://www.sports.ru/football/1117451069-kubok-libertadores-final-palmejras-sygraet-s-estudiantesom.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/745/106/9/share/898b40_no_logo_no_text.jpg",
-          "publishedAt": "2026-11-28T22:06:00.000Z",
+          "id": "sports-1-1795925160000",
+          "title": "«Краснодар» сыграет в гостях с «Ростовом» в 16-м туре Альфа-Банк РПЛ. Начало матча – в 15:15",
+          "summary": "« Краснодар » сыграет в гостях с «Ростовом» в 16-м туре Альфа-Банк РПЛ . Матч пройдет на «Ростов Арене». Начало – в 15:15 по московскому времени. Игру в прямом эфире покажет «Матч Премьер». Таблица РПЛ Статистика РПЛ",
+          "url": "https://www.sports.ru/football/1117452128-krasnodar-sygraet-v-gostyax-s-rostovom-v-16-m-ture-alfa-bank-rpl-nacha.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/745/212/8/share/3daf49_no_logo_no_text.jpg",
+          "publishedAt": "2026-11-29T04:06:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-2-1795903324000",
-          "title": "Цинциннати – ФК Нэшвилл: смотреть онлайн прямую трансляцию матча, 29 ноября 2026",
-          "summary": "В воскресенье, 29 ноября, сыграют Цинциннати и ФК Нэшвилл в рамках МЛС. ➡ Смотреть трансляцию на Winline Начало встречи запланировано на 02:30 по московскому времени. Где смотреть матч Цинциннати – ФК Нэшвилл Игра пройде",
-          "url": "https://www.sports.ru/football/1117452069-czinczinnati-fk-neshvill-smotret-onlajn-pryamuyu-translyacziyu-matcha-.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/745/206/9/share/219611_no_logo_no_text.jpg",
-          "publishedAt": "2026-11-28T22:02:04.000Z",
+          "id": "sports-2-1795924800000",
+          "title": "НХЛ. «Вашингтон» обыграл «Сент-Луис», «Флорида» уступила «Тампе», «Питтсбург» одолел «Торонто», «Даллас» забросил 7 шайб «Юте»",
+          "summary": "Продолжается регулярный чемпионат НХЛ. « Сент-Луис » проиграл « Вашингтону » (1:4), « Флорида » уступила « Тампе » (1:2), « Торонто » не справился с « Питтсбургом » (2:3 ОТ), « Филадельфия » уступила « Айлендерс » (1:2),",
+          "url": "https://www.sports.ru/hockey/1117451259-nxl-vashington-v-gostyax-u-sent-luisa-florida-primet-tampu.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/745/125/9/share/07d51a_no_logo_no_text.jpg",
+          "publishedAt": "2026-11-29T04:00:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-3-1795903260000",
-          "title": "«ПСЖ» не проигрывает с 4 сентября. У команды Энрике 13 побед и ничья на отрезке",
-          "summary": "« ПСЖ » обыграл « Лорьян » в матче 12-го тура Лиги 1 со счетом 2:0. Таким образом, команда под руководством Луиса Энрике не проигрывает с 4 сентября во всех турнирах. Тогда парижане уступили « Монако » (1:2) в 3-м туре ч",
-          "url": "https://www.sports.ru/football/1117452063-u-pszh-13-pobed-i-nichya-vo-vsex-turnirax.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/745/206/3/share/4ebd9f_no_logo_no_text.jpg",
-          "publishedAt": "2026-11-28T22:01:00.000Z",
+          "id": "sports-3-1795924680000",
+          "title": "Кочетков отразил 23 из 25 бросков в матче с «Оттавой». Победа – 14-я в 16 играх в сезоне (91,1% сэйвов, КН 1,81)",
+          "summary": "Вратарь «Каролины» Петр Кочетков вышел в старте на матч регулярного чемпионата НХЛ с «Оттавой» (3:2). 27-летний россиянин отразил 23 из 25 бросков (92,0%). Победа стала для него 14-й в 16 играх в сезоне (91,1% сэйвов, ко",
+          "url": "https://www.sports.ru/hockey/1117452127-kochetkov-otrazil-23-iz-25-broskov-v-matche-s-ottavoj-pobeda-14-ya-v-1.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/745/212/7/share/b38b62_no_logo_no_text.jpg",
+          "publishedAt": "2026-11-29T03:58:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-4-1795903260000",
-          "title": "«Реал» проиграл впервые за 11 матчей – «Алавесу». Было 10 побед подряд с общим счетом 31:10",
-          "summary": "Прервалась серия побед «Реала». Сегодня команда Жозе Моуринью уступила « Алавесу » со счетом 1:2 в 14-м туре Ла Лиги . Ранее мадридский клуб выиграл 10 матчей подряд с общим счетом 31:10. 2 декабря «сливочные» встретятся",
-          "url": "https://www.sports.ru/football/1117452055-real-proigral-vpervye-za-11-matchej-alavesu-bylo-10-pobed-podryad-s-ob.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/745/205/5/share/0fd5f7_no_logo_no_text.jpg",
-          "publishedAt": "2026-11-28T22:01:00.000Z",
+          "id": "sports-4-1795924440000",
+          "title": "Дубль Сон Хын Мина помог «Лос-Анджелесу» разгромить «Сент-Луис» и сравнять счет в серии 1-го раунда Кубка МЛС",
+          "summary": "Форвард «Лос-Анджелеса» Сон Хын Мин сделал дубль в ответном матче 1-го раунда Кубка МЛС с «Сент-Луисом» (4:1, 1-1 в серии). Всего в 33 играх сезона МЛС с учетом плей-офф на счету 34-летнего южнокорейца 9 голов и 12 ассис",
+          "url": "https://www.sports.ru/football/1117452126-dubl-son-xyn-mina-pomog-los-andzhelesu-razgromit-sent-luis-i-sravnyat-.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/745/212/6/share/e8e561_no_logo_no_text.jpg",
+          "publishedAt": "2026-11-29T03:54:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
@@ -1297,7 +1273,7 @@
       ]
     },
     "mma": {
-      "lastFetchAt": "2026-11-28T22:17:32.870Z",
+      "lastFetchAt": "2026-11-29T04:18:59.307Z",
       "intervalHours": 6,
       "source": "Sports.ru, MMA Fighting",
       "siteUrl": "https://www.sports.ru",
@@ -1305,11 +1281,47 @@
       "slug": "mma",
       "articles": [
         {
-          "id": "mma-0-1795896000000",
+          "id": "mma-0-1795924451000",
+          "title": "LIVE! RAF 15 Results: Cejudo vs. Song",
+          "summary": "Henry Cejudo headlines RAF 15 on Saturday night | Mike Stobe/Getty Images MMA Fighting has RAF 15 results for the Cejudo vs. Song match card at NOW Arena in Chicago on Saturday night. In the main event, former Olympic go",
+          "url": "https://www.mmafighting.com/raf-wrestling/523674/raf-15-results-cejudo-vs-song",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-113777648.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "publishedAt": "2026-11-29T03:54:11.000Z",
+          "source": "MMA Fighting",
+          "categoryId": "mma",
+          "categoryName": "MMA",
+          "categorySlug": "mma"
+        },
+        {
+          "id": "mma-1-1795924440000",
+          "title": "RAF 15 live blog: Arman Tsarukyan vs. Anthony Pettis",
+          "summary": "Arman Tsarukyan wrestles Anthony Pettis at RAF 15 This is the live blog for Arman Tsarukyan vs. Anthony Pettis, the middleweight crossover title match on Saturday night at NOW Arena in Chicago. Considered by many to be t",
+          "url": "https://www.mmafighting.com/raf-wrestling/523689/raf-15-live-blog-arman-tsarukyan-vs-anthony-pettis",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/Arman-Tsarukyan-RAF.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "publishedAt": "2026-11-29T03:54:00.000Z",
+          "source": "MMA Fighting",
+          "categoryId": "mma",
+          "categoryName": "MMA",
+          "categorySlug": "mma"
+        },
+        {
+          "id": "mma-2-1795908600000",
+          "title": "Baisangur Susurkaev out of UFC 335 due to injury, Damian Pinas calls him a ‘p*ssy’",
+          "summary": "UFC 335 takes a major hit with Baisangur Susurkaev out of his fight. | Chris Unger/Zuffa LLC UFC 335 has taken a hit with top prospect Baisangur Susurkaev out of his scheduled fight against Damian Pinas on Dec. 12 in Las",
+          "url": "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2275359910.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "publishedAt": "2026-11-28T23:30:00.000Z",
+          "source": "MMA Fighting",
+          "categoryId": "mma",
+          "categoryName": "MMA",
+          "categorySlug": "mma"
+        },
+        {
+          "id": "mma-3-1795896000000",
           "title": "Anything but fighting: Glover Teixeira wrote his first book, reflects on career highs and lows",
-          "summary": "José Youngs and Glover Teixeira talk about new book. | José Youngs NEW YORK — Former UFC light heavyweight champion Glover Teixeira joined José Youngs on Anything But Fighting to promote his first book, ‘Breaking the Rul",
+          "summary": "José Youngs & Glover Teixeira | José Youngs NEW YORK — Former UFC light heavyweight champion Glover Teixeira joined José Youngs on Anything But Fighting to promote his first book, ‘Breaking the Rules,’ open up about his ",
           "url": "https://www.mmafighting.com/ufc/523190/anything-but-fighting-glover-teixeira-wrote-his-first-book-reflects-on-career-highs-and-lows",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/glover-BAF-YT_.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/Glover-Teixeira-caption-replacement.png?quality=90&strip=all&crop=0,0,100,100",
           "publishedAt": "2026-11-28T20:00:00.000Z",
           "source": "MMA Fighting",
           "categoryId": "mma",
@@ -1317,7 +1329,7 @@
           "categorySlug": "mma"
         },
         {
-          "id": "mma-1-1795888800000",
+          "id": "mma-4-1795888800000",
           "title": "Missed Fists: Fighter inexplicably continues attacking opponent after final bell",
           "summary": "Welcome to the latest edition of Missed Fists where we shine a light on fights from across the globe that may have been overlooked in these hectic times where it seems like there’s an MMA show every other day. That’s rig",
           "url": "https://www.mmafighting.com/videos/523653/missed-fists-fighter-inexplicably-continues-attacking-opponent-after-final-bell",
@@ -1329,7 +1341,7 @@
           "categorySlug": "mma"
         },
         {
-          "id": "mma-2-1795881600000",
+          "id": "mma-5-1795881600000",
           "title": "Video: Song Yadong wants Merab Dvalishvili next, reacts to Usman Nurmagomedov incident",
           "summary": "Song Yadong | Jeff Bottari/Zuffa LLC CHICAGO — UFC bantamweight contender Song Yadong, who wrestles Henry Cejudo in the main event of RAF 15, reacts to Merab Dvalishvili calling him out for his next fight, discusses his ",
           "url": "https://www.mmafighting.com/ufc/523663/video-song-yadong-wants-merab-dvalishvili-next-reacts-to-usman-nurmagomedov-incident",
@@ -1341,7 +1353,7 @@
           "categorySlug": "mma"
         },
         {
-          "id": "mma-3-1795874400000",
+          "id": "mma-6-1795874400000",
           "title": "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’",
           "summary": "Arman Tsarukyan after his knockout victory over Mauricio Ruffy at UFC 331. | Chris Unger/Zuffa LLC Arman Tsarukyan is confident that the UFC won’t pass him over. For over a year, Tsarukyan has been held by many to be the",
           "url": "https://www.mmafighting.com/ufc/523670/arman-tsarukyan-rejects-alexander-volkanovski-skipping-over-him-for-lightweight-title-this-is-only-bullsht",
@@ -1353,19 +1365,7 @@
           "categorySlug": "mma"
         },
         {
-          "id": "mma-4-1795842000000",
-          "title": "RAF 15 Results: Cejudo vs. Song",
-          "summary": "Henry Cejudo headlines RAF 15 on Saturday night. | Mike Stobe/Getty Images MMA Fighting has RAF 15 results for the Cejudo vs. Song match card at NOW Arena in Chicago on Saturday night. In the main event, former Olympic g",
-          "url": "https://www.mmafighting.com/raf-wrestling/523674/raf-15-results-cejudo-vs-song",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-113777648.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "publishedAt": "2026-11-28T05:00:00.000Z",
-          "source": "MMA Fighting",
-          "categoryId": "mma",
-          "categoryName": "MMA",
-          "categorySlug": "mma"
-        },
-        {
-          "id": "mma-5-1795820400000",
+          "id": "mma-7-1795820400000",
           "title": "Henry Cejudo reflects on passing of Eddie Cha: ‘Master Cha, you will always be remembered’",
           "summary": "Henry Cejudo and Eddie Cha worked closely for years Henry Cejudo is going to miss Eddie Cha. On Wednesday, Cha, the famed striking coach at Fight Ready in Glendale, Ariz., died suddenly of unknown causes. During his care",
           "url": "https://www.mmafighting.com/ufc/523655/henry-cejudo-reflects-on-passing-of-eddie-cha-master-cha-you-will-always-be-remembered",
@@ -1375,35 +1375,11 @@
           "categoryId": "mma",
           "categoryName": "MMA",
           "categorySlug": "mma"
-        },
-        {
-          "id": "mma-6-1795813200000",
-          "title": "Former City Kickboxing fighter slams team for wanting ‘to talk sh*t and lie,’ compares coach to pig",
-          "summary": "Brando Pericic is undefeated in the UFC | Ed Mulholland, Zuffa LLC There is apparently no shortage of drama when it comes to coach Eugene Bareman and his City Kickboxing team. The New Zealand-based gym has made plenty of",
-          "url": "https://www.mmafighting.com/ufc/523624/former-city-kickboxing-fighter-slams-team-for-wanting-to-talk-sht-and-lie-compares-coach-to-pig",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2274143277.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "publishedAt": "2026-11-27T21:00:00.000Z",
-          "source": "MMA Fighting",
-          "categoryId": "mma",
-          "categoryName": "MMA",
-          "categorySlug": "mma"
-        },
-        {
-          "id": "mma-7-1795806000000",
-          "title": "Cody Garbrandt announces retirement bout to take place at UFC Cleveland",
-          "summary": "Former UFC champion Cody Garbrandt prepares to hang up the gloves | Jeff Bottari, Zuffa LLC CHICAGO—Cody Garbrandt is ready to fight for the final time. The former UFC bantamweight champion told MMA Fighting’s Mike Heck ",
-          "url": "https://www.mmafighting.com/ufc/523641/cody-garbrandt-announces-retirement-bout-to-take-place-at-ufc-cleveland",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2285585292.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "publishedAt": "2026-11-27T19:00:00.000Z",
-          "source": "MMA Fighting",
-          "categoryId": "mma",
-          "categoryName": "MMA",
-          "categorySlug": "mma"
         }
       ]
     },
     "politics": {
-      "lastFetchAt": "2026-11-28T22:17:41.289Z",
+      "lastFetchAt": "2026-11-29T04:19:08.400Z",
       "intervalHours": 2,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -1411,48 +1387,48 @@
       "slug": "politics",
       "articles": [
         {
-          "id": "politics-1-1795904042000",
-          "title": "В ФИФА захотели упразднить Премию мира из-за связи с Трампом",
+          "id": "politics-1-1795925235000",
+          "title": "В Польше оценили значение слов Кушнера о Путине",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/29/v-fifa-zahoteli-uprazdnit-premiyu-mira-iz-za-svyazi-s-trampom/",
-          "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129011441320/pic_374a9741285028b268e6e1ac77cfc812.jpg",
-          "publishedAt": "2026-11-28T22:14:02.000Z",
+          "url": "https://lenta.ru/news/2026/11/29/v-polshe-otsenili-znachenie-slov-kushnera-o-putine/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/06/20261129065115510/pic_82c44f9927668f6cd2b005ae8b7009db.jpg",
+          "publishedAt": "2026-11-29T04:07:15.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-2-1795903140000",
-          "title": "Раскрыта цель «Маршрута Трампа»",
+          "id": "politics-2-1795925032000",
+          "title": "Европейское министерство подверглось крупной кибератаке",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/29/raskryta-tsel-marshruta-trampa/",
-          "image": "https://icdn.lenta.ru/images/2026/11/29/00/20261129005227843/pic_5d5277d65304a5563bbf1e2e4708ea07.jpg",
-          "publishedAt": "2026-11-28T21:59:00.000Z",
+          "url": "https://lenta.ru/news/2026/11/29/evropeyskoe-ministerstvo-podverglos-krupnoy-kiberatake/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/07/20261129070351513/pic_aed69827bc8409de4fc0b33945b079c7.jpg",
+          "publishedAt": "2026-11-29T04:03:52.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-3-1795903080000",
-          "title": "В Нью-Йорке арестовали подростка после нападения в метро",
+          "id": "politics-3-1795924139000",
+          "title": "Мирошник обрушился с критикой на Зеленского",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/29/v-nyu-yorke-arestovali-podrostka-posle-napadeniya-v-metro/",
-          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
-          "publishedAt": "2026-11-28T21:58:00.000Z",
+          "url": "https://lenta.ru/news/2026/11/29/miroshnik-obrushilsya-s-kritikoy-na-zelenskogo/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/06/20261129064804496/pic_1f35a762bcdceda1b5c145a4593f874e.jpg",
+          "publishedAt": "2026-11-29T03:48:59.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-4-1795902988000",
-          "title": "Предложенные Соединенными Штатами гарантии безопасности для Украины сочли бесполезными",
+          "id": "politics-4-1795923960000",
+          "title": "Ветеран КГБ оценил версию о продвижении Горбачева Андроповым",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/29/predlozhennye-soedinennymi-shtatami-garantii-bezopasnosti-dlya-ukrainy-sochli-bespoleznymi/",
-          "image": "https://icdn.lenta.ru/images/2026/11/29/00/20261129005559036/pic_14de4712f63431af5b62af96aaee4bf9.jpg",
-          "publishedAt": "2026-11-28T21:56:28.000Z",
+          "url": "https://lenta.ru/news/2026/11/29/veteran-kgb-otsenil-versiyu-o-prodvizhenii-gorbacheva-andropovym/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/06/20261129065028105/pic_370c30ba965f7c39bbbb17a03291f087.jpg",
+          "publishedAt": "2026-11-29T03:46:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
@@ -1461,7 +1437,7 @@
       ]
     },
     "education": {
-      "lastFetchAt": "2026-11-28T14:41:23.554Z",
+      "lastFetchAt": "2026-11-29T04:19:32.598Z",
       "intervalHours": 8,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -1540,7 +1516,7 @@
       ]
     },
     "realestate": {
-      "lastFetchAt": "2026-11-28T14:41:24.699Z",
+      "lastFetchAt": "2026-11-29T04:19:33.028Z",
       "intervalHours": 8,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -1610,7 +1586,7 @@
       ]
     },
     "travel": {
-      "lastFetchAt": "2026-11-28T14:41:26.605Z",
+      "lastFetchAt": "2026-11-29T04:19:34.628Z",
       "intervalHours": 8,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -1618,36 +1594,24 @@
       "slug": "travel",
       "articles": [
         {
-          "id": "travel-0-1795876227000",
+          "id": "travel-0-1795904520000",
+          "title": "Отпуск перед Новым годом назвали экономически выгодным",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/11/29/otpusk-pered-novym-godom-nazvali-ekonomicheski-vygodnym/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129011813889/pic_aa5b053b7792c06d72146099fa3019c4.jpg",
+          "publishedAt": "2026-11-28T22:22:00.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "travel",
+          "categoryName": "Путешествия",
+          "categorySlug": "travel"
+        },
+        {
+          "id": "travel-1-1795876200000",
           "title": "Россиянин описал один город словами «самый неоднозначный курорт Таиланда»",
           "summary": "",
           "url": "https://lenta.ru/news/2026/11/28/rossiyanin-opisal-odin-gorod-slovami-samyy-neodnoznachnyy-kurort-tailanda/",
           "image": "https://icdn.lenta.ru/images/2026/11/27/15/20261127150545800/pic_33119d5f686da497511fff903aa7a21d.jpg",
-          "publishedAt": "2026-11-28T14:30:27.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "travel",
-          "categoryName": "Путешествия",
-          "categorySlug": "travel"
-        },
-        {
-          "id": "travel-1-1795854420000",
-          "title": "Стало известно о смерти российской туристки после ссоры с гражданином Индии",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/11/28/stalo-izvestno-o-smerti-rossiyskoy-turistki-posle-ssory-s-grazhdaninom-indii/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/11/20261128111743829/pic_bd27116562388188f47925cbba7209c2.jpg",
-          "publishedAt": "2026-11-28T08:27:00.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "travel",
-          "categoryName": "Путешествия",
-          "categorySlug": "travel"
-        },
-        {
-          "id": "travel-2-1795831310000",
-          "title": "Гостей российских горнолыжных курортов предупредили об одной опасности",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/11/28/gostey-rossiyskih-gornolyzhnyh-kurortov-predupredili-ob-odnoy-opasnosti/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/05/20261128050133481/pic_5a595abb2ecfe6eb810077e46ac9bb33.jpg",
-          "publishedAt": "2026-11-28T02:01:50.000Z",
+          "publishedAt": "2026-11-28T14:30:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "travel",
           "categoryName": "Путешествия",
@@ -1656,7 +1620,7 @@
       ]
     },
     "basketball": {
-      "lastFetchAt": "2026-11-28T22:17:39.760Z",
+      "lastFetchAt": "2026-11-29T04:19:06.781Z",
       "intervalHours": 6,
       "source": "Sports.ru, Спорт-Экспресс",
       "siteUrl": "https://www.sports.ru",
@@ -1664,7 +1628,55 @@
       "slug": "basketball",
       "articles": [
         {
-          "id": "basketball-0-1795898880000",
+          "id": "basketball-0-1795925521000",
+          "title": "«Хьюстон» разгромил «Филадельфию»",
+          "summary": "«Хьюстон» победил «Филадельфию» в домашнем матче регулярного чемпионата НБА — 131:93.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/hyuston-filadelfiya-schet-131-91-rezultat-matcha-nba-29-noyabrya-2026-2480287/",
+          "image": null,
+          "publishedAt": "2026-11-29T04:12:01.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-1-1795924020000",
+          "title": "«Оклахома» в матче с «Милуоки» потерпела 4-е поражение подряд, «Чикаго» переиграл «Индиану»",
+          "summary": "«Милуоки» победил «Оклахому» в домашнем матче регулярного чемпионата НХЛ — 119:111.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/miluoki-oklahoma-chikago-indiana-schet-i-rezultaty-matchey-nba-29-noyabrya-2026-2480281/",
+          "image": null,
+          "publishedAt": "2026-11-29T03:47:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-2-1795917300000",
+          "title": "«Бруклин» победил «Шарлотт», Дёмин набрал 16 очков",
+          "summary": "«Бруклин» победил «Шарлотт» в гостевом матче регулярного чемпионата НБА — 118:116.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/sharlott-bruklin-schet-116-118-rezultat-matcha-nba-29-noyabrya-2026-2480254/",
+          "image": null,
+          "publishedAt": "2026-11-29T01:55:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-3-1795912320000",
+          "title": "«Орландо» в гостях победил «Вашингтон»",
+          "summary": "«Орландо» победил «Вашингтон» в гостевом матче регулярного чемпионата НБА — 116:91.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/vashington-orlando-schet-91-116-rezultat-matcha-nba-29-noyabrya-2026-2480247/",
+          "image": null,
+          "publishedAt": "2026-11-29T00:32:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-4-1795898880000",
           "title": "Адетокунбо намерен сыграть за сборную Греции на чемпионате мира-2027",
           "summary": "Форвард «Майами» Яннис Адетокунбо заявил о готовности выступить на чемпионате мира-2027 в Катаре в случае выхода сборной Греции в финальную часть турнира. 31-летний баскетболист прокомментировал шансы национальной команд",
           "url": "https://www.sport-express.ru/basketball/nba/news/forvard-mayami-yannis-adetokunbo-nameren-sygrat-za-sbornuyu-grecii-na-chempionate-mira-2027-goda-2480219/",
@@ -1676,7 +1688,7 @@
           "categorySlug": "basketball"
         },
         {
-          "id": "basketball-1-1795892340000",
+          "id": "basketball-5-1795892340000",
           "title": "Особняк двукратного чемпиона НБА Боша сгорел в Техасе",
           "summary": "Особняк двукратного чемпиона НБА Криса Боша сгорел в результате масштабного пожара в американском штате Техас, сообщает NBC News.",
           "url": "https://www.sport-express.ru/basketball/nba/news/osobnyak-dvukratnogo-chempiona-nba-bosha-sgorel-v-tehase-2480190/",
@@ -1688,7 +1700,7 @@
           "categorySlug": "basketball"
         },
         {
-          "id": "basketball-2-1795891680000",
+          "id": "basketball-6-1795891680000",
           "title": "«Мурсия» подписала контракт с Томассоном до конца сезона",
           "summary": "«Мурсия» объявила о подписании контракта с защитником Джо Томассоном. Соглашение рассчитано до конца сезона-2026/27. 33-летний американец, имеющий также грузинский паспорт, перешел в испанскую команду из мексиканского кл",
           "url": "https://www.sport-express.ru/basketball/eurocups/news/mursiya-podpisala-kontrakt-s-zaschitnikom-dzho-tomassonom-do-konca-sezona-2026-27-28-noyabrya-2480216/",
@@ -1700,7 +1712,7 @@
           "categorySlug": "basketball"
         },
         {
-          "id": "basketball-3-1795890240000",
+          "id": "basketball-7-1795890240000",
           "title": "Муса сыграет за сборную Боснии и Герцеговины после решения проблемы со страховкой",
           "summary": "Баскетболист «Дубая» Джанан Муса сможет сыграть за сборную Боснии и Герцеговины в матче квалификации чемпионата мира-2027 против Литвы. Спонсор национальной федерации взял на себя расходы по страховке баскетболиста в раз",
           "url": "https://www.sport-express.ru/basketball/world/muzhchiny/news/dzhanan-musa-sygraet-za-sbornuyu-bosnii-i-gercegoviny-v-otbore-chm-2027-posle-resheniya-problemy-so-strahovkoy-2480214/",
@@ -1710,59 +1722,11 @@
           "categoryId": "basketball",
           "categoryName": "Баскетбол",
           "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-4-1795871880000",
-          "title": "Команда с Леброном Джеймсом выиграла 16 из 20 матчей и впервые вышла в плей-офф Кубка НБА.",
-          "summary": "«Филадельфия» одержала 16-ю победу в 20 матчах регулярного чемпионата НБА. В ночь на 28 ноября команда на выезде обыграла «Индиану» (111:87) в заключительном туре группового этапа Кубка НБА.",
-          "url": "https://www.sport-express.ru/basketball/nba/news/filadelfiya-pokazala-luchshiy-start-sezona-nba-za-26-let-statistika-komandy-28-noyabrya-2026-2480136/",
-          "image": null,
-          "publishedAt": "2026-11-28T13:18:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-5-1795864560000",
-          "title": "Адетокунбо установил личный рекорд по подборам в матче НБА",
-          "summary": "Форвард «Майами» Яннис Адетокунбо установил личный рекорд по количеству подборов за матч регулярного чемпионата НБА. В ночь на 28 ноября 31-летний грек помог «Хит» одержать гостевую победу над «Нью-Йорком» (108:105) в ра",
-          "url": "https://www.sport-express.ru/basketball/nba/news/forvard-mayami-yannis-adetokunbo-ustanovil-lichnyy-rekord-po-podboram-v-matche-nba-statistika-27-noyabrya-2026-2480054/",
-          "image": null,
-          "publishedAt": "2026-11-28T11:16:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-6-1795864500000",
-          "title": "Флэгг стал самым молодым игроком НБА с 30 очками и 5 подборами, передачами и перехватами за матч",
-          "summary": "Форвард «Далласа» Купер Флэгг стал самым молодым баскетболистом НБА, набравшим не менее 30 очков и сделавшим не менее пяти подборов, пяти результативных передач и пяти перехватов в одном матче с сезона-1973/74, когда лиг",
-          "url": "https://www.sport-express.ru/basketball/nba/news/forvard-dallasa-kuper-flegg-stal-samym-molodym-igrokom-nba-s-30-ochkami-i-5-podborami-peredachami-i-perehvatami-za-match-2480053/",
-          "image": null,
-          "publishedAt": "2026-11-28T11:15:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-7-1795858740000",
-          "title": "Стефен Карри пропустит еще три матча из-за травмы косой мышцы живота",
-          "summary": "Разыгрывающий «Голден Стэйт Уорриорз» Стефен Карри пропустит три ближайших матча регулярного чемпионата НБА",
-          "url": "https://www.sport-express.ru/basketball/nba/news/razygryvayuschiy-golden-steyt-uorriorz-stefen-karri-propustit-esche-tri-matcha-iz-za-travmy-kosoy-myshcy-zhivota-2480015/",
-          "image": null,
-          "publishedAt": "2026-11-28T09:39:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
         }
       ]
     },
     "svo": {
-      "lastFetchAt": "2026-11-28T22:17:56.307Z",
+      "lastFetchAt": "2026-11-29T04:19:19.648Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1770,97 +1734,97 @@
       "slug": "svo",
       "articles": [
         {
-          "id": "svo-0-1795904194000",
-          "title": "ВСУ уличили в использовании гражданского транспорта для перевозки военных грузов",
+          "id": "svo-0-1795925641000",
+          "title": "На подлете к Москве с вечера сбили 105 БПЛА",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/29/vsu-ulichili-v-ispolzovanii-grazhdanskogo-transporta-dlya-perevozki-voennyh-gruzov/",
-          "image": "https://icdn.lenta.ru/images/2026/11/29/01/20261129011546383/pic_4226dbe3bb4086ee84e1e56bb05083bf.jpg",
-          "publishedAt": "2026-11-28T22:16:34.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-1-1795902420000",
-          "title": "Иранские военные утверждают, что сбили американский разведывательный БПЛА",
-          "summary": "Иранские вооруженные силы сообщили, что они сбили очередной американский разведывательный беспилотник в районе Ормузского пролива, передает агентство Tasnim.",
-          "url": "https://www.interfax.ru/world/1132051",
-          "image": "https://www.interfax.ru/aspimg/1132051.jpg",
-          "publishedAt": "2026-11-28T21:47:00.000Z",
-          "source": "Интерфакс",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-2-1795900802000",
-          "title": "Боец ВС России уничтожил шесть боевиков ВСУ",
-          "summary": "",
-          "url": "https://ria.ru/20261129/spetsoperatsiya-2134667203.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0b/0d/2131272530_0:145:3072:1873_650x0_80_0_0_6d44b5ef1ae8d2ecc65b1eec8b160ec3.jpg",
-          "publishedAt": "2026-11-28T21:20:02.000Z",
+          "url": "https://ria.ru/20261129/bpla-2134682719.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/05/15/2093719613_0:37:3135:1800_650x0_80_0_0_2c2637bcd04d23693b491dd089d16bd5.jpg",
+          "publishedAt": "2026-11-29T04:14:01.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-3-1795898460000",
-          "title": "Четыре человека погибли в ДНР из-за атак ВСУ",
+          "id": "svo-1-1795925631000",
+          "title": "Ливия направила жалобы в ООН после удара ВСУ",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/29/chetyre-cheloveka-pogibli-v-dnr-iz-za-atak-vsu/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/23/20261128234048335/pic_dcc4e7830173e6d2d596094c6b77336c.jpg",
-          "publishedAt": "2026-11-28T20:41:00.000Z",
+          "url": "https://lenta.ru/news/2026/11/29/liviya-napravila-zhaloby-v-oon-posle-udara-vsu/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/07/20261129071342453/pic_39e7fc4ca65c627be1c8005bb1682e5c.jpg",
+          "publishedAt": "2026-11-29T04:13:51.000Z",
           "source": "Lenta.ru",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-4-1795898054000",
-          "title": "В ДНР четыре человека погибли из-за атак ВСУ",
+          "id": "svo-2-1795925552000",
+          "title": "ПВО ночью уничтожила более 80 БПЛА над Ростовской областью",
           "summary": "",
-          "url": "https://ria.ru/20261128/vsu-2134664969.html",
-          "image": "https://cdnn21.imgria.ru/images/07e6/0c/13/1839667853_0:0:2948:1659_650x0_80_0_0_049ecdb557460f7d02bf123d48f252bb.jpg",
-          "publishedAt": "2026-11-28T20:34:14.000Z",
+          "url": "https://ria.ru/20261129/bpla-2134682595.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/0b/17/2133359145_0:160:3072:1888_650x0_80_0_0_5f3b9643f20c6692ff6d142139e46fcb.jpg",
+          "publishedAt": "2026-11-29T04:12:32.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-5-1795896000000",
-          "title": "В Тульской области уничтожены четыре беспилотника",
-          "summary": "Губернатор Тульской области Дмитрий Миляев сообщил об уничтожении над регионом четырех беспилотников.",
-          "url": "https://www.interfax.ru/russia/1132046",
-          "image": "https://www.interfax.ru/aspimg/1132046.jpg",
-          "publishedAt": "2026-11-28T20:00:00.000Z",
-          "source": "Интерфакс",
+          "id": "svo-3-1795925481000",
+          "title": "В сторону Московского региона ночью летели свыше 540 БПЛА",
+          "summary": "В сторону Московского региона с 17:00 мск 28 ноября до 7:00 мск 29 ноября летели 542 беспилотника.",
+          "url": "https://www.rbc.ru/rbcfreenews/6b0ba5323948b5e678f3bea6",
+          "image": "https://s0.rbk.ru/v6_top_pics/media/img/4/62/927959254814624.jpg",
+          "publishedAt": "2026-11-29T04:11:21.000Z",
+          "source": "РБК",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-6-1795895940000",
-          "title": "Четыре украинских беспилотника сбили в российском регионе",
+          "id": "svo-4-1795925043000",
+          "title": "Ливия направила жалобы в ООН из-за удара ВСУ по Бенгази",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/11/28/chetyre-ukrainskih-bespilotnika-sbili-v-rossiyskom-regione/",
-          "image": "https://icdn.lenta.ru/images/2026/11/28/23/20261128230137260/pic_9e26edc6728099d20b1a650ff7af44bc.jpg",
-          "publishedAt": "2026-11-28T19:59:00.000Z",
+          "url": "https://ria.ru/20261129/liviya-2134682247.html",
+          "image": "https://cdnn21.imgria.ru/images/sharing/article/2134682247.jpg?21342913671795925505",
+          "publishedAt": "2026-11-29T04:04:03.000Z",
+          "source": "РИА Новости",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-5-1795924945000",
+          "title": "ПВО сбила десять беспилотников над Тульской областью",
+          "summary": "",
+          "url": "https://ria.ru/20261129/bpla-2134681948.html",
+          "image": "https://cdnn21.imgria.ru/images/07e9/0b/11/2055391437_0:0:3072:1728_650x0_80_0_0_6da57d3355b24b376c54e2c80439594e.jpg",
+          "publishedAt": "2026-11-29T04:02:25.000Z",
+          "source": "РИА Новости",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-6-1795924557000",
+          "title": "В России появится первый ГОСТ на доставку медицинских грузов БПЛА",
+          "summary": "",
+          "url": "https://ria.ru/20261129/gost-2134681603.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/07/06/2103047725_0:160:3071:1887_650x0_80_0_0_0954e5e2b2d5ebc11e3ca22744fc4f74.jpg",
+          "publishedAt": "2026-11-29T03:55:57.000Z",
+          "source": "РИА Новости",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-7-1795921222000",
+          "title": "Российские военные уничтожили терминалы Starlink ВСУ",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/11/29/rossiyskie-voennye-unichtozhili-terminaly-starlink-vsu/",
+          "image": "https://icdn.lenta.ru/images/2026/11/29/06/20261129060001175/pic_1cc9877f147024506474cd7fbc943379.jpg",
+          "publishedAt": "2026-11-29T03:00:22.000Z",
           "source": "Lenta.ru",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-7-1795895328000",
-          "title": "ПВО сбила четыре беспилотника в небе над Тульской областью",
-          "summary": "",
-          "url": "https://ria.ru/20261128/pvo-2134662018.html",
-          "image": "https://cdnn21.imgria.ru/images/07e6/06/08/1793911087_0:251:2355:1576_650x0_80_0_0_c8615b6cbb99d66cfd29786e3b9d153b.jpg",
-          "publishedAt": "2026-11-28T19:48:48.000Z",
-          "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
@@ -1868,7 +1832,7 @@
       ]
     },
     "security-services": {
-      "lastFetchAt": "2026-11-28T22:18:08.485Z",
+      "lastFetchAt": "2026-11-29T04:19:30.888Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1880,7 +1844,7 @@
           "title": "За день над Россией сбили 83 беспилотника",
           "summary": "С 08:00 до 20:00 мск силы противовоздушной обороны сбили 83 беспилотника над регионами России. Об этом сообщила пресс-служба Минобороны РФ.",
           "url": "https://www.kommersant.ru/doc/9145124",
-          "image": "https://im2.kommersant.ru/SocialPics/9145124_49_0_1903079172",
+          "image": "https://im2.kommersant.ru/SocialPics/9145124_49_0_234400353",
           "publishedAt": "2026-11-28T17:26:45.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
@@ -1904,7 +1868,7 @@
           "title": "Минобороны сообщило об ударах по энергообъектам в Киевской области и сухогрузу",
           "summary": "Российские военные нанесли удары беспилотниками по объектам энергетической инфраструктуры Украины. В частности, под атаку попали подстанция «Нивки» напряжением 330 кВ в Киеве и Белоцерковская теплоэлектроцентраль в Киевс",
           "url": "https://www.kommersant.ru/doc/9145095",
-          "image": "https://im2.kommersant.ru/SocialPics/9145095_49_0_1317267998",
+          "image": "https://im2.kommersant.ru/SocialPics/9145095_49_0_352348074",
           "publishedAt": "2026-11-28T14:41:45.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
@@ -1912,31 +1876,7 @@
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-3-1795876800000",
-          "title": "Военные сообщили о поражении сухогруза с военным грузом восточнее Одессы",
-          "summary": "Вооруженные силы России поразили в акватории Черного моря восточнее Одессы сухогруз, сообщило министерство обороны РФ в субботу.",
-          "url": "https://www.interfax.ru/russia/1132032",
-          "image": "https://www.interfax.ru/aspimg/1132032.jpg",
-          "publishedAt": "2026-11-28T14:40:00.000Z",
-          "source": "Интерфакс",
-          "categoryId": "security-services",
-          "categoryName": "Минобороны и спецслужбы",
-          "categorySlug": "security-services"
-        },
-        {
-          "id": "security-services-4-1795876740000",
-          "title": "ВС РФ нанесли удары по электроподстанции в Киеве и теплоэлектроцентрали в Киевской области",
-          "summary": "Российские военные в субботу днем нанесли удары беспилотниками по электроподстанции в Киеве и теплоэлектроцентрали в Киевской области, заявило Минобороны РФ.\"В результате ударов поражены электроподстанция \"Нивки\" 330 кВ ",
-          "url": "https://www.interfax.ru/russia/1132031",
-          "image": "https://www.interfax.ru/aspimg/1132031.jpg",
-          "publishedAt": "2026-11-28T14:39:00.000Z",
-          "source": "Интерфакс",
-          "categoryId": "security-services",
-          "categoryName": "Минобороны и спецслужбы",
-          "categorySlug": "security-services"
-        },
-        {
-          "id": "security-services-5-1795871760000",
+          "id": "security-services-3-1795871760000",
           "title": "Белоусов наградил легендарную бригаду спецназа ВДВ",
           "summary": "",
           "url": "https://lenta.ru/news/2026/11/28/belousov-nagradil-legendarnuyu-brigadu-spetsnaza-vdv/",
@@ -1948,24 +1888,48 @@
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-6-1795869900000",
-          "title": "Белоусов вручил орден Суворова 45-ой бригаде спецназа ВДВ",
-          "summary": "Министр обороны РФ Андрей Белоусов в ходе рабочей поездки в войска Московского военного округа вручил орден Суворова 45-ой гвардейской отдельной бригаде специального назначения Воздушно-десантных войск, сообщило в суббот",
-          "url": "https://www.interfax.ru/russia/1132027",
-          "image": "https://www.interfax.ru/aspimg/1132027.jpg",
-          "publishedAt": "2026-11-28T12:45:00.000Z",
-          "source": "Интерфакс",
-          "categoryId": "security-services",
-          "categoryName": "Минобороны и спецслужбы",
-          "categorySlug": "security-services"
-        },
-        {
-          "id": "security-services-7-1795860654000",
+          "id": "security-services-4-1795860654000",
           "title": "В ЛНР задержали подозреваемого в работе на СБУ",
           "summary": "Сотрудники ФСБ задержали жителя Свердловского района ЛНР по подозрению в шпионаже и оказании помощи противнику. Об этом сообщила пресс-служба регионального управления ФСБ.",
           "url": "https://www.kommersant.ru/doc/9145019",
           "image": "https://im2.kommersant.ru/SocialPics/9145019_49_0_1578115126",
           "publishedAt": "2026-11-28T10:10:54.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-5-1795857496000",
+          "title": "Минобороны сообщило об ударах по военным объектам и инфраструктуре Украины",
+          "summary": "Российские войска в течение суток атаковали энергетические и топливные объекты, задействованные в обеспечении украинской армии, а также военные аэродромы и площадки, связанные с эксплуатацией беспилотников. Об этом сообщ",
+          "url": "https://www.kommersant.ru/doc/9144999",
+          "image": "https://im2.kommersant.ru/SocialPics/9144999_49_0_1179187303",
+          "publishedAt": "2026-11-28T09:18:16.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-6-1795857283000",
+          "title": "Минобороны сообщило об уничтожении более 1,6 тыс. беспилотников за сутки",
+          "summary": "Российские средства ПВО за последние 24 часа перехватили и уничтожили 1 601 беспилотник ВСУ самолетного типа, пять управляемых авиабомб и реактивный снаряд американской системы залпового огня HIMARS. Об этом сообщило Мин",
+          "url": "https://www.kommersant.ru/doc/9144997",
+          "image": "https://im2.kommersant.ru/SocialPics/9144997_49_0_203132325",
+          "publishedAt": "2026-11-28T09:14:43.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-7-1795855313000",
+          "title": "Рэпер Macan завершил срочную службу",
+          "summary": "Рэпер Macan (Андрей Косолапов) закончил срочную службу в Росгвардии. Утром 28 ноября музыкант покинул территорию Центра специального назначения «Витязь» в подмосковной Балашихе.",
+          "url": "https://www.kommersant.ru/doc/9144985",
+          "image": "https://im2.kommersant.ru/SocialPics/9144985_49_3262465_1964633812",
+          "publishedAt": "2026-11-28T08:41:53.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
