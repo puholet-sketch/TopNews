@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-17T14:44:15.476Z",
-  "lastRunAt": "2026-12-17T14:44:15.476Z",
+  "updatedAt": "2026-12-17T20:06:39.471Z",
+  "lastRunAt": "2026-12-17T20:06:39.471Z",
   "totalCategories": 26,
   "fetchedNow": [
     "it",
-    "ai",
-    "cybersecurity",
     "business",
     "startups",
-    "science",
     "medicine",
-    "health",
     "environment",
-    "energy",
-    "space",
-    "automotive",
     "gaming",
     "entertainment",
     "sports",
-    "skiing",
-    "mma",
-    "basketball",
     "politics",
     "svo",
     "security-services",
-    "law"
-  ],
-  "skippedNow": [
-    "football-russia",
     "education",
     "realestate",
     "travel"
   ],
+  "skippedNow": [
+    "ai",
+    "cybersecurity",
+    "science",
+    "health",
+    "energy",
+    "space",
+    "automotive",
+    "football-russia",
+    "skiing",
+    "mma",
+    "basketball",
+    "law"
+  ],
   "failedNow": [],
   "categories": {
     "it": {
-      "lastFetchAt": "2026-12-17T14:42:43.299Z",
+      "lastFetchAt": "2026-12-17T20:05:41.210Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -43,7 +43,19 @@
       "slug": "it",
       "articles": [
         {
-          "id": "it-0-1797512745000",
+          "id": "it-0-1797521771000",
+          "title": "WebAssembly изнутри. Часть 1: запускаем Rust в браузере с wasm-bindgen и без него",
+          "summary": "Инструменты вроде wasm-bindgen позволяют запустить Rust-код в браузере несколькими командами, но за сгенерированной JavaScript-обвязкой легко упустить, как сам Wasm-модуль взаимодействует со средой исполнения. Я Сергей М",
+          "url": "https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_campaign=1118422&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/d9/fa/74/d9fa740337794349d7ed354a816283fa.png",
+          "publishedAt": "2026-12-17T15:36:11.000Z",
+          "source": "Хабр",
+          "categoryId": "it",
+          "categoryName": "IT и технологии",
+          "categorySlug": "it"
+        },
+        {
+          "id": "it-1-1797512745000",
           "title": "Обновление поддержки Spring в OpenIDE: SQL в мапперах MyBatis и Spring MCP для AI-агентов",
           "summary": "Выпустили обновление Amplicode, плагина для Spring в OpenIDE. SQL в XML-мапперах MyBatis теперь подсвечивается как SQL, Spring MCP подключается к агенту для одного проекта, а мастер Spring Boot создаёт проекты на Gradle.",
           "url": "https://habr.com/ru/companies/haulmont/articles/1120166/?utm_campaign=1120166&utm_source=habrahabr&utm_medium=rss",
@@ -55,7 +67,7 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-1-1797509733000",
+          "id": "it-2-1797509733000",
           "title": "Дайджест: новости за ноябрь и декабрь 2026",
           "summary": "Рассказываем, что нового на облачных платформах Cloud.ru, какие записи вебинаров полезно посмотреть и предлагаем скачать новый гайд по масштабированию ИИ-проекта. Читать далее",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1121412/?utm_campaign=1121412&utm_source=habrahabr&utm_medium=rss",
@@ -67,7 +79,7 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-2-1797509524000",
+          "id": "it-3-1797509524000",
           "title": "Как найти объект в 1С по GUID и проверить ссылки перед удалением",
           "summary": "Представьте, что обмен между двумя системами завершился с ошибкой. В журнале вместо номера заказа осталась строка из букв, цифр и дефисов. Сотрудник, который оформлял заказ, по ней документ не найдёт. А разработчику этой",
           "url": "https://habr.com/ru/companies/infostart/articles/1121432/?utm_campaign=1121432&utm_source=habrahabr&utm_medium=rss",
@@ -79,24 +91,12 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-3-1797501583000",
+          "id": "it-4-1797501583000",
           "title": "Нагрузочное тестирование на минималках",
           "summary": "Привет! Я Дмитрий Сипаков, ведущий разработчик в Цифровых отношениях Т-Банка. Расскажу, как мы тестируем приложения под нагрузкой, используя слабое железо, и почему это помогает достигать стабильности в проде. Допустим, ",
           "url": "https://habr.com/ru/companies/tbank/articles/1121284/?utm_campaign=1121284&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/c6/7f/29/c67f29472caabaf7c190b3a270c57878.jpg",
           "publishedAt": "2026-12-17T09:59:43.000Z",
-          "source": "Хабр",
-          "categoryId": "it",
-          "categoryName": "IT и технологии",
-          "categorySlug": "it"
-        },
-        {
-          "id": "it-4-1797501308000",
-          "title": "Нужно ли проверять указатель после new в C++?",
-          "summary": "Казалось бы, банальный вопрос, ответ на который должен знать любой C++ разработчик. Но, как вы уже, наверное, догадываетесь, в С++ ничего не бывает просто. Иногда за совершенно обыденным вопросом в техническую поддержку ",
-          "url": "https://habr.com/ru/companies/pvs-studio/articles/1121318/?utm_campaign=1121318&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/18/b3/08/18b308a5a208534870935f5d794555ea.png",
-          "publishedAt": "2026-12-17T09:55:08.000Z",
           "source": "Хабр",
           "categoryId": "it",
           "categoryName": "IT и технологии",
@@ -245,7 +245,7 @@
       ]
     },
     "business": {
-      "lastFetchAt": "2026-12-17T14:42:47.607Z",
+      "lastFetchAt": "2026-12-17T20:05:42.147Z",
       "intervalHours": 2,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -253,7 +253,19 @@
       "slug": "business",
       "articles": [
         {
-          "id": "business-0-1797518071000",
+          "id": "business-0-1797537539000",
+          "title": "Представлена идея инвестсбора для расшивки «узких мест» на Волге и Дону",
+          "summary": "На достройку Багаевского и Городецкого гидроузлов нужно около 9 млрд рублей",
+          "url": "https://www.vedomosti.ru/business/articles/2026/12/17/1421848-ideya-investsbora-dlya-rasshivki-uzkih-mest",
+          "image": "https://cdn5.vedomosti.ru/image/2026/9r/1cpnlv/normal-1r4r.jpg",
+          "publishedAt": "2026-12-17T19:58:59.000Z",
+          "source": "Ведомости",
+          "categoryId": "business",
+          "categoryName": "Бизнес и финансы",
+          "categorySlug": "business"
+        },
+        {
+          "id": "business-1-1797518071000",
           "title": "Грузоперевозки по Северному морскому пути превысили годовой план",
           "summary": "",
           "url": "https://www.vedomosti.ru/business/news/2026/12/17/1421737-gruzoperevozki-po-severnomu",
@@ -265,7 +277,7 @@
           "categorySlug": "business"
         },
         {
-          "id": "business-1-1797515708000",
+          "id": "business-2-1797515708000",
           "title": "Новак поручил проработать меры по оздоровлению угольной отрасли",
           "summary": "",
           "url": "https://www.vedomosti.ru/business/news/2026/12/17/1421726-novak-poruchil-prorabotat",
@@ -277,7 +289,7 @@
           "categorySlug": "business"
         },
         {
-          "id": "business-2-1797508531000",
+          "id": "business-3-1797508531000",
           "title": "Решетников: доля рубля во внешней торговле России выросла до 67%",
           "summary": "",
           "url": "https://www.vedomosti.ru/business/news/2026/12/17/1421666-dolya-rublya",
@@ -289,7 +301,7 @@
           "categorySlug": "business"
         },
         {
-          "id": "business-3-1797506241000",
+          "id": "business-4-1797506241000",
           "title": "Лукашенко хочет получать газ по российским внутренним ценам",
           "summary": "",
           "url": "https://www.vedomosti.ru/politics/news/2026/12/17/1421659-lukashenko-hochet-gaz",
@@ -299,23 +311,11 @@
           "categoryId": "business",
           "categoryName": "Бизнес и финансы",
           "categorySlug": "business"
-        },
-        {
-          "id": "business-4-1797505584000",
-          "title": "Минтранс выступил против доплаты за перевозку детей в такси",
-          "summary": "",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/17/1421656-protiv-doplati",
-          "image": "https://cdn5.vedomosti.ru/image/2026/9r/tv8nk/normal-12pj.jpg",
-          "publishedAt": "2026-12-17T11:06:24.000Z",
-          "source": "Ведомости",
-          "categoryId": "business",
-          "categoryName": "Бизнес и финансы",
-          "categorySlug": "business"
         }
       ]
     },
     "startups": {
-      "lastFetchAt": "2026-12-17T14:42:50.598Z",
+      "lastFetchAt": "2026-12-17T20:05:46.332Z",
       "intervalHours": 4,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -323,11 +323,35 @@
       "slug": "startups",
       "articles": [
         {
-          "id": "startups-0-1797513504000",
+          "id": "startups-0-1797519387000",
+          "title": "Google начала ограничивать поиск без входа в аккаунт до четвёртой страницы",
+          "summary": "Компания объяснила, что вводит меры для борьбы с автоматизированным сбором данных.",
+          "url": "https://vc.ru/services/3330122-google-ogranichivaet-poisk-bez-vkhoda-v-akkaunt?from=rss",
+          "image": "https://leonardo.osnova.io/f32a6c2a-6d81-598c-bf8b-bd779a4c031e/-/resize/1300/",
+          "publishedAt": "2026-12-17T14:56:27.000Z",
+          "source": "VC.ru",
+          "categoryId": "startups",
+          "categoryName": "Стартапы",
+          "categorySlug": "startups"
+        },
+        {
+          "id": "startups-1-1797511033000",
+          "title": "В 22-й пакет санкций ЕС вошли разработчик российского аналога Starlink, Mbank из Кыргызстана, криптобиржа KuСoin и другие",
+          "summary": "А также ограничения для спортсменов, военнослужащих и прочие.",
+          "url": "https://vc.ru/legal/3329614-sanktsii-es-protiv-rossii-ogranicheniya-dlya-bankov-i-razrabotchikov?from=rss",
+          "image": "https://api.vc.ru/v2.9/cover/fb/c/3329614/1797537945/cover.jpg",
+          "publishedAt": "2026-12-17T12:37:13.000Z",
+          "source": "VC.ru",
+          "categoryId": "startups",
+          "categoryName": "Стартапы",
+          "categorySlug": "startups"
+        },
+        {
+          "id": "startups-2-1797513504000",
           "title": "Госдума освободила сделки с USDT от НДС — из-за «налогового казуса» торги стейблкоином на российских биржах были ограничены",
           "summary": "Законопроект имеет обратную силу и распространяется на операции, совершённые после 1 сентября 2026 года.",
           "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss",
-          "image": "https://api.vc.ru/v2.9/cover/fb/c/3329875/1797518570/cover.jpg",
+          "image": "https://api.vc.ru/v2.9/cover/fb/c/3329875/1797537946/cover.jpg",
           "publishedAt": "2026-12-17T13:18:24.000Z",
           "source": "VC.ru",
           "categoryId": "startups",
@@ -335,7 +359,7 @@
           "categorySlug": "startups"
         },
         {
-          "id": "startups-1-1797500763000",
+          "id": "startups-3-1797500763000",
           "title": "«Вкусно — и точка» открыла первое заведение за границей — в Кыргызстане",
           "summary": "Рестораны развивает партнёр.",
           "url": "https://vc.ru/food/3329192-vkusno-i-tochka-bishkek?from=rss",
@@ -347,36 +371,12 @@
           "categorySlug": "startups"
         },
         {
-          "id": "startups-2-1797511033000",
-          "title": "В 22-й пакет санкций ЕС вошли разработчик российского аналога Starlink, Mbank из Кыргызстана и другие",
-          "summary": "А также ограничения для спортсменов, военнослужащих и прочие.",
-          "url": "https://vc.ru/legal/3329614-sanktsii-es-protiv-rossii-ogranicheniya-dlya-bankov-i-razrabotchikov?from=rss",
-          "image": "https://api.vc.ru/v2.9/cover/fb/c/3329614/1797518570/cover.jpg",
-          "publishedAt": "2026-12-17T12:37:13.000Z",
-          "source": "VC.ru",
-          "categoryId": "startups",
-          "categoryName": "Стартапы",
-          "categorySlug": "startups"
-        },
-        {
-          "id": "startups-3-1797490710000",
+          "id": "startups-4-1797490710000",
           "title": "Расхождение цен с мировыми площадками и пока не запущенные операции с USDT: как проходят торги криптовалютами в России",
           "summary": "Выжимка материала РБК.",
           "url": "https://vc.ru/crypto/3328641-torgi-kriptovalyutami-v-rossii-raskhozhdenie-tsen-i-operatsii-s-usdt?from=rss",
           "image": "https://leonardo.osnova.io/f421cda6-fc66-50a0-99ec-b7794ea72868/",
           "publishedAt": "2026-12-17T06:58:30.000Z",
-          "source": "VC.ru",
-          "categoryId": "startups",
-          "categoryName": "Стартапы",
-          "categorySlug": "startups"
-        },
-        {
-          "id": "startups-4-1797510912000",
-          "title": "ЕС смягчил ограничения на банковское обслуживание россиян с визами D, ожидающих ВНЖ или предоставления убежища",
-          "summary": "Теперь для открытия счёта в банке будет достаточно документов, подтверждающих право на пребывание в одной из европейских стран.",
-          "url": "https://vc.ru/legal/3329606-es-smyagchit-ogranicheniya-dlya-rossiyan-s-vizami-d?from=rss",
-          "image": "https://api.vc.ru/v2.9/cover/fb/c/3329606/1797518570/cover.jpg",
-          "publishedAt": "2026-12-17T12:35:12.000Z",
           "source": "VC.ru",
           "categoryId": "startups",
           "categoryName": "Стартапы",
@@ -455,7 +455,7 @@
       ]
     },
     "medicine": {
-      "lastFetchAt": "2026-12-17T14:42:56.535Z",
+      "lastFetchAt": "2026-12-17T20:05:49.583Z",
       "intervalHours": 4,
       "source": "МедРоссия",
       "siteUrl": "https://medrussia.org",
@@ -595,7 +595,7 @@
       ]
     },
     "environment": {
-      "lastFetchAt": "2026-12-17T14:43:14.614Z",
+      "lastFetchAt": "2026-12-17T20:06:04.571Z",
       "intervalHours": 4,
       "source": "Росгидромет, НИА Экология, РИА",
       "siteUrl": "https://www.meteorf.gov.ru",
@@ -603,7 +603,55 @@
       "slug": "environment",
       "articles": [
         {
-          "id": "environment-0-1797518556000",
+          "id": "environment-0-1797534000000",
+          "title": "Люди пожили на юге Аравии около 109&amp;#150;95 тысяч лет назад",
+          "summary": "Оптическое датирование памятников среднего палеолита показало, что люди современного анатомического типа, вероятно, проживали на территории современного Омана около 109–95 тысяч лет назад, когда условия на Аравийском пол",
+          "url": "https://nplus1.ru/news/2026/12/17/humans-in-oman",
+          "image": "https://minio.nplus1.ru/app-images/media-revisions/1165963/cd1a5b20-b586-4e3a-85aa-19ec9b7b6e62/6b239dd1d8d1c_cover-share.png",
+          "publishedAt": "2026-12-17T19:00:00.000Z",
+          "source": "N+1",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-1-1797528711000",
+          "title": "Радиоактивные соседи: в Конго люди строят дома из отходов кобальтовых рудников",
+          "summary": "Международное журналистское расследование показало, что жители Конго используют радиоактивные отходы кобальтовых рудников для строительства домов, подвергаясь облучению, которое в отдельных случаях превышает допустимую г",
+          "url": "https://nia.eco/2026/12/17/157002/",
+          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/157002-8f99d25ca171e762.jpg",
+          "publishedAt": "2026-12-17T17:31:51.000Z",
+          "source": "НИА Экология",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-2-1797526482000",
+          "title": "В Енакиево планируют заменить водоочистную станцию 1933 года постройки",
+          "summary": "Ленинградская область рассчитывает в 2027 году построить вторую современную станцию очистки воды в подшефном городе ДНР Сообщение В Енакиево планируют заменить водоочистную станцию 1933 года постройки появились сначала н",
+          "url": "https://nia.eco/2026/12/17/156998/",
+          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156998-f6501f62d1373a19.jpg",
+          "publishedAt": "2026-12-17T16:54:42.000Z",
+          "source": "НИА Экология",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-3-1797523289000",
+          "title": "Редкий ярко-розовый гриб обнаружили в национальном парке «Удэгейская легенда»",
+          "summary": "Учёные Дальневосточного отделения РАН впервые обнаружили на территории национального парка в Приморском крае гриб Fusicolla aquaeductuum, находки которого в России единичны Сообщение Редкий ярко-розовый гриб обнаружили в",
+          "url": "https://nia.eco/2026/12/17/156992/",
+          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156992-7425ec0a0a74becb.jpg",
+          "publishedAt": "2026-12-17T16:01:29.000Z",
+          "source": "НИА Экология",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-4-1797518556000",
           "title": "Доля неугольных грузов в портах Мурманска достигнет 43% в 2027 году",
           "summary": "В 2027 году Мурманский морской торговый порт и Мурманский балкерный терминал планируют перевалить 22 млн тонн грузов, из которых 9,5 млн тонн придётся на неугольную продукцию Сообщение Доля неугольных грузов в портах Мур",
           "url": "https://nia.eco/2026/12/17/156983/",
@@ -615,7 +663,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-1-1797517975000",
+          "id": "environment-5-1797517975000",
           "title": "Большие дела заповедных людей",
           "summary": "В «Брянском лесу» подвели итоги 2026 года, отмеченного успехами в спасении редких животных и созданием документальных фильмов о тех, кто посвятил свою жизнь защите природы Сообщение Большие дела заповедных людей появилис",
           "url": "https://nia.eco/2026/12/17/156958/",
@@ -627,7 +675,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-2-1797517045000",
+          "id": "environment-6-1797517045000",
           "title": "Загрязнение воздуха снижает шансы на рождение и выживание детей — исследование",
           "summary": "По расчётам учёных, улучшение качества воздуха в 48 странах могло бы увеличить число детей, доживающих до года, почти на 3 млн Сообщение Загрязнение воздуха снижает шансы на рождение и выживание детей — исследование появ",
           "url": "https://nia.eco/2026/12/17/156960/",
@@ -639,60 +687,12 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-3-1797516705000",
+          "id": "environment-7-1797516705000",
           "title": "В  Узбекистане восстанавливают численность редких дроф-красоток",
           "summary": "В Сурхандарьинской области республики впервые прошел выпуск краснокнижных птиц в дикую природу Сообщение В Узбекистане восстанавливают численность редких дроф-красоток появились сначала на НИА \"Экология\".",
           "url": "https://nia.eco/2026/12/17/156964/",
           "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156964-df7ce398938995ec.jpg",
           "publishedAt": "2026-12-17T14:11:45.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-4-1797515700000",
-          "title": "Кения, Танзания и Уганда запустили программу защиты общих водных ресурсов на $43 млн",
-          "summary": "Три страны Восточной Африки будут совместно восстанавливать речные экосистемы и готовиться к паводкам и засухам Сообщение Кения, Танзания и Уганда запустили программу защиты общих водных ресурсов на $43 млн появились сна",
-          "url": "https://nia.eco/2026/12/17/156957/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156957-c3a5019cf688637b.jpg",
-          "publishedAt": "2026-12-17T13:55:00.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-5-1797514333000",
-          "title": "Суд взыскал с РЖД 5,48 млн рублей за загрязнение почв в экологической зоне Байкала",
-          "summary": "Захороненные железнодорожные шпалы повторно обнаружили спустя пять лет после отчёта компании о вывозе отходов Сообщение Суд взыскал с РЖД 5,48 млн рублей за загрязнение почв в экологической зоне Байкала появились сначала",
-          "url": "https://nia.eco/2026/12/17/156953/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156953-961518fdbf000793.jpg",
-          "publishedAt": "2026-12-17T13:32:13.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-6-1797512204000",
-          "title": "На расчистку реки Туры в Тюмени направят 70 млн рублей",
-          "summary": "На выделенные средства в порядок приведут речное русло протяженностью 5 км Сообщение На расчистку реки Туры в Тюмени направят 70 млн рублей появились сначала на НИА \"Экология\".",
-          "url": "https://nia.eco/2026/12/17/156942/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156942-2e5159ccd55231be.jpg",
-          "publishedAt": "2026-12-17T12:56:44.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-7-1797510773000",
-          "title": "С начала года акция «БумБатл» собрала более 800 тысяч тонн макулатуры",
-          "summary": "Лидером рейтинга среди российских регионов стала Башкирия, передавшая на переработку более 618 тысяч кг бумажных отходов Сообщение С начала года акция «БумБатл» собрала более 800 тысяч тонн макулатуры появились сначала н",
-          "url": "https://nia.eco/2026/12/17/156936/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/156936-306300c02f53acf7.jpg",
-          "publishedAt": "2026-12-17T12:32:53.000Z",
           "source": "НИА Экология",
           "categoryId": "environment",
           "categoryName": "Экология России",
@@ -911,7 +911,7 @@
       ]
     },
     "gaming": {
-      "lastFetchAt": "2026-12-17T14:43:22.499Z",
+      "lastFetchAt": "2026-12-17T20:06:06.181Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -919,7 +919,19 @@
       "slug": "gaming",
       "articles": [
         {
-          "id": "gaming-0-1797516341000",
+          "id": "gaming-0-1797529167000",
+          "title": "Почему 2026 год юбилейный для отечественной игровой индустрии, или 40 лет тому назад",
+          "summary": "Здравствуйте хабравчане, а давайте вернемся на сорок лет назад и зададимся вопросом: «Секса в СССР \"конечно\" не было, а как там было с играми?». Кто то скажет: «Опять про тетрис и Пажитнова!». Я в ответ скажу: «Нет, это ",
+          "url": "https://habr.com/ru/articles/1121612/?utm_campaign=1121612&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/68/29/61/682961bc40d874a8e2ab46092a3a3796.png",
+          "publishedAt": "2026-12-17T17:39:27.000Z",
+          "source": "Хабр",
+          "categoryId": "gaming",
+          "categoryName": "Игры",
+          "categorySlug": "gaming"
+        },
+        {
+          "id": "gaming-1-1797516341000",
           "title": "Laya: зачем нужна нейросеть, которая не генерирует текст",
           "summary": "Мы задаём вопрос, модель генерирует текстовый ответ. Но это не единственный способ работать с текстом. Laya предлагает другой подход. Она получает исходный текст и вопросы с заданным пространством ответов, а возвращает к",
           "url": "https://habr.com/ru/companies/timeweb/articles/1104218/?utm_campaign=1104218&utm_source=habrahabr&utm_medium=rss",
@@ -931,7 +943,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-1-1797512236000",
+          "id": "gaming-2-1797512236000",
           "title": "Российские игры, разработчики и киберспортсмены станут частью Музея компьютерных игр в Санкт-Петербурге",
           "summary": "Свершилось! РВИ объявила результаты голосования комьюнити Зала Славы видеоигровой индустрии – новых участников представят на отдельном стенде в Музее компьютерных игр в Санкт-Петербурге! Кто одержал победу в этом году – ",
           "url": "https://habr.com/ru/companies/miip/articles/1121460/?utm_campaign=1121460&utm_source=habrahabr&utm_medium=rss",
@@ -943,7 +955,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-2-1797499750000",
+          "id": "gaming-3-1797499750000",
           "title": "Почему я выкинул Steam Audio, отказался от WAV‑файлов и написал свой 3D‑аудиодвижок на C++, Faust и Jolt Physics",
           "summary": "Я в одиночку разрабатываю космический 6DoF‑шутер MaxDoF на собственном игровом движке построенном на C++, OGRE‑Next 4, Jolt Physics. Действие происходит в замкнутых и открытых тоннелях и полостях астероидов, где у игрока",
           "url": "https://habr.com/ru/articles/1121302/?utm_campaign=1121302&utm_source=habrahabr&utm_medium=rss",
@@ -955,7 +967,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-3-1797485936000",
+          "id": "gaming-4-1797485936000",
           "title": "Дримкор, хонтология, лиминальность: что мы потеряли и ищем в этих странных штуках?",
           "summary": "Еще 10 лет назад (не говоря уж про раньше) эстетика лиминальных пространств и странных, вызывающих тревожные и пугающие ощущения ярких картинок была предметом маргинального увлечения на имиджбордах — да и мало чем отлича",
           "url": "https://habr.com/ru/companies/ddosguard/articles/1120910/?utm_campaign=1120910&utm_source=habrahabr&utm_medium=rss",
@@ -965,23 +977,11 @@
           "categoryId": "gaming",
           "categoryName": "Игры",
           "categorySlug": "gaming"
-        },
-        {
-          "id": "gaming-4-1797428873000",
-          "title": "Представлен проект неофициального драйвера на Rust для видеокарт Nvidia",
-          "summary": "Пользователям Windows стала доступна альфа‑версия драйвера nvdriver‑windows 0.2.0 на языке Rust. Сборка доступна в виде установщика MSI или портативного архива. Также можно воспользоваться портативным архивом и приложенн",
-          "url": "https://habr.com/ru/articles/1120844/?utm_campaign=1120844&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/07/de/3c/07de3c3972fc15cb227695c9a859326b.jpg",
-          "publishedAt": "2026-12-16T13:47:53.000Z",
-          "source": "Хабр",
-          "categoryId": "gaming",
-          "categoryName": "Игры",
-          "categorySlug": "gaming"
         }
       ]
     },
     "entertainment": {
-      "lastFetchAt": "2026-12-17T14:43:24.494Z",
+      "lastFetchAt": "2026-12-17T20:06:08.613Z",
       "intervalHours": 4,
       "source": "Коммерсантъ",
       "siteUrl": "https://www.kommersant.ru",
@@ -989,7 +989,55 @@
       "slug": "entertainment",
       "articles": [
         {
-          "id": "entertainment-0-1797480036000",
+          "id": "entertainment-0-1797537177000",
+          "title": "Умер актер из сериала «Санта-Барбара» Майкл Даррелл",
+          "summary": "Американский актер Майкл Даррелл умер на 87-м году жизни. Об этом сообщил Hollywood Reporter со ссылкой на его семью.",
+          "url": "https://www.kommersant.ru/doc/9187973",
+          "image": "https://im2.kommersant.ru/SocialPics/9187973_49_0_1860165234",
+          "publishedAt": "2026-12-17T19:52:57.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "entertainment",
+          "categoryName": "Развлечения",
+          "categorySlug": "entertainment"
+        },
+        {
+          "id": "entertainment-1-1797525567000",
+          "title": "Переменное постоянство // Центр «Зотов» представил экспозицию, посвященную конструктивизму",
+          "summary": "Центр «Зотов» открыл постоянную экспозицию «Конструктивизм. Инструкция» — как объявлено, первую в России, посвященную конструктивизму. Добрую ее часть составляют не подлинники, а реконструкции, совсем как в музее античны",
+          "url": "https://www.kommersant.ru/doc/9187715",
+          "image": "https://im2.kommersant.ru/Issues.photo2/DAILY/2026/235/KMO_210433_00059_1_t219_181203.jpg",
+          "publishedAt": "2026-12-17T16:39:27.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "entertainment",
+          "categoryName": "Развлечения",
+          "categorySlug": "entertainment"
+        },
+        {
+          "id": "entertainment-2-1797524790000",
+          "title": "Антиутопия в цирке // Вышел новый альбом ДДТ",
+          "summary": "В новом альбоме Юрия Шевчука и группы ДДТ «Херь» сошлись критический взгляд на современность, едкий юмор и нежная петербургская лирика. Игорь Гаврилов считает, что «Херь» получилась максимально правдивой и в итоге светло",
+          "url": "https://www.kommersant.ru/doc/9187558",
+          "image": "https://im2.kommersant.ru/SocialPics/9187558_49_3277285_315713787",
+          "publishedAt": "2026-12-17T16:26:30.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "entertainment",
+          "categoryName": "Развлечения",
+          "categorySlug": "entertainment"
+        },
+        {
+          "id": "entertainment-3-1797519311000",
+          "title": "Пульс призраков // Opera Garnier представила мировую премьеру Люсинды Чайлдс",
+          "summary": "Худрук балетной труппы Парижской оперы Жозе Мартинес продолжает исследовать столетнюю историю танца. В Opera Garnier состоялась премьера вечера «Пульсации», объединившего три одноактных балета ее культовых фигур: мировую",
+          "url": "https://www.kommersant.ru/doc/9187697",
+          "image": "https://im2.kommersant.ru/SocialPics/9187697_49_3277412_658521982",
+          "publishedAt": "2026-12-17T14:55:11.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "entertainment",
+          "categoryName": "Развлечения",
+          "categorySlug": "entertainment"
+        },
+        {
+          "id": "entertainment-4-1797480036000",
           "title": "Человек, который вернул Петергоф // К 90-летию Вадима Знаменова",
           "summary": "17 декабря 2026 года легендарному директору ГМЗ «Петергоф» Вадиму Знаменову исполнилось бы 90 лет. В 1965-м он пришел в Петергоф главным хранителем разоренного войной музея — «залы есть, а вещей нет»,— и за три десятилет",
           "url": "https://www.kommersant.ru/doc/9186606",
@@ -999,59 +1047,11 @@
           "categoryId": "entertainment",
           "categoryName": "Развлечения",
           "categorySlug": "entertainment"
-        },
-        {
-          "id": "entertainment-1-1797453559000",
-          "title": "«Ялтинский залив» Айвазовского продали в Нью-Йорке за $1,9 млн",
-          "summary": "За картину Ивана Айвазовского «Ялтинский залив» на торгах галереи A La Vieille Russie в Нью-Йорке заплатили $1,9 млн. Перед аукционом ее оценивали в $600–800 тыс.",
-          "url": "https://www.kommersant.ru/doc/9186939",
-          "image": "https://im2.kommersant.ru/SocialPics/9186939_49_0_1217311884",
-          "publishedAt": "2026-12-16T20:39:19.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "entertainment",
-          "categoryName": "Развлечения",
-          "categorySlug": "entertainment"
-        },
-        {
-          "id": "entertainment-2-1797440315000",
-          "title": "Совмещенные ценности // В Большом театре показали «Скифов» и «Весну священную»",
-          "summary": "На Новой сцене Большого театра представили две балетные премьеры. Мариинский театр привез «Скифов» Прокофьева в постановке Юрия Посохова, Большой показал «Весну священную» Стравинского в версии дебютанта Игоря Клинского.",
-          "url": "https://www.kommersant.ru/doc/9186756",
-          "image": "https://im2.kommersant.ru/SocialPics/9186756_49_3276580_900754787",
-          "publishedAt": "2026-12-16T16:58:35.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "entertainment",
-          "categoryName": "Развлечения",
-          "categorySlug": "entertainment"
-        },
-        {
-          "id": "entertainment-3-1797437771000",
-          "title": "Bild: Metallica заработала за один концерт рекордные €13,5 млн",
-          "summary": "Группа Metallica побила собственный рекорд, заработав €13,5 млн за один концерт. Об этом сообщает немецкая Bild со ссылкой на данные Touring Data.",
-          "url": "https://www.kommersant.ru/doc/9186764",
-          "image": "https://im2.kommersant.ru/SocialPics/9186764_49_3276617_1859768157",
-          "publishedAt": "2026-12-16T16:16:11.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "entertainment",
-          "categoryName": "Развлечения",
-          "categorySlug": "entertainment"
-        },
-        {
-          "id": "entertainment-4-1797434875000",
-          "title": "Молодой да раненый // «Маскарад» Лермонтова поставили в Красноярске",
-          "summary": "В Красноярском драматическом театре им. А. С. Пушкина, одном из лучших театров Сибири, сыграли премьеру лермонтовского «Маскарада» в постановке главного режиссера театра Олега Рыбкина: демоническому игроку Арбенину в нем",
-          "url": "https://www.kommersant.ru/doc/9186734",
-          "image": "https://im2.kommersant.ru/SocialPics/9186734_49_3276564_168461476",
-          "publishedAt": "2026-12-16T15:27:55.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "entertainment",
-          "categoryName": "Развлечения",
-          "categorySlug": "entertainment"
         }
       ]
     },
     "sports": {
-      "lastFetchAt": "2026-12-17T14:43:27.429Z",
+      "lastFetchAt": "2026-12-17T20:06:11.055Z",
       "intervalHours": 2,
       "source": "Sports.ru",
       "siteUrl": "https://www.sports.ru",
@@ -1059,60 +1059,60 @@
       "slug": "sports",
       "articles": [
         {
-          "id": "sports-0-1797518280000",
-          "title": "Лев Лазарев: «Доволен прокатом, учитывая, что я готовился к короткой программе один день. Лучший прокат в сезоне, я считаю»",
-          "summary": "Фигурист Лев Лазарев поделился впечатлениями от проката короткой программы на чемпионате России в Челябинске (101,59 балла). «Впечатления очень хорошие, очень рад, что пробил 100 баллов. В целом, я доволен прокатом, учит",
-          "url": "https://www.sports.ru/figure-skating/1117474699-lev-lazarev-dovolen-prokatom-uchityvaya-chto-ya-gotovilsya-k-korotkoj-.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/747/469/9/share/c4204a_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-17T14:38:00.000Z",
-          "source": "Sports.ru",
-          "categoryId": "sports",
-          "categoryName": "Спорт",
-          "categorySlug": "sports"
-        },
-        {
-          "id": "sports-1-1797518100000",
+          "id": "sports-0-1797537660000",
           "title": "Кубок Испании. 1/16 финала. «Реал» в гостях у «Авилы» из 4-го дивизиона, «Атлетик» против «Гранады»",
           "summary": "15 декабря « Барселона » разгромила «Сарагосу» из 3-го дивизиона (3:0) на выезде в рамках 1/16 финала Кубка Испании. 16 декабря « Реал Сосьедад » Арсена Захаряна обыграл «Реус Реддис» из 4-го дивизиона (2:1), « Атлетико ",
           "url": "https://www.sports.ru/football/1117471026-kubok-ispanii-1-16-finala-barselona-v-gostyax-u-saragosy-atletiko-i-ar.html",
           "image": "https://www.sports.ru/dynamic_images/news/111/747/102/6/share/e5fb90_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-17T14:35:00.000Z",
+          "publishedAt": "2026-12-17T20:01:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-2-1797518100000",
-          "title": "Тренер «Рубина» Кузьмин встретился с главой Татарстана: «Рустам Минниханов поздравил специалиста с назначением, пожелал успехов в работе и новых побед»",
-          "summary": "Главный тренер «Рубина» Олег Кузьмин встретился с главой Татарстана Рустамом Миннихановым. Встреча состоялась в Доме Правительства Республики Татарстан. На мероприятии также присутствовали заместитель премьер-министра ре",
-          "url": "https://www.sports.ru/football/1117474695-trener-rubina-kuzmin-vstretilsya-s-glavoj-tatarstana-rustam-minnixanov.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/747/469/5/share/bfdf06_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-17T14:35:00.000Z",
+          "id": "sports-1-1797537660000",
+          "title": "Человека, проникшего на базу «Баварии», задержали. Спецназовцы дважды выстрелили в него из электрошокера, когда он спустился, его увезли на машине скорой помощи с переохлаждением",
+          "summary": "Человека, пробравшегося на базу «Баварии», задержала полиция. Напомним, неизвестный мужчина в маске забрался на мачту освещения на высоту около десяти метров, после чего потребовал разговора с Йозуа Киммихом. Капитан «Ба",
+          "url": "https://www.sports.ru/football/1117475161-cheloveka-pronikshego-na-bazu-bavarii-zaderzhali-specznazovczy-dvazhdy.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/747/516/1/share/099102_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-17T20:01:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-3-1797517800000",
-          "title": "Зенит – Локомотив-Кубань: смотреть онлайн прямую трансляцию матча, 17 декабря 2026",
-          "summary": "Сегодня, 17 декабря, « Зенит » и « Локомотив-Кубань » сыграют в рамках Единой Лиги ВТБ . Матч начнется в 19:00 по московскому времени и пройдет на « КСК Арене ». Где смотреть прямую трансляцию матча «Зенит» – «Локомотив-",
-          "url": "https://www.sports.ru/basketball/1117470856-zenit-lokomotiv-kuban-smotret-onlajn-pryamuyu-translyacziyu-matcha-17-.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/747/085/6/share/061281_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
+          "id": "sports-2-1797537600000",
+          "title": "Ореховский о победе над «Металлургом»: «Первый период был скомканным, со второго «Динамо» все наладило. Движением команды я доволен, а содержанием игры – нет»",
+          "summary": "Главный тренер московского « Динамо » Олег Ореховский поблагодарил болельщиков после победы над « Металлургом » (3:2) в матче Фонбет Чемпионата КХЛ. «Хотел бы поблагодарить болельщиков. Я благодарю за то, что после матча",
+          "url": "https://www.sports.ru/hockey/1117475181-orexovskij-o-pobede-nad-metallurgom-pervyj-period-byl-skomkannym-so-vt.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/747/518/1/share/70489a_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-17T20:00:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-4-1797517800000",
-          "title": "Зенит-Казань – Факел Ямал: смотреть онлайн прямую трансляцию матча, 17.12.2026",
-          "summary": "В четверг, 17 декабря, Зенит-Казань примет Факел Ямал из Нового Уренгоя в 14-м туре чемпионата России по волейболу среди мужчин . Матч пройдет в Центре волейбола в Казани и начнется в 19:00 по московскому времени. Где см",
-          "url": "https://www.sports.ru/volleyball/1117473317-zenit-kazan-fakel-yamal-smotret-onlajn-pryamuyu-translyacziyu-matcha-1.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/747/331/7/share/487e5b_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
+          "id": "sports-3-1797537600000",
+          "title": "Лига конференций. 6-й тур. «Монако» Головина играет с «Линкольном», «Кайрат» против «Твенте», «Аталанта» принимает «Мьелльбю», «Црвена Звезда» – «Трабзонспор»",
+          "summary": "В 6-м туре общего этапа Лиги конференций « Монако » Александра Головина играет с «Линкольном», «Аталанта» принимает «Мьелльбю», « Кайрат » встречается с «Твенте», « Црвена Звезда » – с «Трабзонспором». Лига конференций О",
+          "url": "https://www.sports.ru/football/1117474207-liga-konferenczij-6-j-tur-atalanta-primet-melbyu-monako-sygraet-s-link.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/747/420/7/share/ba7c94_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-17T20:00:00.000Z",
+          "source": "Sports.ru",
+          "categoryId": "sports",
+          "categoryName": "Спорт",
+          "categorySlug": "sports"
+        },
+        {
+          "id": "sports-4-1797537060000",
+          "title": "«Газпром» – это Старки, «Лукойл» – Ланнистеры». Сын Семака сравнил спонсоров «Зенита» и «Спартака» с великими домами из «Игры Престолов»",
+          "summary": "Сын главного тренера «Зенита» Сергея Семака сравнил « Газпром » и « Лукойл » с героями «Игры Престолов». Историей об этом в своем профиле в Instagram поделилась жена тренера Анна Семак. «Обожаю чувство юмора наших детей.",
+          "url": "https://www.sports.ru/football/1117475160-gazprom-eto-starki-lukojl-lannistery-syn-semaka-sravnil-sponsorov-zeni.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/747/516/0/share/f14245_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-17T19:51:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
@@ -1379,7 +1379,7 @@
       ]
     },
     "politics": {
-      "lastFetchAt": "2026-12-17T14:43:50.134Z",
+      "lastFetchAt": "2026-12-17T20:06:12.579Z",
       "intervalHours": 2,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -1387,60 +1387,60 @@
       "slug": "politics",
       "articles": [
         {
-          "id": "politics-0-1797518412000",
-          "title": "Путин обратился к российским военным",
+          "id": "politics-0-1797537758000",
+          "title": "Иран назвал условие завершения войны с США",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/17/putin-obratilsya-k-rossiyskim-voennym/",
-          "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217174114459/pic_de11ab778052ca225915a0f64bae5218.jpg",
-          "publishedAt": "2026-12-17T14:40:12.000Z",
+          "url": "https://lenta.ru/news/2026/12/17/iran-nazval-uslovie-zaversheniya-voyny-s-ssha/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/23/20261217230239901/pic_0dedab34845b298c5c7e6c365f3fbeeb.jpg",
+          "publishedAt": "2026-12-17T20:02:38.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-1-1797518408000",
-          "title": "Раскрыта сумма взятки замминистра финансов российского региона",
+          "id": "politics-1-1797537716000",
+          "title": "Госдеп США принял экстренное решение из-за возможного взлома",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/17/raskryta-summa-vzyatki-zamministra-finansov-rossiyskogo-regiona/",
-          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
-          "publishedAt": "2026-12-17T14:40:08.000Z",
+          "url": "https://lenta.ru/news/2026/12/18/gosdep-ssha-prinyal-ekstrennoe-reshenie-iz-za-vozmozhnogo-vzloma/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/23/20261217230100132/pic_bd7124b6a58b9f21774a90ac91be8f0b.jpg",
+          "publishedAt": "2026-12-17T20:01:56.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-2-1797518301000",
-          "title": "Москвичам массово расхотели делать скидки на квартиры",
+          "id": "politics-2-1797537420000",
+          "title": "Медведев назвал хорошим известием запрет ЕС выдавать визы бойцам СВО",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/17/moskvicham-massovo-rashoteli-delat-skidki-na-kvartiry/",
-          "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217172542978/pic_4df18a040df22b95536dd63173059fd3.jpg",
-          "publishedAt": "2026-12-17T14:38:21.000Z",
+          "url": "https://lenta.ru/news/2026/12/17/medvedev-nazval-horoshim-izvestiem-zapret-es-vydavat-vizy-boytsam-svo/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/22/20261217225058325/pic_7363a04d85ebac96bddb7bd2209112aa.jpg",
+          "publishedAt": "2026-12-17T19:57:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-3-1797518220000",
-          "title": "Путин резко высказался о возможности вторжения России в страны НАТО",
+          "id": "politics-3-1797536820000",
+          "title": "Мужчина отправил женщину мыть посуду и лишился работы",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/17/putin-rezko-vyskazalsya-o-vozmozhnosti-vtorzheniya-rossii-v-strany-nato/",
-          "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217173941094/pic_a49414a6d47485b182bcacac8085ecce.jpg",
-          "publishedAt": "2026-12-17T14:37:00.000Z",
+          "url": "https://lenta.ru/news/2026/12/17/muzhchina-otpravil-zhenschinu-myt-posudu-i-lishilsya-raboty/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/22/20261217224859815/pic_33aaa8f2f83718955027bbfa5236015b.jpg",
+          "publishedAt": "2026-12-17T19:47:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-4-1797518220000",
-          "title": "Путин раскрыл площадь занятых российскими военными территорий в зоне СВО с начала года",
+          "id": "politics-4-1797536160000",
+          "title": "Мерц заявил о «новой фазе» в конфликте на Украине",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/17/putin-raskryl-ploschad-zanyatyh-rossiyskimi-voennymi-territoriy-v-zone-svo-s-nachala-goda/",
-          "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217173829002/pic_ac8c3e9d0df0e9a7abdc577cf6d83f2f.jpg",
-          "publishedAt": "2026-12-17T14:37:00.000Z",
+          "url": "https://lenta.ru/news/2026/12/17/merts-zayavil-o-novoy-faze-v-konflikte-na-ukraine/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/22/20261217223302190/pic_ec0b7268c03ba4f8b24ada9f44f1a12e.jpg",
+          "publishedAt": "2026-12-17T19:36:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
@@ -1449,7 +1449,7 @@
       ]
     },
     "education": {
-      "lastFetchAt": "2026-12-17T07:53:55.025Z",
+      "lastFetchAt": "2026-12-17T20:06:37.487Z",
       "intervalHours": 8,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -1528,7 +1528,7 @@
       ]
     },
     "realestate": {
-      "lastFetchAt": "2026-12-17T07:53:55.934Z",
+      "lastFetchAt": "2026-12-17T20:06:38.343Z",
       "intervalHours": 8,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -1536,7 +1536,19 @@
       "slug": "realestate",
       "articles": [
         {
-          "id": "realestate-0-1797489155000",
+          "id": "realestate-0-1797495411000",
+          "title": "Хуснуллин назвал три фактора доступности жилья",
+          "summary": "",
+          "url": "https://www.vedomosti.ru/realty/news/2026/12/17/1421578-tri-faktora",
+          "image": "https://cdn5.vedomosti.ru/image/2026/9r/nhn6t/normal-ufz.jpg",
+          "publishedAt": "2026-12-17T08:16:51.000Z",
+          "source": "Ведомости",
+          "categoryId": "realestate",
+          "categoryName": "Недвижимость",
+          "categorySlug": "realestate"
+        },
+        {
+          "id": "realestate-1-1797489155000",
           "title": "Файзуллин: рост тарифов ЖКХ должен быть обоснованным",
           "summary": "",
           "url": "https://www.vedomosti.ru/society/news/2026/12/17/1421552-rost-tarifov",
@@ -1548,7 +1560,7 @@
           "categorySlug": "realestate"
         },
         {
-          "id": "realestate-1-1797487197000",
+          "id": "realestate-2-1797487197000",
           "title": "Путин: вопрос расселения аварийного жилья нужно «дожимать»",
           "summary": "",
           "url": "https://www.vedomosti.ru/politics/news/2026/12/17/1421546-vopros-rasseleniya",
@@ -1560,7 +1572,7 @@
           "categorySlug": "realestate"
         },
         {
-          "id": "realestate-2-1797455491000",
+          "id": "realestate-3-1797455491000",
           "title": "На месте бывшего кинотеатра «Аврора» в Теплом Стане появится жилой комплекс",
           "summary": "Его строительством будет заниматься ADG Group",
           "url": "https://www.vedomosti.ru/realty/articles/2026/12/17/1421498-na-meste-kinoteatra-avrora-poyavitsya-kompleks",
@@ -1572,7 +1584,7 @@
           "categorySlug": "realestate"
         },
         {
-          "id": "realestate-3-1797455472000",
+          "id": "realestate-4-1797455472000",
           "title": "В России растет доля строящихся с переносом сроков ввода новостроек",
           "summary": "Девелоперы не спешат завершать свои проекты из-за плохих продаж",
           "url": "https://www.vedomosti.ru/realty/articles/2026/12/17/1421495-rastet-dolya-stroyaschihsya-s-perenosom-novostroek",
@@ -1582,29 +1594,54 @@
           "categoryId": "realestate",
           "categoryName": "Недвижимость",
           "categorySlug": "realestate"
-        },
-        {
-          "id": "realestate-4-1797370836000",
-          "title": "Столичная мэрия и Capital Group готовы продать проекты двух небоскребов",
-          "summary": "Покупатель площадок сможет построить рядом с «Москва-сити» более 300 000 кв. м жилья и коммерческой недвижимости",
-          "url": "https://www.vedomosti.ru/realty/articles/2026/12/16/1421140-meriya-capital-group-gotovi-prodat-proekti",
-          "image": "https://cdn5.vedomosti.ru/image/2026/9p/1d2w9v/normal-1rlx.jpg",
-          "publishedAt": "2026-12-15T21:40:36.000Z",
-          "source": "Ведомости",
-          "categoryId": "realestate",
-          "categoryName": "Недвижимость",
-          "categorySlug": "realestate"
         }
       ]
     },
     "travel": {
-      "lastFetchAt": "2026-12-17T07:53:58.106Z",
+      "lastFetchAt": "2026-12-17T20:06:39.470Z",
       "intervalHours": 8,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
       "name": "Путешествия",
       "slug": "travel",
-      "articles": []
+      "articles": [
+        {
+          "id": "travel-0-1797523380000",
+          "title": "Турист ушел под воду на глазах у друзей в Таиланде",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/12/17/turist-ushel-pod-vodu-na-glazah-u-druzey-v-tailande/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217171105007/pic_9d730007e59f8a5c7b1eac3130b39816.jpg",
+          "publishedAt": "2026-12-17T16:03:00.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "travel",
+          "categoryName": "Путешествия",
+          "categorySlug": "travel"
+        },
+        {
+          "id": "travel-1-1797519240000",
+          "title": "Россиянам дали советы по защите дома на время новогоднего отпуска",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/12/17/rossiyanam-dali-sovety-po-zaschite-doma-na-vremya-novogodnego-otpuska/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217171137894/pic_f4cdfc85790264f611349e61f20d5714.jpg",
+          "publishedAt": "2026-12-17T14:54:00.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "travel",
+          "categoryName": "Путешествия",
+          "categorySlug": "travel"
+        },
+        {
+          "id": "travel-2-1797513000000",
+          "title": "Турист из Европы поехал на отдых в Таиланд и был найден бездыханным",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/12/17/turist-iz-evropy-poehal-na-otdyh-v-tailand-i-byl-nayden-bezdyhannym/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/16/20261217160531629/pic_459d3ecbb36e2013c7ed1ec8c31df8e5.jpg",
+          "publishedAt": "2026-12-17T13:10:00.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "travel",
+          "categoryName": "Путешествия",
+          "categorySlug": "travel"
+        }
+      ]
     },
     "basketball": {
       "lastFetchAt": "2026-12-17T14:43:48.753Z",
@@ -1713,7 +1750,7 @@
       ]
     },
     "svo": {
-      "lastFetchAt": "2026-12-17T14:44:00.058Z",
+      "lastFetchAt": "2026-12-17T20:06:23.955Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1721,96 +1758,96 @@
       "slug": "svo",
       "articles": [
         {
-          "id": "svo-0-1797518555000",
-          "title": "Для освобождения ДНР осталось взять последний рубеж ВСУ, заявил Белоусов",
+          "id": "svo-0-1797536358000",
+          "title": "Глава Калмыкии доложил Путину о помощи подшефному району ЛНР",
           "summary": "",
-          "url": "https://ria.ru/20261217/belousov-2139205157.html",
-          "image": "https://cdnn21.imgria.ru/images/sharing/article/2139205157.jpg?21245940441797518587",
-          "publishedAt": "2026-12-17T14:42:35.000Z",
+          "url": "https://ria.ru/20261217/khasikov-2139310814.html",
+          "image": "https://cdnn21.imgria.ru/images/sharing/article/2139310814.jpg?21393074721797536359",
+          "publishedAt": "2026-12-17T19:39:18.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-1-1797518522000",
-          "title": "Укомплектованность ВСУ неуклонно снижается, заявил Белоусов",
+          "id": "svo-1-1797534276000",
+          "title": "ЦСКА всухую уступил \"Торпедо\"",
           "summary": "",
-          "url": "https://ria.ru/20261217/belousov-2139204499.html",
-          "image": "https://cdnn21.imgria.ru/images/sharing/article/2139204499.jpg?20945251661797518523",
-          "publishedAt": "2026-12-17T14:42:02.000Z",
+          "url": "https://ria.ru/20261217/tsska-2139306611.html",
+          "image": "https://cdnn21.imgria.ru/images/rsport/112699/90/1126999045_0:0:1352:762_650x0_80_0_0_bb01a9d1b153440bcc6358f5d9bf4e9e.jpg",
+          "publishedAt": "2026-12-17T19:04:36.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-2-1797518437000",
-          "title": "В Белгородской области мужчина пострадал при атаке ВСУ на дом",
+          "id": "svo-2-1797533607000",
+          "title": "Путин: для полного контроля над ДНР осталось занять около 2 тыс. кв. км",
+          "summary": "Российским войскам осталось продвинуться еще примерно на 2 тыс. кв. км, чтобы полностью контролировать Донецкую Народную Республику. Об этом заявил президент России Владимир Путин.",
+          "url": "https://www.kommersant.ru/doc/9187960",
+          "image": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/17/KMO_210479_00096_1_t219_215232.jpg",
+          "publishedAt": "2026-12-17T18:53:27.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-3-1797533404000",
+          "title": "В ДНР один человек погиб при аварии на шахте",
           "summary": "",
-          "url": "https://ria.ru/20261217/ataka-2139203257.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0a/06/2122500908_0:132:3148:1903_650x0_80_0_0_b9c73fa01af786a8153c5682a9adb533.jpg",
-          "publishedAt": "2026-12-17T14:40:37.000Z",
+          "url": "https://ria.ru/20261217/dnr-2139304899.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/08/0e/2110898446_0:141:3140:1907_650x0_80_0_0_765eb71b47caaed0d4566cb08aae9b8e.jpg",
+          "publishedAt": "2026-12-17T18:50:04.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-3-1797518032000",
-          "title": "Путин сообщил, сколько территории осталось занять в ДНР",
-          "summary": "Вооруженные силы России за этот год взяли под контроль в ДНР около,52 тыс.",
-          "url": "https://www.rbc.ru/politics/17/12/2026/6b23f251a4a78f038b419132",
-          "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/32/337975180668325.jpeg",
-          "publishedAt": "2026-12-17T14:33:52.000Z",
-          "source": "РБК",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-4-1797517980000",
-          "title": "Путин потребовал от военных выполнения всех задач СВО",
-          "summary": "Все задачи специальной военной операции должны быть выполнены, заявил президент Владимир Путин на расширенном заседании коллегии Минобороны.\"Важно сосредоточить усилия на следующих направлениях.",
-          "url": "https://www.interfax.ru/russia/1136302",
-          "image": "https://www.interfax.ru/aspimg/1136302.jpg",
-          "publishedAt": "2026-12-17T14:33:00.000Z",
+          "id": "svo-4-1797529320000",
+          "title": "Минобороны РФ сообщило о поражении в четверг 26 украинских беспилотников",
+          "summary": "Минобороны России сообщило, что в течение дня в период с 8:00 20:00 дежурными силами ПВО перехвачены и уничтожены 26 украинских беспилотных летательных аппаратов самолетного типа.",
+          "url": "https://www.interfax.ru/russia/1136366",
+          "image": "https://www.interfax.ru/aspimg/1136366.jpg",
+          "publishedAt": "2026-12-17T17:42:00.000Z",
           "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-5-1797517800000",
-          "title": "Президент России назвал приоритетом заботу об участниках СВО",
-          "summary": "Президент Владимир Путин на расширенной коллегии Минобороны назвал безусловным приоритетом заботу об участниках специальной военной операции, их семьях и поручил принимать меры, чтобы решать оставшиеся социальные вопросы",
-          "url": "https://www.interfax.ru/russia/1136301",
-          "image": "https://www.interfax.ru/aspimg/1136301.jpg",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
-          "source": "Интерфакс",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-6-1797517752000",
-          "title": "ВС России поставили под контроль в ДНР 2,5 тысячи квадратных километров",
+          "id": "svo-5-1797529014000",
+          "title": "Силы ПВО за день уничтожили 26 украинских беспилотников над регионами",
           "summary": "",
-          "url": "https://ria.ru/20261217/dnr-2139196813.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0c/04/2136071600_0:160:3071:1887_650x0_80_0_0_aa533e48c93a48eeeafe31e371d7f7c6.jpg",
-          "publishedAt": "2026-12-17T14:29:12.000Z",
+          "url": "https://ria.ru/20261217/pvo-2139294824.html",
+          "image": "https://cdnn21.imgria.ru/images/108459/83/1084598369_0:161:3071:1888_650x0_80_0_0_53a9d7024d0d479a4f8f3fa3c7d1d836.jpg",
+          "publishedAt": "2026-12-17T17:36:54.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-7-1797517644000",
-          "title": "Россия гордится участниками спецоперации, заявил Путин",
+          "id": "svo-6-1797528079000",
+          "title": "В Брянской области при атаке дрона ВСУ погиб мужчина",
           "summary": "",
-          "url": "https://ria.ru/20261217/rossija-2139195248.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0c/02/2135601093_0:0:3088:1737_650x0_80_0_0_0dc50989a699b2a8f12ab1b2bc783505.jpg",
-          "publishedAt": "2026-12-17T14:27:24.000Z",
+          "url": "https://ria.ru/20261217/ataka-2139292467.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/05/1a/2094834393_0:158:3077:1889_650x0_80_0_0_071350de247b4d957384011d70e9961c.jpg",
+          "publishedAt": "2026-12-17T17:21:19.000Z",
+          "source": "РИА Новости",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-7-1797527683000",
+          "title": "\"Уступи Донбасс\". Во Франции жестко ответили на мольбы Зеленского",
+          "summary": "",
+          "url": "https://ria.ru/20261217/zelenskiy-2139291232.html",
+          "image": "https://cdnn21.imgria.ru/images/sharing/article/2139291232.jpg?20998471591797535335",
+          "publishedAt": "2026-12-17T17:14:43.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
@@ -1819,7 +1856,7 @@
       ]
     },
     "security-services": {
-      "lastFetchAt": "2026-12-17T14:44:10.457Z",
+      "lastFetchAt": "2026-12-17T20:06:35.744Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1827,73 +1864,85 @@
       "slug": "security-services",
       "articles": [
         {
-          "id": "security-services-0-1797518580000",
-          "title": "Белоусов рассказал о потерях ВСУ за 2026 год",
-          "summary": "",
-          "url": "https://ria.ru/20261217/vsu-2139205459.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/04/02/2084804002_151:0:2500:1321_650x0_80_0_0_31e21d94f362c7bfd6c71e3e9811abb8.jpg",
-          "publishedAt": "2026-12-17T14:43:00.000Z",
-          "source": "РИА Новости",
+          "id": "security-services-0-1797532059000",
+          "title": "Главком ВКС России Чайко получил звание генерала армии",
+          "summary": "Главнокомандующему Воздушно-космическими силами России Александру Чайко присвоено воинское звание генерал армии. Это следует из данных на сайте Минобороны России.",
+          "url": "https://www.kommersant.ru/doc/9187940",
+          "image": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/17/KMO_205215_00076_2_t219_215753.jpg",
+          "publishedAt": "2026-12-17T18:27:39.000Z",
+          "source": "Коммерсантъ",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-1-1797518578000",
-          "title": "Белоусов заявил о значительном снижении боевого потенциала ВСУ",
-          "summary": "",
-          "url": "https://ria.ru/20261217/belousov-2139205364.html",
-          "image": "https://cdnn21.imgria.ru/images/sharing/article/2139205364.jpg?20945251661797518579",
-          "publishedAt": "2026-12-17T14:42:58.000Z",
-          "source": "РИА Новости",
+          "id": "security-services-1-1797531600000",
+          "title": "Главком ВКС повышен в звании до генерала армии",
+          "summary": "Главнокомандующему Воздушно-космическими силами России Александру Чайко присвоено воинское звание генерал армии, следует из информации, разменной на сайте Минобороны РФ.",
+          "url": "https://www.interfax.ru/russia/1136370",
+          "image": "https://www.interfax.ru/aspimg/1136370.jpg",
+          "publishedAt": "2026-12-17T18:20:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-3-1797518549000",
-          "title": "Белоусов рассказал о росте темпов наступления ВС России",
-          "summary": "",
-          "url": "https://ria.ru/20261217/belousov-2139205067.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0c/11/2139082347_0:263:3072:1991_650x0_80_0_0_b5f1c54c8c6a5b5e54dd42276bc7f254.jpg",
-          "publishedAt": "2026-12-17T14:42:29.000Z",
-          "source": "РИА Новости",
+          "id": "security-services-3-1797528084000",
+          "title": "Белоусов оценил расходы бюджета на оборону в 8% от ВВП",
+          "summary": "Принят ряд мер, которые позволили ограничить бюджетные расходы на военные нужды уровнем порядка 8% от ВВП, сообщил глава Минобороны",
+          "url": "https://www.rbc.ru/economics/17/12/2026/6b24147ca57774475824923e",
+          "image": "https://s0.rbk.ru/v6_top_pics/media/img/8/06/437975284736068.jpeg",
+          "publishedAt": "2026-12-17T17:21:24.000Z",
+          "source": "РБК",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-5-1797518506000",
-          "title": "ВС России наращивают темпы наступления, заявил Белоусов",
-          "summary": "",
-          "url": "https://ria.ru/20261217/belousov-2139204400.html",
-          "image": "https://cdnn21.imgria.ru/images/07e8/0c/10/1989483600_0:0:3214:1808_650x0_80_0_0_2fb0172284496b2eb2135666a95b2045.jpg",
-          "publishedAt": "2026-12-17T14:41:46.000Z",
-          "source": "РИА Новости",
+          "id": "security-services-4-1797527488000",
+          "title": "Суд рассмотрит ходатайство об аресте бывшего ректора РХТУ и депутата Госдумы",
+          "summary": "В Тверской суд Москвы поступило ходатайство столичного ГСУ ГУ МВД об избрании меры пресечения в виде содержания под стражей бывшего депутата Госдумы, экс-ректора Российского химико-технологического университета (РХТУ) Ал",
+          "url": "https://www.kommersant.ru/doc/9187857",
+          "image": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/17/KMO_206771_00050_1_t219_201956.jpg",
+          "publishedAt": "2026-12-17T17:11:28.000Z",
+          "source": "Коммерсантъ",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-6-1797518489000",
-          "title": "ВС России освободили 12 крупных городов в 2026 году, заявил Белоусов",
+          "id": "security-services-5-1797527100000",
+          "title": "Крупномасштабная война НАТО с Россией, развертывание «Сармата» и последний рубеж ВСУ. Ключевые заявления Путина и Белоусова",
           "summary": "",
-          "url": "https://ria.ru/20261217/vs-rossii-2139203962.html",
-          "image": "https://cdnn21.imgria.ru/images/sharing/article/2139203962.jpg?20945251661797518491",
-          "publishedAt": "2026-12-17T14:41:29.000Z",
-          "source": "РИА Новости",
+          "url": "https://lenta.ru/news/2026/12/17/long-krupnomasshtabnaya-voyna-nato-s-rossiey-razvertyvanie-sarmata-i-posledniy-rubezh-vsu-klyuchevye-zayavleniya-putina-i-belousova/",
+          "image": "https://icdn.lenta.ru/images/2026/12/17/19/20261217193349737/pic_363a79d2fd04a64b617cd6fa1c0053f8.jpg",
+          "publishedAt": "2026-12-17T17:05:00.000Z",
+          "source": "Lenta.ru",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-7-1797518462000",
-          "title": "Приоритетом деятельности МО остается достижение целей СВО, заявил Белоусов",
-          "summary": "",
-          "url": "https://ria.ru/20261217/belousov-2139203646.html",
-          "image": "https://cdnn21.imgria.ru/images/07e8/05/0d/1945500569_0:74:3055:1792_650x0_80_0_0_c95e998251c9e200c8e87f6d8295557e.jpg",
-          "publishedAt": "2026-12-17T14:41:02.000Z",
-          "source": "РИА Новости",
+          "id": "security-services-6-1797525771000",
+          "title": "Белоусов заявил о попытках НАТО превратить Арктику в «театр боевых действий»",
+          "summary": "Министр обороны Андрей Белоусов заявил о необходимости модернизировать Вооруженные силы и увеличивать их боевые возможности. Это, по его словам, обусловлено внешними угрозами, в том числе готовностью Североатлантического",
+          "url": "https://www.kommersant.ru/doc/9187840",
+          "image": "https://im2.kommersant.ru/SocialPics/9187840_49_0_714908278",
+          "publishedAt": "2026-12-17T16:42:51.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-7-1797525000000",
+          "title": "Белоусов заявил о формировании нового вида обеспечения войск",
+          "summary": "Министр обороны РФ Андрей Белоусов заявил, что в вооруженных силах ведется формирование информационно-технологического обеспечения войск.\"Начали формировать новый вид обеспечения войск - информационно-технологического об",
+          "url": "https://www.interfax.ru/russia/1136357",
+          "image": "https://www.interfax.ru/aspimg/1136357.jpg",
+          "publishedAt": "2026-12-17T16:30:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
