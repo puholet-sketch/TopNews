@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-27T01:05:11.442Z",
-  "lastRunAt": "2026-12-27T01:05:11.442Z",
+  "updatedAt": "2026-12-27T07:57:08.105Z",
+  "lastRunAt": "2026-12-27T07:57:08.105Z",
   "totalCategories": 26,
   "fetchedNow": [
+    "it",
     "ai",
+    "cybersecurity",
     "business",
+    "startups",
     "science",
+    "medicine",
     "health",
+    "environment",
     "energy",
     "space",
     "automotive",
+    "gaming",
+    "entertainment",
     "sports",
+    "skiing",
     "mma",
     "basketball",
     "politics",
     "svo",
-    "security-services"
-  ],
-  "skippedNow": [
-    "it",
-    "cybersecurity",
-    "startups",
-    "medicine",
-    "environment",
-    "gaming",
-    "entertainment",
-    "football-russia",
-    "skiing",
+    "security-services",
     "education",
     "law",
     "realestate",
     "travel"
   ],
+  "skippedNow": [
+    "football-russia"
+  ],
   "failedNow": [],
   "categories": {
     "it": {
-      "lastFetchAt": "2026-12-26T21:09:50.059Z",
+      "lastFetchAt": "2026-12-27T07:55:31.984Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -43,7 +43,19 @@
       "slug": "it",
       "articles": [
         {
-          "id": "it-0-1798314032000",
+          "id": "it-0-1798352714000",
+          "title": "Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14",
+          "summary": "Современное ООП в C#. Новые фишки из C# 9-14. Ключевое слово field, record-классы, with, первичные конструкторы и partial-свойства. Нововведения C# за последние версии Читать далее",
+          "url": "https://habr.com/ru/articles/1125518/?utm_campaign=1125518&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/0c/25/23/0c25234c43e6c08532e0448c899fda76.jpg",
+          "publishedAt": "2026-12-27T06:25:14.000Z",
+          "source": "Хабр",
+          "categoryId": "it",
+          "categoryName": "IT и технологии",
+          "categorySlug": "it"
+        },
+        {
+          "id": "it-1-1798314032000",
           "title": "Прошивка иглой и медной проволокой: как в 1969 году собирали память для полёта на Луну",
           "summary": "Когда говорят о высадке человека на Луну в июле 1969 года, обычно вспоминают гигантскую ракету «Сатурн-5» и стальные нервы Нила Армстронга. Но вся эта конструкция из металла и топлива не смогла бы мягко сесть в Море Спок",
           "url": "https://habr.com/ru/articles/1125536/?utm_campaign=1125536&utm_source=habrahabr&utm_medium=rss",
@@ -55,7 +67,7 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-1-1798310644000",
+          "id": "it-2-1798310644000",
           "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
           "summary": "Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После первых двенадцати я бы выбрал Mistral. П",
           "url": "https://habr.com/ru/articles/1124916/?utm_campaign=1124916&utm_source=habrahabr&utm_medium=rss",
@@ -67,7 +79,7 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-2-1798300241000",
+          "id": "it-3-1798300241000",
           "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
           "summary": "Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, которы",
           "url": "https://habr.com/ru/articles/1125490/?utm_campaign=1125490&utm_source=habrahabr&utm_medium=rss",
@@ -79,8 +91,8 @@
           "categorySlug": "it"
         },
         {
-          "id": "it-3-1798295102000",
-          "title": "Как два корректно работающих процесса уничтожали настройки пользователя",
+          "id": "it-4-1798295102000",
+          "title": "Как два корректно работающих процесса уничтожали настройки пользователя",
           "summary": "В одном из моих проектов периодически сбрасывались пользовательские настройки. При этом файл оставался корректным, операции записи завершались успешно, а сама запись выполнялась посредством атомарной замены файла. Пробле",
           "url": "https://habr.com/ru/articles/1124482/?utm_campaign=1124482&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/b8/6e/10/b86e1060ee58b71df6800e053c1eec30.png",
@@ -89,23 +101,11 @@
           "categoryId": "it",
           "categoryName": "IT и технологии",
           "categorySlug": "it"
-        },
-        {
-          "id": "it-4-1798293901000",
-          "title": "Пишем один «exe», который работает почти на всех ARM-устройствах",
-          "summary": "Нет, это не шутка и не кликбейт. Такое действительно возможно благодаря преемственности архитектуры ARM — пусть и через небольшой хак. Недавно я рассказывал вам о том, как хакнул старый кнопочник от Samsung и превратил е",
-          "url": "https://habr.com/ru/companies/timeweb/articles/1124344/?utm_campaign=1124344&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/b5/04/21/b50421c00263b860fa0ca0fc6a10a4bb.jpg",
-          "publishedAt": "2026-12-26T14:05:01.000Z",
-          "source": "Хабр",
-          "categoryId": "it",
-          "categoryName": "IT и технологии",
-          "categorySlug": "it"
         }
       ]
     },
     "ai": {
-      "lastFetchAt": "2026-12-27T01:04:32.388Z",
+      "lastFetchAt": "2026-12-27T07:55:34.694Z",
       "intervalHours": 6,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -175,7 +175,7 @@
       ]
     },
     "cybersecurity": {
-      "lastFetchAt": "2026-12-26T17:02:58.719Z",
+      "lastFetchAt": "2026-12-27T07:55:36.350Z",
       "intervalHours": 12,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -183,60 +183,60 @@
       "slug": "cybersecurity",
       "articles": [
         {
-          "id": "cybersecurity-0-1798300991000",
-          "title": "Три браузера, три клавиатуры и три гигабайта Яндекса на новом телефоне",
-          "summary": "Представьте, что вы решили подарить маме новый телефон. В конце концов, новогодние праздники — повод неплохой, да и её глазам на новом, крупном, ярком экране будет легче разобрать имена в телефонной книге и кнопки в инте",
-          "url": "https://habr.com/ru/articles/1125504/?utm_campaign=1125504&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/a3/c5/ff/a3c5ffcc3bd14e17d9b4e94acf8a9272.png",
-          "publishedAt": "2026-12-26T16:03:11.000Z",
+          "id": "cybersecurity-0-1798357630000",
+          "title": "Microsoft раскрыла способы защиты от неисправленной уязвимости в протоколе Windows SMB",
+          "summary": "Microsoft предупредила пользователей о наличии неисправленной уязвимости в сетевом протоколе совместного доступа к файлам Server Message Block (SMB). Она позволяет злоумышленникам читать, изменять или удалять общие файлы",
+          "url": "https://habr.com/ru/articles/1125604/?utm_campaign=1125604&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/1a/9f/ec/1a9fec23cc6a97bd31bca6cb3ac28179.jfif",
+          "publishedAt": "2026-12-27T07:47:10.000Z",
           "source": "Хабр",
           "categoryId": "cybersecurity",
           "categoryName": "Кибербезопасность",
           "categorySlug": "cybersecurity"
         },
         {
-          "id": "cybersecurity-1-1798297205000",
-          "title": "Енот в шарфе критикует начальника, или Как мы сделали анонимные рабочие чаты",
-          "summary": "Представьте, что вы руководитель. Открываете рабочий чат и читаете переписку. Енот в шарфе Коллеги, а кто-нибудь вообще понимает, зачем мы взялись за новый проект? Сова в очках Если честно, последние пару месяцев я уже",
-          "url": "https://habr.com/ru/articles/1125376/?utm_campaign=1125376&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/d0/bb/83/d0bb839ed4210dded88c92c3ea29b980.png",
-          "publishedAt": "2026-12-26T15:00:05.000Z",
+          "id": "cybersecurity-1-1798348774000",
+          "title": "Вышел дистрибутив для пентестеров Kali Linux 2026.4",
+          "summary": "В конце декабря 2026 года состоялся релиз дистрибутива для экспертов по ИБ и пентестеров Kali Linux 2026.4 от команды Offensive Security. Проект основан на пакетной базе Debian и предназначен для тестирования систем на н",
+          "url": "https://habr.com/ru/articles/1125448/?utm_campaign=1125448&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/15/0f/77/150f77af396a023f0a0efd12c43dca60.jpg",
+          "publishedAt": "2026-12-27T05:19:34.000Z",
           "source": "Хабр",
           "categoryId": "cybersecurity",
           "categoryName": "Кибербезопасность",
           "categorySlug": "cybersecurity"
         },
         {
-          "id": "cybersecurity-2-1798275638000",
-          "title": "chillffi в DevOps для LLM: или как меня игнорирует Яндекс",
-          "summary": "24 сентября я сообщил в «Охоту за ошибками» Яндекса об обходе песочницы в ИИ-агенте Алисы: запущенный бинарный файл получал все capabilities, а ещё я увидел часть внутреннего кода. Финальный ответ пришёл на 84-й день при",
-          "url": "https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/d8/0c/d0/d80cd0c547c5c163d3251a6ff2c19cd1.png",
-          "publishedAt": "2026-12-26T09:00:38.000Z",
+          "id": "cybersecurity-2-1798344703000",
+          "title": "Как я дал ИИ-агенту root на трёх сотнях серверов и что его на самом деле ограничивает",
+          "summary": "Сначала я дал ИИ-агенту доступ к серверам только на чтение. Через два месяца выдал root. Рассказываю, почему пришлось менять схему, как я проверяю изменения и где у нового подхода слабые места. Читать далее",
+          "url": "https://habr.com/ru/articles/1125582/?utm_campaign=1125582&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/a7/e5/ee/a7e5ee6575806606d0deed29dce1ab43.jpg",
+          "publishedAt": "2026-12-27T04:11:43.000Z",
           "source": "Хабр",
           "categoryId": "cybersecurity",
           "categoryName": "Кибербезопасность",
           "categorySlug": "cybersecurity"
         },
         {
-          "id": "cybersecurity-3-1798229225000",
-          "title": "Как я сделал безопасное превью для электронных документов",
-          "summary": "Как безопасно отрендерить XHTML и PDF в Chromium, если полностью отключить JavaScript нельзя, а стандартные санитайзеры ломают верстку документа? Делюсь опытом и выкладываю в опенсорс свои .NET-библиотеки для жесткой очи",
-          "url": "https://habr.com/ru/articles/1125364/?utm_campaign=1125364&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/53/3e/6f/533e6f4faff80a592306b514d4035801.webp",
-          "publishedAt": "2026-12-25T20:07:05.000Z",
+          "id": "cybersecurity-3-1798337335000",
+          "title": "[WARNING] В Debian и других производных дистрибутивах GNU/Linux выявлен бэкдор, который просуществовал целый год",
+          "summary": "В моей OS: Kubuntu бэкдор пробыл 2 месяца, мягко говоря, это неприятно. Ожидал увидеть горячую/важную новость и технические детали на Хабре, увы... > Исследователь безопасности из компании Google выявил бэкдор в пакете..",
+          "url": "https://habr.com/ru/articles/1125572/?utm_campaign=1125572&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/21/8c/a1/218ca1d219c585b6b13f17a95c5c0d1f.jpg",
+          "publishedAt": "2026-12-27T02:08:55.000Z",
           "source": "Хабр",
           "categoryId": "cybersecurity",
           "categoryName": "Кибербезопасность",
           "categorySlug": "cybersecurity"
         },
         {
-          "id": "cybersecurity-4-1798226617000",
-          "title": "SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг",
-          "summary": "Компания SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг. Хакеры получили доступ к хешам паролей пользователей. По данным компании, инцидент удалось оперативно локализовать, персональные и пла",
-          "url": "https://habr.com/ru/articles/1125360/?utm_campaign=1125360&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/32/7d/ea/327dea3003a54c9514e42c24c0f39926.png",
-          "publishedAt": "2026-12-25T19:23:37.000Z",
+          "id": "cybersecurity-4-1798330895000",
+          "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+          "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свин",
+          "url": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/3e/f1/7e/3ef17e69f204336379b7054ac91ab7d8.jpg",
+          "publishedAt": "2026-12-27T00:21:35.000Z",
           "source": "Хабр",
           "categoryId": "cybersecurity",
           "categoryName": "Кибербезопасность",
@@ -245,7 +245,7 @@
       ]
     },
     "business": {
-      "lastFetchAt": "2026-12-27T01:04:34.658Z",
+      "lastFetchAt": "2026-12-27T07:55:38.723Z",
       "intervalHours": 2,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -253,7 +253,31 @@
       "slug": "business",
       "articles": [
         {
-          "id": "business-0-1798295918000",
+          "id": "business-0-1798346843000",
+          "title": "Глава «Ростеха»: авиакомпании скоро начнут получать МС-21 и SJ-100",
+          "summary": "",
+          "url": "https://www.vedomosti.ru/business/news/2026/12/27/1424263-glava-rosteha-aviakompanii",
+          "image": "https://sharing.vedomosti.ru/1798357278/vedomosti.ru/business/news/2026/12/27/1424263-glava-rosteha-aviakompanii.jpg",
+          "publishedAt": "2026-12-27T04:47:23.000Z",
+          "source": "Ведомости",
+          "categoryId": "business",
+          "categoryName": "Бизнес и финансы",
+          "categorySlug": "business"
+        },
+        {
+          "id": "business-1-1798344366000",
+          "title": "Самые популярные страны для туризма: куда россияне ездили чаще всего в 2026 году",
+          "summary": "По данным АТОР, в топ-3 популярных направлений вошли Турция, Китай и Египет",
+          "url": "https://www.vedomosti.ru/business/galleries/2026/12/27/1424147-samie-populyarnie-strani",
+          "image": "https://cdn5.vedomosti.ru/image/2026/9z/1cf7ky/normal-1qr8.jpg",
+          "publishedAt": "2026-12-27T04:06:06.000Z",
+          "source": "Ведомости",
+          "categoryId": "business",
+          "categoryName": "Бизнес и финансы",
+          "categorySlug": "business"
+        },
+        {
+          "id": "business-2-1798295918000",
           "title": "Dior зарегистрировал в России два товарных знака",
           "summary": "",
           "url": "https://www.vedomosti.ru/business/news/2026/12/26/1424223-dva-tovarnih-znaka",
@@ -265,7 +289,7 @@
           "categorySlug": "business"
         },
         {
-          "id": "business-1-1798294555000",
+          "id": "business-3-1798294555000",
           "title": "«Газпром» обновил рекорд суточных поставок российского газа в Армению",
           "summary": "",
           "url": "https://www.vedomosti.ru/business/news/2026/12/26/1424220-rekord-postavok-gaza-v-armeniyu",
@@ -277,7 +301,7 @@
           "categorySlug": "business"
         },
         {
-          "id": "business-2-1798268000000",
+          "id": "business-4-1798268000000",
           "title": "Оплата проезда по биометрии с виртуальной «Тройки» появится в Москве в 2027 году",
           "summary": "",
           "url": "https://www.vedomosti.ru/business/news/2026/12/26/1424181-oplata-proezda",
@@ -287,35 +311,11 @@
           "categoryId": "business",
           "categoryName": "Бизнес и финансы",
           "categorySlug": "business"
-        },
-        {
-          "id": "business-3-1798232018000",
-          "title": "На АЭС «Руппур» медобследование прошли около 8000 работников",
-          "summary": "",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/25/1424155-medobsledovanie-8000-rabotnikov",
-          "image": "https://cdn5.vedomosti.ru/image/2026/9z/1eevxb/normal-1tc3.jpg",
-          "publishedAt": "2026-12-25T20:53:38.000Z",
-          "source": "Ведомости",
-          "categoryId": "business",
-          "categoryName": "Бизнес и финансы",
-          "categorySlug": "business"
-        },
-        {
-          "id": "business-4-1798217967000",
-          "title": "Глава «Северстали» допустил рост спроса на сталь в России на 21%",
-          "summary": "",
-          "url": "https://www.vedomosti.ru/business/news/2026/12/25/1424133-rost-sprosa",
-          "image": "https://cdn5.vedomosti.ru/image/2026/9z/16uey1/normal-1jiy.jpg",
-          "publishedAt": "2026-12-25T16:59:27.000Z",
-          "source": "Ведомости",
-          "categoryId": "business",
-          "categoryName": "Бизнес и финансы",
-          "categorySlug": "business"
         }
       ]
     },
     "startups": {
-      "lastFetchAt": "2026-12-26T21:09:53.886Z",
+      "lastFetchAt": "2026-12-27T07:55:41.576Z",
       "intervalHours": 4,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -375,7 +375,7 @@
           "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
           "summary": "Их использование будет «исключительно добровольным», отметили в ведомстве.",
           "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss",
-          "image": "https://api.vc.ru/v2.9/cover/fb/c/3354579/1798319393/cover.jpg",
+          "image": "https://api.vc.ru/v2.9/cover/fb/c/3354579/1798358141/cover.jpg",
           "publishedAt": "2026-12-25T18:30:00.000Z",
           "source": "VC.ru",
           "categoryId": "startups",
@@ -385,7 +385,7 @@
       ]
     },
     "science": {
-      "lastFetchAt": "2026-12-27T01:04:34.835Z",
+      "lastFetchAt": "2026-12-27T07:55:41.779Z",
       "intervalHours": 6,
       "source": "N+1",
       "siteUrl": "https://nplus1.ru",
@@ -455,7 +455,7 @@
       ]
     },
     "medicine": {
-      "lastFetchAt": "2026-12-26T21:09:56.664Z",
+      "lastFetchAt": "2026-12-27T07:55:45.057Z",
       "intervalHours": 4,
       "source": "МедРоссия",
       "siteUrl": "https://medrussia.org",
@@ -525,7 +525,7 @@
       ]
     },
     "health": {
-      "lastFetchAt": "2026-12-27T01:04:36.092Z",
+      "lastFetchAt": "2026-12-27T07:55:46.612Z",
       "intervalHours": 6,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -533,7 +533,19 @@
       "slug": "health",
       "articles": [
         {
-          "id": "health-0-1798282340000",
+          "id": "health-0-1798350120000",
+          "title": "Детский оздоровительный лагерь загорелся из-за БПЛА ВСУ",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/12/27/detskiy-ozdorovitelnyy-lager-zagorelsya-iz-za-bpla-vsu/",
+          "image": "https://icdn.lenta.ru/images/2026/12/27/08/20261227084659258/pic_d440e60222e44886a412d8305a88e7b9.jpg",
+          "publishedAt": "2026-12-27T05:42:00.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "health",
+          "categoryName": "Здоровье",
+          "categorySlug": "health"
+        },
+        {
+          "id": "health-1-1798282340000",
           "title": "Врач предупредил об опасном сигнале частых головных болей",
           "summary": "",
           "url": "https://lenta.ru/news/2026/12/26/vrach-predupredil-ob-opasnom-signale-chastyh-golovnyh-boley/",
@@ -543,59 +555,11 @@
           "categoryId": "health",
           "categoryName": "Здоровье",
           "categorySlug": "health"
-        },
-        {
-          "id": "health-1-1798276797000",
-          "title": "Сын Бари Алибасова рассказал о состоянии здоровья продюсера",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/26/syn-bari-alibasova-rasskazal-o-sostoyanii-ego-zdorovya/",
-          "image": "https://icdn.lenta.ru/images/2026/12/26/12/20261226120752279/pic_38e7954b29e9fa7c79a404b57c48888b.jpg",
-          "publishedAt": "2026-12-26T09:19:57.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
-        },
-        {
-          "id": "health-2-1798274414000",
-          "title": "Попова оценила риск пандемии коронавируса MERS",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/26/popova-otsenila-risk-pandemii-koronavirusa-mers/",
-          "image": "https://icdn.lenta.ru/images/2026/12/26/11/20261226113651315/pic_c700fbfac9ab1d7bc10ad08dc522e1f9.jpg",
-          "publishedAt": "2026-12-26T08:40:14.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
-        },
-        {
-          "id": "health-3-1798269769000",
-          "title": "Вартанян победил Туменова и попал в больницу",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/26/vartanyan-pobedil-tumenova-i-popal-v-bolnitsu/",
-          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
-          "publishedAt": "2026-12-26T07:22:49.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
-        },
-        {
-          "id": "health-4-1798263360000",
-          "title": "Диетолог назвала самые полезные продукты для женского здоровья",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/26/dietolog-nazvala-samye-poleznye-produkty-dlya-zhenskogo-zdorovya/",
-          "image": "https://icdn.lenta.ru/images/2026/12/25/17/20261225175629889/pic_167822128816a255cf2be95889cb344a.jpg",
-          "publishedAt": "2026-12-26T05:36:00.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "health",
-          "categoryName": "Здоровье",
-          "categorySlug": "health"
         }
       ]
     },
     "environment": {
-      "lastFetchAt": "2026-12-26T21:10:09.319Z",
+      "lastFetchAt": "2026-12-27T07:56:01.261Z",
       "intervalHours": 4,
       "source": "Росгидромет, НИА Экология, РИА",
       "siteUrl": "https://www.meteorf.gov.ru",
@@ -603,7 +567,43 @@
       "slug": "environment",
       "articles": [
         {
-          "id": "environment-0-1798305391000",
+          "id": "environment-0-1798355853000",
+          "title": "Арктические бактерии могут усваивать углекислый газ с помощью ацетона",
+          "summary": "В отдельных пробах воды из моря Бофорта доля этих микроорганизмов в бактериальном сообществе достигала 9% Сообщение Арктические бактерии могут усваивать углекислый газ с помощью ацетона появились сначала на НИА \"Экология",
+          "url": "https://nia.eco/2026/12/27/159007/",
+          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/159007-3267facd0f5cc620.jpg",
+          "publishedAt": "2026-12-27T07:17:33.000Z",
+          "source": "НИА Экология",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-1-1798351285000",
+          "title": "Световое загрязнение связали с признаками ускоренного старения мозга",
+          "summary": "Учёные сопоставили спутниковые снимки ночных кварталов с результатами анализов крови более 37 тысяч жителей британских городов Сообщение Световое загрязнение связали с признаками ускоренного старения мозга появились снач",
+          "url": "https://nia.eco/2026/12/27/158998/",
+          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/158998-380f9f7f783ec63e.jpg",
+          "publishedAt": "2026-12-27T06:01:25.000Z",
+          "source": "НИА Экология",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-2-1798350299000",
+          "title": "Итальянский город запланировал первым в Европе признать права пчел",
+          "summary": "Итальянский муниципалитет Сант-Анджело-Лимозано намерен первым в Европе признать пчел существами, способными испытывать ощущения, и законодательно закрепить их экологические права.",
+          "url": "https://www.rbc.ru/rbcfreenews/6b30a1cc26f64667d36d0b0b",
+          "image": "https://s0.rbk.ru/v6_top_pics/media/img/5/49/477983508898495.jpeg",
+          "publishedAt": "2026-12-27T05:44:59.000Z",
+          "source": "РБК",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-3-1798305391000",
           "title": "В Эквадоре при оползнях после ливней погибли не менее 17 человек",
           "summary": "В провинции Эсмеральдас оползни разрушили жилые дома. Последствия дождей, связанных с Эль-Ниньо, зафиксировали в восьми провинциях страны Сообщение В Эквадоре при оползнях после ливней погибли не менее 17 человек появили",
           "url": "https://nia.eco/2026/12/26/158992/",
@@ -615,7 +615,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-1-1798303442000",
+          "id": "environment-4-1798303442000",
           "title": "У берегов Южной Кореи в море вылилось около 422 тысяч литров мазута",
           "summary": "Береговая охрана начала расследование в отношении капитана химовоза и третьего помощника капитана нефтяного танкера Сообщение У берегов Южной Кореи в море вылилось около 422 тысяч литров мазута появились сначала на НИА \"",
           "url": "https://nia.eco/2026/12/26/158987/",
@@ -627,7 +627,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-2-1798298377000",
+          "id": "environment-5-1798298377000",
           "title": "Углеродный след ЧМ-2026 по футболу оценили в 2,37 млн тонн CO₂-эквивалента",
           "summary": "На перелёты пришлось 86% углеродного следа турнира. Строительство стадионов в расчёт не вошло Сообщение Углеродный след ЧМ-2026 по футболу оценили в 2,37 млн тонн CO₂-эквивалента появились сначала на НИА \"Экология\".",
           "url": "https://nia.eco/2026/12/26/158947/",
@@ -639,7 +639,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-3-1798286374000",
+          "id": "environment-6-1798286374000",
           "title": "В Пермском крае объявили конкурс на оснащение очистных за 1,43 млрд рублей",
           "summary": "После реконструкции станция в Чайковском сможет очищать до 37 тыс. кубометров сточных вод в сутки перед сбросом в Каму Сообщение В Пермском крае объявили конкурс на оснащение очистных за 1,43 млрд рублей появились сначал",
           "url": "https://nia.eco/2026/12/26/158979/",
@@ -651,7 +651,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-4-1798280804000",
+          "id": "environment-7-1798280804000",
           "title": "На палубе затопленной в Карском море баржи обнаружили цезий-137",
           "summary": "По оценке учёных, баржа «Лихтер-4» с корпусами двух реакторов подлодки К-22 не угрожает местным экосистемам Сообщение На палубе затопленной в Карском море баржи обнаружили цезий-137 появились сначала на НИА \"Экология\".",
           "url": "https://nia.eco/2026/12/26/158975/",
@@ -661,47 +661,11 @@
           "categoryId": "environment",
           "categoryName": "Экология России",
           "categorySlug": "environment"
-        },
-        {
-          "id": "environment-5-1798274990000",
-          "title": "В Казахстане создали эталонную сборку генома каспийского тюленя",
-          "summary": "Сравнение ДНК разных животных с эталоном поможет оценить генетическое разнообразие популяции и выявить признаки близкородственного скрещивания Сообщение В Казахстане создали эталонную сборку генома каспийского тюленя поя",
-          "url": "https://nia.eco/2026/12/26/158940/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/158940-e6e6a0cc663656ee.jpg",
-          "publishedAt": "2026-12-26T08:49:50.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-6-1798270880000",
-          "title": "При сходе селя на юге Перу погибли 74 человека",
-          "summary": "В регионе Пуно поток грязи и камней смыл с дороги два автобуса. Ещё 11 пассажиров числятся пропавшими без вести Сообщение При сходе селя на юге Перу погибли 74 человека появились сначала на НИА \"Экология\".",
-          "url": "https://nia.eco/2026/12/26/158972/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/158972-087e82fce3552577.jpg",
-          "publishedAt": "2026-12-26T07:41:20.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-7-1798269539000",
-          "title": "Экс-главу «Олерон+» Кирилла Лунёва приговорили к 4,5 года колонии",
-          "summary": "Суд в Чите признал бывшего руководителя регоператора виновным в мошенничестве с субсидией на 49 млн рублей Сообщение Экс-главу «Олерон+» Кирилла Лунёва приговорили к 4,5 года колонии появились сначала на НИА \"Экология\".",
-          "url": "https://nia.eco/2026/12/26/158968/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/158968-8cd8845a8b8a2108.jpg",
-          "publishedAt": "2026-12-26T07:18:59.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
         }
       ]
     },
     "energy": {
-      "lastFetchAt": "2026-12-27T01:04:38.113Z",
+      "lastFetchAt": "2026-12-27T07:56:04.195Z",
       "intervalHours": 6,
       "source": "Коммерсантъ",
       "siteUrl": "https://www.kommersant.ru",
@@ -709,48 +673,48 @@
       "slug": "energy",
       "articles": [
         {
-          "id": "energy-0-1798329898000",
-          "title": "Польские истребители сопроводили российский Ил-20 над Балтийским морем",
-          "summary": "Польские истребители перехватили российский самолет-разведчик Ил-20 над международными водами Балтики, в 140 км к северу от города Леба, который находится на побережье Балтийского моря, заявил министр национальной оборон",
-          "url": "https://www.kommersant.ru/doc/9225054",
-          "image": "https://im2.kommersant.ru/SocialPics/9225054_49_0_1345748015",
-          "publishedAt": "2026-12-27T00:04:58.000Z",
+          "id": "energy-0-1798357941000",
+          "title": "В Дудинке восстановили работу магистральной системы водоснабжения",
+          "summary": "Специалисты восстановили работу магистральной системы водоснабжения Дудинки. Об этом сообщил губернатор Красноярского края Михаил Котюков.",
+          "url": "https://www.kommersant.ru/doc/9225108",
+          "image": "https://im2.kommersant.ru/SocialPics/9225108_49_0_1517497148",
+          "publishedAt": "2026-12-27T07:52:21.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-1-1798327827000",
-          "title": "В МИД РФ рассказали о попытках Украины ограничить права России в МАГАТЭ",
-          "summary": "Постпред России при международных организациях в Вене Михаил Ульянов заявил, что власти Украины пытались помешать переназначению России в Совет управляющих МАГАТЭ, и назвал эти попытки безуспешными. Западные страны — вкл",
-          "url": "https://www.kommersant.ru/doc/9225053",
-          "image": "https://im2.kommersant.ru/SocialPics/9225053_49_0_1001042747",
-          "publishedAt": "2026-12-26T23:30:27.000Z",
+          "id": "energy-1-1798356930000",
+          "title": "В Сербии началось голосование на досрочных выборах президента",
+          "summary": "В Сербии открылись избирательные участки для голосования на досрочных выборах президента. Голосование продлится до 20:00 (22:00 мск).",
+          "url": "https://www.kommersant.ru/doc/9225104",
+          "image": "https://im2.kommersant.ru/SocialPics/9225104_49_0_487240768",
+          "publishedAt": "2026-12-27T07:35:30.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-2-1798326110000",
-          "title": "При беспорядках в Тель-Авиве пострадали как минимум 67 человек",
-          "summary": "В Тель-Авиве антиправительственный митинг сменился уличными беспорядками. Пострадали по меньшей мере 67 человек, из них 16 — сотрудники полиции.",
-          "url": "https://www.kommersant.ru/doc/9225052",
-          "image": "https://im2.kommersant.ru/SocialPics/9225052_49_0_119004811",
-          "publishedAt": "2026-12-26T23:01:50.000Z",
+          "id": "energy-3-1798354631000",
+          "title": "Власти Москвы предупредили об ухудшении погодных условий",
+          "summary": "В Москве утром 27 декабря местами ожидается туман с видимостью 300–700 м. Из-за колебаний температуры воздуха около нулевой отметки возможно образование гололедицы, сообщил столичный комплекс городского хозяйства.",
+          "url": "https://www.kommersant.ru/doc/9225095",
+          "image": "https://im2.kommersant.ru/SocialPics/9225095_49_0_908490290",
+          "publishedAt": "2026-12-27T06:57:11.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
           "categorySlug": "energy"
         },
         {
-          "id": "energy-4-1798322770000",
-          "title": "Московские аэропорты приостанавливали работу",
-          "summary": "Росавиация сообщила о снятии ограничений для всех аэропортов Москвы — Внуково, Домодедово, Жуковского и Шереметьево. Они не принимали и не отправляли самолеты.",
-          "url": "https://www.kommersant.ru/doc/9225050",
-          "image": "https://im2.kommersant.ru/SocialPics/9225050_49_0_1942560622",
-          "publishedAt": "2026-12-26T22:06:10.000Z",
+          "id": "energy-4-1798353687000",
+          "title": "Норильск направил в Дудинку очередной гуманитарный конвой",
+          "summary": "Из Норильска в Дудинку, где продолжают устранять последствия коммунальной аварии, направили около 100 коробок с гуманитарной помощью. Об этом сообщила администрация Норильска.",
+          "url": "https://www.kommersant.ru/doc/9225091",
+          "image": "https://im2.kommersant.ru/SocialPics/9225091_49_0_2072517585",
+          "publishedAt": "2026-12-27T06:41:27.000Z",
           "source": "Коммерсантъ",
           "categoryId": "energy",
           "categoryName": "Энергетика",
@@ -759,7 +723,7 @@
       ]
     },
     "space": {
-      "lastFetchAt": "2026-12-27T01:04:38.964Z",
+      "lastFetchAt": "2026-12-27T07:56:05.181Z",
       "intervalHours": 6,
       "source": "3DNews",
       "siteUrl": "https://3dnews.ru",
@@ -829,7 +793,7 @@
       ]
     },
     "automotive": {
-      "lastFetchAt": "2026-12-27T01:04:40.526Z",
+      "lastFetchAt": "2026-12-27T07:56:07.020Z",
       "intervalHours": 6,
       "source": "Motor.ru",
       "siteUrl": "https://motor.ru",
@@ -837,7 +801,43 @@
       "slug": "automotive",
       "articles": [
         {
-          "id": "automotive-0-1798267689000",
+          "id": "automotive-0-1798355405000",
+          "title": "Китайские авто перестали открываться на фоне морозов в России",
+          "summary": "Владельцы машин жалуются, что не могут попасть в салон из-за выдвигающихся ручек, сообщает Telegram-канал SHOT.",
+          "url": "https://motor.ru/news/kitaiskie-avto-perestali-otkryvatsya-na-fone-morozov-v-rossii-27-12-2026.htm",
+          "image": "https://motor.ru/imgs/2026/12/27/07/7031363/3e8dcf9039d75228a508a9bdc0b3f770f2eb3cc9.jpg",
+          "publishedAt": "2026-12-27T07:10:05.000Z",
+          "source": "Motor.ru",
+          "categoryId": "automotive",
+          "categoryName": "Авто",
+          "categorySlug": "automotive"
+        },
+        {
+          "id": "automotive-1-1798352785000",
+          "title": "Почти все автозаводы в России реанимированы",
+          "summary": "В 2026 году продолжилось активное освоение сборочных площадок, оставшихся от глобальных автокомпаний после их ухода в 2022. В результате доля местной сборки планомерно растет. Об этом в своем Telegram-канале сообщил глав",
+          "url": "https://motor.ru/news/pochti-vse-avtozavody-v-rossii-reanimirovany-27-12-2026.htm",
+          "image": "https://motor.ru/imgs/2026/12/27/06/7031362/e318cde5ec721a3be9e0d72801d175cb73e9df3a.jpg",
+          "publishedAt": "2026-12-27T06:26:25.000Z",
+          "source": "Motor.ru",
+          "categoryId": "automotive",
+          "categoryName": "Авто",
+          "categorySlug": "automotive"
+        },
+        {
+          "id": "automotive-2-1798348873000",
+          "title": "Nissan Leaf 2027 стартует с новой версии за 2,8 млн рублей",
+          "summary": "В 2027 модельном году Nissan пересмотрел линейку Leaf: из нее убрали начальную комплектацию S+, что сократило запас хода и заметно подняло стартовую цену. Если раньше Leaf S+ был самым доступным вариантом с запасом хода ",
+          "url": "https://motor.ru/news/nissan-leaf-2027-startuet-s-novoi-versii-za-2-8-mln-rublei-27-12-2026.htm",
+          "image": "https://motor.ru/imgs/2026/12/27/05/7031361/5841081e079bc97200629985b5350f7592ece289.jpg",
+          "publishedAt": "2026-12-27T05:21:13.000Z",
+          "source": "Motor.ru",
+          "categoryId": "automotive",
+          "categoryName": "Авто",
+          "categorySlug": "automotive"
+        },
+        {
+          "id": "automotive-3-1798267689000",
           "title": "Toyota и Nissan обсуждают совместное производство",
           "summary": "Toyota и Nissan готовятся начать переговоры о совместном производстве двигателей. Не исключается также, что Toyota может приобрести долю в Nissan. Об этом сообщает JustAuto со ссылкой на японские СМИ.",
           "url": "https://motor.ru/news/toyota-i-nissan-obsuzhdayut-sovmestnoe-proizvodstvo-26-12-2026.htm",
@@ -849,7 +849,7 @@
           "categorySlug": "automotive"
         },
         {
-          "id": "automotive-1-1798263810000",
+          "id": "automotive-4-1798263810000",
           "title": "Bentley выпустила уникальный кабриолет совместно с Picante",
           "summary": "Премьера автомобиля приурочена к запуску новой линии одежды. Британский производитель, больше заинтересован именно в коллекции одежды, чем в самой машине. Кабриолет окрашен в тёмно-зелёный цвет и оснащен 22-дюймовыми кол",
           "url": "https://motor.ru/news/bentley-vypustila-unikalnyi-kabriolet-sovmestno-s-picante-26-12-2026.htm",
@@ -859,47 +859,11 @@
           "categoryId": "automotive",
           "categoryName": "Авто",
           "categorySlug": "automotive"
-        },
-        {
-          "id": "automotive-2-1798253685000",
-          "title": "Психолог объяснила, стоит ли садиться за руль при страхе вождения",
-          "summary": "Если человек испытывает страх и стресс за рулём, осваивать автомобиль следует постепенно. Об этом в беседе с «Газетой.Ru» рассказала психолог клиники «Будь Здоров» Марта Уварова.",
-          "url": "https://motor.ru/news/psikholog-obyasnila-stoit-li-saditsya-za-rul-pri-strakhe-vozhdeniya-26-12-2026.htm",
-          "image": "https://motor.ru/imgs/2026/12/26/02/7031266/8924db13b5946fd8bb037b3a90ad92dfa6f5a524.jpg",
-          "publishedAt": "2026-12-26T02:54:45.000Z",
-          "source": "Motor.ru",
-          "categoryId": "automotive",
-          "categoryName": "Авто",
-          "categorySlug": "automotive"
-        },
-        {
-          "id": "automotive-3-1798210499000",
-          "title": "Новый гиперкар Aston Martin стал самым быстрым в истории марки",
-          "summary": "Новый гибридный суперкар Aston Martin Valhalla стоимостью $ 1,3 млн (106,6 млн рублей) установил абсолютный рекорд британской марки на дрэг-стрипе, преодолев дистанцию в четверть мили (402 метра) за 9,66 секунды.",
-          "url": "https://motor.ru/news/novyi-giperkar-aston-martin-stal-samym-bystrym-v-istorii-marki-25-12-2026.htm",
-          "image": "https://motor.ru/imgs/2026/12/25/14/7031227/ffa933289b67885722d33a0a98cce5e4d59947c1.jpg",
-          "publishedAt": "2026-12-25T14:54:59.000Z",
-          "source": "Motor.ru",
-          "categoryId": "automotive",
-          "categoryName": "Авто",
-          "categorySlug": "automotive"
-        },
-        {
-          "id": "automotive-4-1798209123000",
-          "title": "Редкий суперкар Bugatti Михаэля Шумахера выставят на аукцион за 614,8 млн рублей",
-          "summary": "Принадлежавший семикратному чемпиону мира «Формулы-1» Михаэлю Шумахеру желтый суперкар Bugatti EB110 Super Sport 1994 года выпуска уйдет с молотка на торгах аукционного дома RM Sotheby’s в Париже. Аукцион запланирован на",
-          "url": "https://motor.ru/news/redkii-superkar-bugatti-mikhaelya-shumakhera-vystavyat-na-aukcion-za-614-8-mln-rublei-25-12-2026.htm",
-          "image": "https://motor.ru/imgs/2026/12/25/14/7031225/dff831daa726d490d5f8f1fa10950a16e0eab8c9.webp",
-          "publishedAt": "2026-12-25T14:32:03.000Z",
-          "source": "Motor.ru",
-          "categoryId": "automotive",
-          "categoryName": "Авто",
-          "categorySlug": "automotive"
         }
       ]
     },
     "gaming": {
-      "lastFetchAt": "2026-12-26T21:10:10.792Z",
+      "lastFetchAt": "2026-12-27T07:56:08.890Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -907,7 +871,19 @@
       "slug": "gaming",
       "articles": [
         {
-          "id": "gaming-0-1798275941000",
+          "id": "gaming-0-1798350199000",
+          "title": "От ракушек и ханафуды до редких покемонов: как в Японии изобрели культуру коллекционирования карт",
+          "summary": "Как придворные игры с ракушками, запреты сёгуната и ханафуда, с которой начинала Nintendo, привели к охоте за редкими картами Pokémon — и как Pokémon TCG Pocket перенёс этот ритуал на экран. Читать далее",
+          "url": "https://habr.com/ru/articles/1125590/?utm_campaign=1125590&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/23/9c/75/239c753ac0337c3e61fadcd8a5a3c6ee.jpg",
+          "publishedAt": "2026-12-27T05:43:19.000Z",
+          "source": "Хабр",
+          "categoryId": "gaming",
+          "categoryName": "Игры",
+          "categorySlug": "gaming"
+        },
+        {
+          "id": "gaming-1-1798275941000",
           "title": "Браузер телевизора как игровая приставка: более 30 игр, телефон вместо пульта и уйма экспериментов",
           "summary": "Я и мои друзья любим настолки. Но с патигеймами всегда была одна беда: нет игры, которая заходит любой компании. С одними друзьями весело в ассоциации, с другими — в «Мафию», третьим подавай что‑нибудь, где надо двигатьс",
           "url": "https://habr.com/ru/articles/1125422/?utm_campaign=1125422&utm_source=habrahabr&utm_medium=rss",
@@ -919,8 +895,8 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-1-1798272034000",
-          "title": "Как я собрал и запустил Linux на макетной плате",
+          "id": "gaming-2-1798272034000",
+          "title": "Как я собрал и запустил Linux на макетной плате",
           "summary": "Возможно, кто-то из вас, как когда-то и я, задумывался, а можно ли сделать печатную плату в домашних условиях, но с Linux? И как вы могли понять по обложке, это вполне достижимо. (А по проводам из центра платы вы уже мож",
           "url": "https://habr.com/ru/articles/1122650/?utm_campaign=1122650&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/de/45/c6/de45c6a648c6d131bcc9253e7c62691e.jpg",
@@ -931,8 +907,8 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-2-1798272033000",
-          "title": "Во что стоило поиграть в 2026 году кроме GTA VI",
+          "id": "gaming-3-1798272033000",
+          "title": "Во что стоило поиграть в 2026 году кроме GTA VI",
           "summary": "Давайте начистоту: в этом году весь мировой игропром разделился на GTA VI и все остальные игры. Вы видели, что делали фанаты, чтобы первыми поиграть долгожданную игру? Они летели в Новую Зеландию (там игра первой выходил",
           "url": "https://habr.com/ru/companies/selectel/articles/1124554/?utm_campaign=1124554&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/a3/94/46/a394467fa571017c97aadb3bbd5fbcf0.jpg",
@@ -943,7 +919,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-3-1798252297000",
+          "id": "gaming-4-1798252297000",
           "title": "Не то золото, что блестит, или интервью с коллекционерами из разных стран. Часть 11. Дания",
           "summary": "Сегодня вашему вниманию предлагается одиннадцатая серия - Дания и её житель, скрывающийся под позывным tsn1985.8600. Читать далее",
           "url": "https://habr.com/ru/articles/1125396/?utm_campaign=1125396&utm_source=habrahabr&utm_medium=rss",
@@ -953,23 +929,11 @@
           "categoryId": "gaming",
           "categoryName": "Игры",
           "categorySlug": "gaming"
-        },
-        {
-          "id": "gaming-4-1798207884000",
-          "title": "Разработка неофициального ПК‑порта GTA VI под названием Vodka продолжилась",
-          "summary": "Работа над неофициальным ПК‑портом Grand Theft Auto VI под названием Vodka продолжилась. Проект Vodka Continued использует кодовую базу Vodka, доступна версия v1.0.2, пишет пользователь социальной сети X с ником vrmX. Чи",
-          "url": "https://habr.com/ru/articles/1125216/?utm_campaign=1125216&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/a5/46/32/a546326cfb454a4a08ac826886d1a408.jpeg",
-          "publishedAt": "2026-12-25T14:11:24.000Z",
-          "source": "Хабр",
-          "categoryId": "gaming",
-          "categoryName": "Игры",
-          "categorySlug": "gaming"
         }
       ]
     },
     "entertainment": {
-      "lastFetchAt": "2026-12-26T21:10:14.298Z",
+      "lastFetchAt": "2026-12-27T07:56:11.224Z",
       "intervalHours": 4,
       "source": "Коммерсантъ",
       "siteUrl": "https://www.kommersant.ru",
@@ -977,7 +941,19 @@
       "slug": "entertainment",
       "articles": [
         {
-          "id": "entertainment-0-1798217270000",
+          "id": "entertainment-0-1798343683000",
+          "title": "«Гарри Поттер» собрал крупнейшую аудиторию HBO со времен «Игры престолов» в Британии // Премьера сериала «Гарри Поттер и философский камень» собрала 2,7 млн зрителей",
+          "summary": "Премьера сериала «Гарри Поттер и философский камень», состоявшаяся на Рождество на американском стриминговом сервисе HBO Max, собрала в Великобритании 2,7 млн зрителей за первые сутки. Deadline пишет, что по суточным рей",
+          "url": "https://www.kommersant.ru/doc/9225067",
+          "image": "https://im2.kommersant.ru/SocialPics/9225067_49_0_1222549830",
+          "publishedAt": "2026-12-27T03:54:43.000Z",
+          "source": "Коммерсантъ",
+          "categoryId": "entertainment",
+          "categoryName": "Развлечения",
+          "categorySlug": "entertainment"
+        },
+        {
+          "id": "entertainment-1-1798217270000",
           "title": "Музей «Гараж» примет в дар коллекцию Михаила Алшибая",
           "summary": "В Музей современного искусства «Гараж» поступит более 6 тыс. произведений живописи и графики из собрания хирурга и коллекционера произведений искусства Михаила Алшибая. Об этом сообщила пресс-служба музея.",
           "url": "https://www.kommersant.ru/doc/9224447",
@@ -989,7 +965,7 @@
           "categorySlug": "entertainment"
         },
         {
-          "id": "entertainment-1-1798217243000",
+          "id": "entertainment-2-1798217243000",
           "title": "Прокатная семерка // Что посмотреть в кино в последние выходные года",
           "summary": "24 декабря в прокат вышел байопик репера Василия Вакуленко «Баста. Начало игры» и комедия с Джулианной Мур в главной роли «Дебют». Что посмотреть в кино на выходных — в материале «Ъ».",
           "url": "https://www.kommersant.ru/doc/9224303",
@@ -1001,7 +977,7 @@
           "categorySlug": "entertainment"
         },
         {
-          "id": "entertainment-2-1798212265000",
+          "id": "entertainment-3-1798212265000",
           "title": "Дело грань // РОСИЗО показывает театральные работы Константина Коровина",
           "summary": "В выставочных залах РОСИЗО открылась выставка «Константин Коровин. Грани». Не слишком похожая на стандартную ретроспективу, она делает акцент на сценографических опытах художника. Хотя в стремлении показать, что весь мир",
           "url": "https://www.kommersant.ru/doc/9224384",
@@ -1013,7 +989,7 @@
           "categorySlug": "entertainment"
         },
         {
-          "id": "entertainment-3-1798208386000",
+          "id": "entertainment-4-1798208386000",
           "title": "Блуждающее Средневековье // Сойжин Жамбалова поставила в Театре наций спектакль «Казнь»",
           "summary": "В Театре наций сыграли премьеру спектакля Сойжин Жамбаловой «Казнь» по мотивам романа Марины и Сергея Дяченко. Краш-тест по столкновению театра и современной фантастики наблюдала Марина Шимадина.",
           "url": "https://www.kommersant.ru/doc/9224322",
@@ -1023,23 +999,11 @@
           "categoryId": "entertainment",
           "categoryName": "Развлечения",
           "categorySlug": "entertainment"
-        },
-        {
-          "id": "entertainment-4-1798129548000",
-          "title": "Путин утвердил звание «Заслуженный реставратор»",
-          "summary": "Президент России Владимир Путин установил почетное звание «Заслуженный реставратор Российской Федерации». Соответствующий документ опубликован на официальном портале правовой информации.",
-          "url": "https://www.kommersant.ru/doc/9208429",
-          "image": "https://im2.kommersant.ru/SocialPics/9208429_49_0_872903954",
-          "publishedAt": "2026-12-24T16:25:48.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "entertainment",
-          "categoryName": "Развлечения",
-          "categorySlug": "entertainment"
         }
       ]
     },
     "sports": {
-      "lastFetchAt": "2026-12-27T01:04:42.659Z",
+      "lastFetchAt": "2026-12-27T07:56:13.641Z",
       "intervalHours": 2,
       "source": "Sports.ru",
       "siteUrl": "https://www.sports.ru",
@@ -1047,60 +1011,60 @@
       "slug": "sports",
       "articles": [
         {
-          "id": "sports-0-1798329600000",
-          "title": "Детройт – Портленд – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 28 декабря 2026",
-          "summary": "В понедельник, 28 декабря, « Детройт » и « Портленд » сыграют в рамках регулярного чемпионата НБА 2026/2027 . ➡ Бесплатные трансляции топовых матчей от Winline Начало встречи запланировано на 03:00 по московскому времени",
-          "url": "https://www.sports.ru/basketball/1117480456-detrojt-portlend-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/748/045/6/share/fda402_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-27T00:00:00.000Z",
+          "id": "sports-0-1798357302000",
+          "title": "Ами Накаи: «Я и представить не могла, что стану номером один в Японии так быстро. Сначала просто думала о том, чтобы завоевать медаль»",
+          "summary": "Бронзовый призер Олимпиады-2026 Ами Накаи высказалась о победе на чемпионате Японии. «Я и представить не могла, что стану номером один в Японии так быстро. Сначала просто думала о том, чтобы завоевать медаль, и даже не о",
+          "url": "https://www.sports.ru/figure-skating/1117514160-ami-nakai-ya-i-predstavit-ne-mogla-chto-stanu-nomerom-odin-v-yaponii-t.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/751/416/0/share/1ac29d_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-27T07:41:42.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-1-1798329600000",
-          "title": "Сан-Антонио – Атланта – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 28 декабря 2026",
-          "summary": "В понедельник, 28 декабря, « Сан-Антонио » и « Атланта » сыграют в рамках регулярного чемпионата НБА 2026/2027 . ➡ Бесплатные трансляции топовых матчей от Winline Начало встречи запланировано на 03:00 по московскому врем",
-          "url": "https://www.sports.ru/basketball/1117480525-san-antonio-atlanta-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/748/052/5/share/49b7ed_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-27T00:00:00.000Z",
+          "id": "sports-1-1798357200000",
+          "title": "«Арсенал» сыграет в гостях с «Кристал Пэлас» в 17-м туре АПЛ. Начало матча – в 22:00",
+          "summary": "« Арсенал » сыграет в гостях с « Кристал Пэлас » в 17-м туре АПЛ. Матч пройдет на стадионе «Селхерст Парк». Начало – в 22:00 по московскому времени. Таблица АПЛ Статистика АПЛ",
+          "url": "https://www.sports.ru/football/1117514176-arsenal-sygraet-v-gostyax-s-kristal-pelas-v-17-m-ture-apl-nachalo-matc.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/751/417/6/share/eccfa7_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-27T07:40:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-2-1798327800000",
-          "title": "Даллас – Финикс: смотреть онлайн прямую трансляцию матча, 27 декабря 2026",
-          "summary": "Сегодня, 27 декабря, « Даллас » и « Финикс » сыграют в рамках регулярного чемпионата НБА 2026/2027 . Встреча начнется в 04:00 по московскому времени и пройдет на арене American Airlines Center . Где смотреть прямую транс",
-          "url": "https://www.sports.ru/basketball/1117480539-dallas-finiks-smotret-onlajn-pryamuyu-translyacziyu-matcha-27-dekabrya.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/748/053/9/share/ed3295_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-26T23:30:00.000Z",
+          "id": "sports-2-1798357200000",
+          "title": "Николай Заварухин возглавит «Металлург» («Чемпионат»)",
+          "summary": "Бывший главный тренер « Автомобилиста » Николай Заварухин возглавит « Металлург », сообщает «Чемпионат». Ожидается, что в ближайшее время о назначении 51-летнего специалиста будет объявлено официально. Напомним, что посл",
+          "url": "https://www.sports.ru/hockey/1117514185-nikolaj-zavaruxin-vozglavit-metallurg-chempionat.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/751/418/5/share/a3cbfa_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-27T07:40:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-3-1798327800000",
-          "title": "Чикаго – Детройт: смотреть онлайн прямую трансляцию матча, 27 декабря 2026",
-          "summary": "Сегодня, 27 декабря, « Чикаго » и « Детройт » сыграют в рамках регулярного чемпионата НБА 2026/2027 . Встреча начнется в 04:00 по московскому времени и пройдет на арене United Center . Где смотреть прямую трансляцию матч",
-          "url": "https://www.sports.ru/basketball/1117480565-chikago-detrojt-smotret-onlajn-pryamuyu-translyacziyu-matcha-27-dekabr.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/748/056/5/share/617289_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-26T23:30:00.000Z",
+          "id": "sports-3-1798353960000",
+          "title": "Лыжи. Кубок России. Степанова, Баранова, Бекишева, Крамаренко, Шибекина выступят в квалификации конькового спринта",
+          "summary": "27 декабря на этапе Кубка России по лыжным гонкам в Красногорске пройдет женский коньковый спринт. ФосАгро Кубок России по лыжным гонкам-2026/27 5-й этап Красногорск Женщины Спринт, свободный стиль Начало квалификации - ",
+          "url": "https://www.sports.ru/skiing/1117511750-lyzhi-kubok-rossii-stepanova-baranova-bekisheva-kramarenko-shibekina-v.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/751/175/0/share/ce4489_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-27T06:46:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-4-1798327800000",
-          "title": "Вашингтон – Коламбус: смотреть онлайн прямую трансляцию матча, 27 декабря 2026",
-          "summary": "Сегодня, 27 декабря, « Вашингтон » и « Коламбус » сыграют в рамках регулярного сезона НХЛ , игра начнется в 04:00 по московскому времени и пройдет на стадионе «Capital One Arena». Где смотреть прямую трансляцию матча «Ва",
-          "url": "https://www.sports.ru/hockey/1117507259-vashington-kolambus-smotret-onlajn-pryamuyu-translyacziyu-matcha-27-de.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/750/725/9/share/b23725_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-26T23:30:00.000Z",
+          "id": "sports-4-1798356681000",
+          "title": "Рика Кихира стала трехкратной чемпионкой Японии по фигурному катанию – дважды в одиночном разряде и один раз в танцах на льду",
+          "summary": "Рика Кихира стала трехкратной чемпионкой Японии по фигурному катанию. Сегодня она в дуэте с Шинго Нишиямой выиграла золото в танцах на льду на турнире в Кадоме. Для 24-летней фигуристки, сменившей дисциплину в 2025 году,",
+          "url": "https://www.sports.ru/figure-skating/1117514102-rika-kixira-stala-trexkratnoj-chempionkoj-yaponii-po-figurnomu-kataniy.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/751/410/2/share/846950_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-27T07:31:21.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
@@ -1215,7 +1179,7 @@
       ]
     },
     "skiing": {
-      "lastFetchAt": "2026-12-26T17:03:58.465Z",
+      "lastFetchAt": "2026-12-27T07:56:23.187Z",
       "intervalHours": 12,
       "source": "Sports.ru, Спорт-Экспресс",
       "siteUrl": "https://www.sports.ru",
@@ -1223,7 +1187,43 @@
       "slug": "skiing",
       "articles": [
         {
-          "id": "skiing-0-1798301100000",
+          "id": "skiing-0-1798357800000",
+          "title": "Панжинский: «На «Тур де Ски» очень большие надежды на Терентьеву, это ее гонка»",
+          "summary": "Серебряный призер Олимпийских игр Александр Панжинский в комментарии «СЭ» поделился ожиданиями от выступления Натальи Терентьевой на «Тур де Ски».",
+          "url": "https://www.sport-express.ru/skiing/kubok-mira/news/panzhinskiy-na-tur-de-ski-ochen-bolshie-nadezhdy-na-terentevu-eto-ee-gonka-2490303/",
+          "image": null,
+          "publishedAt": "2026-12-27T07:50:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "skiing",
+          "categoryName": "Беговые лыжи",
+          "categorySlug": "skiing"
+        },
+        {
+          "id": "skiing-1-1798351800000",
+          "title": "Кубок России по лыжным гонкам-2026/27, мужчины, спринт: расписание и результаты этапа в Красногорске",
+          "summary": "В воскресенье, 27 декабря в Красногорске пройдет мужской спринт свободным стилем на пятом этапе Кубка России.",
+          "url": "https://www.sport-express.ru/skiing/news/pyatyy-etap-kubka-rossii-po-lyzhnym-gonkam-2026-27-v-krasnogorske-muzhchiny-sprint-svobodnyy-stil-raspisanie-i-rezultaty-27-dekabrya-2490269/",
+          "image": null,
+          "publishedAt": "2026-12-27T06:10:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "skiing",
+          "categoryName": "Беговые лыжи",
+          "categorySlug": "skiing"
+        },
+        {
+          "id": "skiing-2-1798350600000",
+          "title": "Кубок России по лыжным гонкам-2026/27, женщины, спринт: расписание и результаты этапа в Красногорске",
+          "summary": "В воскресенье, 27 декабря в Красногорске пройдет женский спринт свободным стилем на пятом этапе Кубка России.",
+          "url": "https://www.sport-express.ru/skiing/news/pyatyy-etap-kubka-rossii-po-lyzhnym-gonkam-2026-27-v-krasnogorske-zhenschiny-sprint-svobodnyy-stil-raspisanie-i-rezultaty-27-dekabrya-2490266/",
+          "image": null,
+          "publishedAt": "2026-12-27T05:50:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "skiing",
+          "categoryName": "Беговые лыжи",
+          "categorySlug": "skiing"
+        },
+        {
+          "id": "skiing-3-1798301100000",
           "title": "Губерниев ждет от российских лыжников борьбы за самые высокие места на «Тур де Ски»",
           "summary": "Известный комментатор Дмитрий Губерниев в разговоре с «СЭ» поделился ожиданиями от выступления российских лыжников на многодневке «Тур де Ски».",
           "url": "https://www.sport-express.ru/skiing/kubok-mira/news/guberniev-zhdet-ot-rossiyskih-lyzhnikov-borby-za-samye-vysokie-mesta-na-tur-de-ski-2490131/",
@@ -1235,7 +1235,7 @@
           "categorySlug": "skiing"
         },
         {
-          "id": "skiing-1-1798296420000",
+          "id": "skiing-4-1798296420000",
           "title": "Клебо признан лучшим иностранным спортсменом года по версии France.tv Sport",
           "summary": "11-кратный олимпийский чемпион по лыжным гонкам Йоханнес Клебо победил в голосовании за звание лучшего иностранного спортсмена 2026 года среди мужчин по версии читателей France.tv Sport.",
           "url": "https://www.sport-express.ru/skiing/kubok-mira/news/klebo-priznan-luchshim-inostrannym-sportsmenom-goda-po-versii-france-tv-sport-2490112/",
@@ -1247,7 +1247,7 @@
           "categorySlug": "skiing"
         },
         {
-          "id": "skiing-2-1798291260000",
+          "id": "skiing-5-1798291260000",
           "title": "Баранова рассказала, что не думала о победной серии Степановой",
           "summary": "Лыжница Алена Баранова прокомментировала победу в спринте классическим стилем на пятом этапе Кубка России в Красногорске (Московская область).",
           "url": "https://www.sport-express.ru/skiing/news/baranova-rasskazala-chto-ne-dumala-o-pobednoy-serii-stepanovoy-2490089/",
@@ -1257,47 +1257,11 @@
           "categoryId": "skiing",
           "categoryName": "Беговые лыжи",
           "categorySlug": "skiing"
-        },
-        {
-          "id": "skiing-3-1798286340000",
-          "title": "Горбунов стал победителем классического спринта на пятом этапе Кубка России, Большунов не попал в финал",
-          "summary": "Лыжник Иван Горбунов выиграл спринт классическим стилем на пятом этапе Кубка России.",
-          "url": "https://www.sport-express.ru/skiing/news/lyzhnye-gonki-rezultat-sprinta-klassikoy-u-muzhchin-na-5-etape-kubka-rossii-26-dekabrya-2026-2490065/",
-          "image": null,
-          "publishedAt": "2026-12-26T11:59:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "skiing",
-          "categoryName": "Беговые лыжи",
-          "categorySlug": "skiing"
-        },
-        {
-          "id": "skiing-4-1798286040000",
-          "title": "Баранова выиграла классический спринт на этапе Кубка России в Красногорске, Степанова — вторая",
-          "summary": "Лыжница Алена Баранова стала победительницей спринта классическим стилем на пятом этапе Кубка России.",
-          "url": "https://www.sport-express.ru/skiing/news/lyzhnye-gonki-rezultat-sprinta-klassikoy-u-zhenschin-na-5-etape-kubka-rossii-v-krasnogorske-26-dekabrya-2026-2490063/",
-          "image": null,
-          "publishedAt": "2026-12-26T11:54:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "skiing",
-          "categoryName": "Беговые лыжи",
-          "categorySlug": "skiing"
-        },
-        {
-          "id": "skiing-5-1798220100000",
-          "title": "Крюков отметил прогресс российских лыжников в 2026 году",
-          "summary": "Олимпийский чемпион по лыжным гонкам Никита Крюков в комментарии «СЭ» поделился мнением о выступлении российских лыжников в 2026 году.",
-          "url": "https://www.sport-express.ru/skiing/kubok-mira/news/kryukov-otmetil-progress-rossiyskih-lyzhnikov-v-2026-godu-2489893/",
-          "image": null,
-          "publishedAt": "2026-12-25T17:35:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "skiing",
-          "categoryName": "Беговые лыжи",
-          "categorySlug": "skiing"
         }
       ]
     },
     "mma": {
-      "lastFetchAt": "2026-12-27T01:04:47.346Z",
+      "lastFetchAt": "2026-12-27T07:56:28.407Z",
       "intervalHours": 6,
       "source": "Sports.ru, MMA Fighting",
       "siteUrl": "https://www.sports.ru",
@@ -1403,7 +1367,7 @@
       ]
     },
     "politics": {
-      "lastFetchAt": "2026-12-27T01:04:55.236Z",
+      "lastFetchAt": "2026-12-27T07:56:35.926Z",
       "intervalHours": 2,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -1411,48 +1375,60 @@
       "slug": "politics",
       "articles": [
         {
-          "id": "politics-0-1798333260000",
-          "title": "В МИД России пообещали Австрии чувствительный ответ",
+          "id": "politics-0-1798357980000",
+          "title": "Сарана возглавил турнирную таблицу ЧМ по рапиду в Стамбуле",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/v-mid-rossii-poobeschali-dat-avstrii-chuvstvitelnyy-otvet/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/03/20261227035707340/pic_90e9338826819c4d777376fcdc45bd94.jpg",
-          "publishedAt": "2026-12-27T01:01:00.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/sarana-vozglavil-turnirnuyu-tablitsu-chm-po-rapidu-v-stambule/",
+          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+          "publishedAt": "2026-12-27T07:53:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-2-1798332421000",
-          "title": "В США предупредили об отчаянном шаге Киева в случае прекращения поддержки ЕС",
+          "id": "politics-1-1798357784000",
+          "title": "Сутки «увеличились» на треть",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/v-ssha-predupredili-ob-otchayannom-shage-kieva-v-sluchae-prekrascheniya-podderzhki/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/03/20261227034835108/pic_ed964475616178cde58b8d3eeeb1cd7b.jpg",
-          "publishedAt": "2026-12-27T00:47:01.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/sutki-uvelichilis-na-tret/",
+          "image": "https://icdn.lenta.ru/images/2026/12/27/10/20261227104408835/pic_921f34fed088bb9e5d78e6bbb76d9f90.jpg",
+          "publishedAt": "2026-12-27T07:49:44.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-3-1798332249000",
-          "title": "Премьер Британии захотел оказать Украине «новаторскую» помощь за счет России",
+          "id": "politics-2-1798357560000",
+          "title": "Энберт оценил возвращение Игнатовой после рождения ребенка",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/premier-britanii-zahotel-okazat-ukraine-novatorskuyu-pomosch-za-schet-rossii/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/03/20261227034138910/pic_db9682b46c39010689f37aa62932bd16.jpg",
-          "publishedAt": "2026-12-27T00:44:09.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/enbert-otsenil-vozvraschenie-ignatovoy-posle-rozhdeniya-rebenka/",
+          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+          "publishedAt": "2026-12-27T07:46:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
           "categorySlug": "politics"
         },
         {
-          "id": "politics-4-1798331460000",
-          "title": "В одной стране заявили о начале разработки собственных атомных подлодок",
+          "id": "politics-3-1798357440000",
+          "title": "Экс-защитник «Волги» Стефен умер в 26 лет",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/v-odnoy-strane-zayavili-o-nachale-razrabotki-sobstvennyh-atomnyh-podlodok/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/03/20261227033207817/pic_79149f58df18cfdc8be413e7ff4ae53e.jpg",
-          "publishedAt": "2026-12-27T00:31:00.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/eks-zaschitnik-volgi-stefen-umer-v-26-let/",
+          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+          "publishedAt": "2026-12-27T07:44:00.000Z",
+          "source": "Lenta.ru",
+          "categoryId": "politics",
+          "categoryName": "Политика",
+          "categorySlug": "politics"
+        },
+        {
+          "id": "politics-4-1798357320000",
+          "title": "«Ливерпуль» не смог обыграть «Халл Сити» в гостях",
+          "summary": "",
+          "url": "https://lenta.ru/news/2026/12/27/liverpul-ne-smog-obygrat-hall-siti-v-gostyah/",
+          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+          "publishedAt": "2026-12-27T07:42:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "politics",
           "categoryName": "Политика",
@@ -1461,7 +1437,7 @@
       ]
     },
     "education": {
-      "lastFetchAt": "2026-12-26T21:10:35.745Z",
+      "lastFetchAt": "2026-12-27T07:57:00.281Z",
       "intervalHours": 8,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -1470,7 +1446,7 @@
       "articles": []
     },
     "law": {
-      "lastFetchAt": "2026-12-26T17:04:34.202Z",
+      "lastFetchAt": "2026-12-27T07:57:04.949Z",
       "intervalHours": 12,
       "source": "Право.ru",
       "siteUrl": "https://www.pravo.ru",
@@ -1540,7 +1516,7 @@
       ]
     },
     "realestate": {
-      "lastFetchAt": "2026-12-26T21:10:40.263Z",
+      "lastFetchAt": "2026-12-27T07:57:06.704Z",
       "intervalHours": 8,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -1610,7 +1586,7 @@
       ]
     },
     "travel": {
-      "lastFetchAt": "2026-12-26T21:10:41.292Z",
+      "lastFetchAt": "2026-12-27T07:57:08.103Z",
       "intervalHours": 8,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -1652,23 +1628,11 @@
           "categoryId": "travel",
           "categoryName": "Путешествия",
           "categorySlug": "travel"
-        },
-        {
-          "id": "travel-3-1798254103000",
-          "title": "Россиянам назвали финансово выгодные месяцы для выхода в отпуск в 2027 году",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/26/rossiyanam-nazvali-finansovo-vygodnye-mesyatsy-dlya-vyhoda-v-otpusk-v-2027-godu/",
-          "image": "https://icdn.lenta.ru/images/2026/12/25/15/20261225154720964/pic_9b1d5ffa6db06879bdde7ddd976b0525.jpg",
-          "publishedAt": "2026-12-26T03:01:43.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "travel",
-          "categoryName": "Путешествия",
-          "categorySlug": "travel"
         }
       ]
     },
     "basketball": {
-      "lastFetchAt": "2026-12-27T01:04:53.952Z",
+      "lastFetchAt": "2026-12-27T07:56:34.623Z",
       "intervalHours": 6,
       "source": "Sports.ru, Спорт-Экспресс",
       "siteUrl": "https://www.sports.ru",
@@ -1676,7 +1640,55 @@
       "slug": "basketball",
       "articles": [
         {
-          "id": "basketball-0-1798332360000",
+          "id": "basketball-0-1798356601000",
+          "title": "Каннингем пропустит еще как минимум две недели из-за травмы колена",
+          "summary": "Защитник «Детройта» Кейд Каннингем продолжает восстанавливаться после травмы правого колена.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/zaschitnik-detroyta-keyd-kanningem-propustit-esche-kak-minimum-dve-nedeli-iz-za-travmy-kolena-2490304/",
+          "image": null,
+          "publishedAt": "2026-12-27T07:30:01.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-1-1798351801000",
+          "title": "Флэгг стал самым молодым игроком в истории НБА, набравшим 40 очков и 15 передач за матч",
+          "summary": "Форвард «Далласа» Купер Флэгг установил рекорд НБА в домашнем матче регулярного чемпионата против «Финикса» (117:109).",
+          "url": "https://www.sport-express.ru/basketball/nba/news/forvard-dallasa-kuper-flegg-stal-samym-molodym-igrokom-v-istorii-nba-s-40-ochkami-i-15-peredach-za-match-2490302/",
+          "image": null,
+          "publishedAt": "2026-12-27T06:10:01.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-2-1798342980000",
+          "title": "«Торонто» в матче с «Орландо» потерпел 3-е поражение подряд, «Детройт» обыграл «Чикаго»",
+          "summary": "«Орландо» победил «Торонто» в домашнем матче регулярного чемпионата НБА — 94:84.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/orlando-toronto-chikago-detroyt-schet-i-rezultaty-matchey-nba-27-dekabrya-2026-2490240/",
+          "image": null,
+          "publishedAt": "2026-12-27T03:43:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-3-1798335720000",
+          "title": "«Бруклин» победил «Нью-Орлеан», Дёмин набрал 9 очков",
+          "summary": "«Бруклин» победил «Нью-Орлеан» в домашнем матче регулярного чемпионата НБА — 113:110.",
+          "url": "https://www.sport-express.ru/basketball/nba/news/bruklin-nyu-orlean-schet-113-110-rezultat-matcha-nba-27-dekabrya-2026-2490223/",
+          "image": null,
+          "publishedAt": "2026-12-27T01:42:00.000Z",
+          "source": "Спорт-Экспресс",
+          "categoryId": "basketball",
+          "categoryName": "Баскетбол",
+          "categorySlug": "basketball"
+        },
+        {
+          "id": "basketball-4-1798332360000",
           "title": "«Индиана» переиграла «Юту» на выезде",
           "summary": "«Индиана» победила «Юту» в гостевом матче регулярного чемпионата НБА — 118:114.",
           "url": "https://www.sport-express.ru/basketball/nba/news/yuta-indiana-schet-114-118-rezultat-matcha-nba-27-dekabrya-2026-2490217/",
@@ -1688,7 +1700,7 @@
           "categorySlug": "basketball"
         },
         {
-          "id": "basketball-1-1798326240000",
+          "id": "basketball-5-1798326240000",
           "title": "«Шарлотт» в гостях победил «Атланту»",
           "summary": "«Шарлотт» победил «Атланту» в гостевом матче регулярного чемпионата НБА — 111:107.",
           "url": "https://www.sport-express.ru/basketball/nba/news/atlanta-sharlott-schet-107-111-rezultat-matcha-nba-27-dekabrya-2026-2490212/",
@@ -1700,7 +1712,7 @@
           "categorySlug": "basketball"
         },
         {
-          "id": "basketball-2-1798318680000",
+          "id": "basketball-6-1798318680000",
           "title": "«Вашингтон» обыграл «Портленд» в матче НБА",
           "summary": "«Вашингтон» дома обыграл «Портленд» в матче регулярного чемпионата НБА — 123:113.",
           "url": "https://www.sport-express.ru/basketball/nba/news/vashington-portlend-123-113-schet-i-rezultat-matcha-nba-26-dekabrya-2026-2490193/",
@@ -1712,7 +1724,7 @@
           "categorySlug": "basketball"
         },
         {
-          "id": "basketball-3-1798316640000",
+          "id": "basketball-7-1798316640000",
           "title": "Йокич заявил о желании установить рекорд, который никто не сможет побить",
           "summary": "Центровой «Денвера» Никола Йокич рассказал, что хотел бы установить рекорд по количеству матчей за клуб, который никто не сможет превзойти.",
           "url": "https://www.sport-express.ru/basketball/nba/news/yokich-zayavil-o-zhelanii-ustanovit-rekord-kotoryy-nikto-ne-smozhet-pobit-2490186/",
@@ -1722,59 +1734,11 @@
           "categoryId": "basketball",
           "categoryName": "Баскетбол",
           "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-4-1798315860000",
-          "title": "«Клуж» впервые обыграл «Партизан» в Адриатической лиге",
-          "summary": "Румынский «Клуж» на своей площадке победил белградский «Партизан» в матче 13-го тура регулярного чемпионата Адриатической лиги — 78:75 (16:15, 22:22, 24:17, 16:21).",
-          "url": "https://www.sport-express.ru/basketball/news/rumynskiy-kluzh-vpervye-obygral-partizan-v-adriaticheskoy-lige-rezultat-matcha-26-dekabrya-2026-2490182/",
-          "image": null,
-          "publishedAt": "2026-12-26T20:11:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-5-1798305000000",
-          "title": "Йокич стал вторым игроком в истории НБА с тремя трипл-даблами в рождественских матчах",
-          "summary": "Центровой «Денвера» Никола Йокич оформил трипл-дабл в гостевом матче регулярного чемпионата НБА против «Голден Стэйт» (116:108).",
-          "url": "https://www.sport-express.ru/basketball/nba/news/centrovoy-denvera-nikola-yokich-stal-vtorym-igrokom-v-istorii-nba-s-tremya-tripl-dablami-v-rozhdestvenskih-matchah-2490174/",
-          "image": null,
-          "publishedAt": "2026-12-26T17:10:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-6-1798295880000",
-          "title": "Экс-защитник «Локомотива-Кубани» Робертсон покинул «Андорру»",
-          "summary": "«Андорра» объявила о расторжении контракта с атакующим защитником Кассиусом Робертсоном.",
-          "url": "https://www.sport-express.ru/basketball/news/andorra-obyavila-o-rastorzhenii-kontrakta-s-byvshim-zaschitnikom-lokomotiva-kubani-kassiusom-robertsonom-2490142/",
-          "image": null,
-          "publishedAt": "2026-12-26T14:38:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
-        },
-        {
-          "id": "basketball-7-1798292340000",
-          "title": "«Локомотив-Кубань» обыграл «Уралмаш», Куин набрал 17 очков",
-          "summary": "«Локомотив-Кубань» на своей площадке обыграл «Уралмаш» в матче группового этапа WINLINE Basket Cup — 103:80.",
-          "url": "https://www.sport-express.ru/basketball/russia/news/lokomotiv-kuban-uralmash-schet-i-rezultat-matcha-basket-cup-26-dekabrya-2026-2490095/",
-          "image": null,
-          "publishedAt": "2026-12-26T13:39:00.000Z",
-          "source": "Спорт-Экспресс",
-          "categoryId": "basketball",
-          "categoryName": "Баскетбол",
-          "categorySlug": "basketball"
         }
       ]
     },
     "svo": {
-      "lastFetchAt": "2026-12-27T01:05:03.670Z",
+      "lastFetchAt": "2026-12-27T07:56:46.911Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1782,97 +1746,97 @@
       "slug": "svo",
       "articles": [
         {
-          "id": "svo-0-1798332827000",
-          "title": "«Выявляются и уничтожаются». Раскрыто положение дел для ВСУ в районе Славянска",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/long-ocenka/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/03/20261227035157615/pic_0967c8779d17a993f59df50e8d87a195.jpg",
-          "publishedAt": "2026-12-27T00:53:47.000Z",
-          "source": "Lenta.ru",
+          "id": "svo-0-1798357260000",
+          "title": "Четыре человека пострадали при атаке ВСУ в Брянской области",
+          "summary": "Четыре человека ранены в результате атаки ВСУ в Брянской области, сообщил губернатор Егор Ковальчук.\"В результате целенаправленного ракетного удара по Карачеву ранены три человека.",
+          "url": "https://www.interfax.ru/russia/1139179",
+          "image": "https://www.interfax.ru/aspimg/1139179.jpg",
+          "publishedAt": "2026-12-27T07:41:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-1-1798327200000",
-          "title": "Описано состояние ВСУ в Славянске",
+          "id": "svo-1-1798356754000",
+          "title": "В Брянской области при ударе ВСУ пострадали три человека",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/opisano-sostoyanie-vsu-v-slavyanske/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/02/20261227022352793/pic_a622943bf3560d9d8fdf7251d341b251.jpg",
-          "publishedAt": "2026-12-26T23:20:00.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-2-1798325618000",
-          "title": "Польша сообщила о вторжении российского беспилотника",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/polsha-soobschila-o-vtorzhenii-rossiyskogo-bespilotnika/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/01/20261227015430977/pic_2ae55be82c9ff7487c6b1c81888ccbda.jpg",
-          "publishedAt": "2026-12-26T22:53:38.000Z",
-          "source": "Lenta.ru",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-3-1798324731000",
-          "title": "Россия предлагала УВКПЧ посетить места обстрелов ВСУ, заявил Гатилов",
-          "summary": "",
-          "url": "https://ria.ru/20261227/rossija-2141576874.html",
-          "image": "https://cdnn21.imgria.ru/images/148897/58/1488975880_0:160:3076:1890_650x0_80_0_0_71cb21a5e5ef356303cb1fe2a3c548a6.jpg",
-          "publishedAt": "2026-12-26T22:38:51.000Z",
+          "url": "https://ria.ru/20261227/vsu-2141612538.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/05/1a/2094834393_0:158:3077:1889_650x0_80_0_0_071350de247b4d957384011d70e9961c.jpg",
+          "publishedAt": "2026-12-27T07:32:34.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-4-1798324156000",
-          "title": "Власти Польши заявили о падении российского беспилотника на территории страны",
-          "summary": "Оперативное командование Вооруженных сил Польши заявило, что российский беспилотник нарушил воздушное пространство республики и упал недалеко от города Гребушова, который находится недалеко от границы с Украиной. В коман",
-          "url": "https://www.kommersant.ru/doc/9225051",
-          "image": "https://im2.kommersant.ru/SocialPics/9225051_49_0_1131948181",
-          "publishedAt": "2026-12-26T22:29:16.000Z",
+          "id": "svo-2-1798355858000",
+          "title": "В Курской области мужчина пострадал при атаке БПЛА",
+          "summary": "",
+          "url": "https://ria.ru/20261227/muzhchina-2141611151.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/0a/06/2122500908_0:132:3148:1903_650x0_80_0_0_b9c73fa01af786a8153c5682a9adb533.jpg",
+          "publishedAt": "2026-12-27T07:17:38.000Z",
+          "source": "РИА Новости",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-3-1798355751000",
+          "title": "При атаке БПЛА в Тамбовской области повреждена электроподстанция",
+          "summary": "Силы ПВО за ночь сбили более 30 беспилотников вооруженных сил Украины над Тамбовской областью, сообщил губернатор Евгений Первышов. Погибших и пострадавших нет.",
+          "url": "https://www.kommersant.ru/doc/9225098",
+          "image": "https://im2.kommersant.ru/SocialPics/9225098_49_0_559739043",
+          "publishedAt": "2026-12-27T07:15:51.000Z",
           "source": "Коммерсантъ",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-5-1798323720000",
-          "title": "Нежелание мужчин эвакуироваться из одного города в ДНР объяснили",
+          "id": "svo-4-1798355460000",
+          "title": "«Спартак» впервые в истории обыграл «Локомотив» всухую",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/nezhelanie-muzhchin-evakuirovatsya-iz-odnogo-goroda-v-dnr-ob-yasnili/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/01/20261227012958925/pic_0448c42ce2dc5fddbd659ba1d3971070.jpg",
-          "publishedAt": "2026-12-26T22:22:00.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/spartak-vpervye-v-istorii-obygral-lokomotiv-vsuhuyu/",
+          "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+          "publishedAt": "2026-12-27T07:11:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-6-1798323147000",
-          "title": "Путин поблагодарил спасателей за работу в Донбассе и Новороссии",
+          "id": "svo-5-1798354648000",
+          "title": "Российский регион отразил атаку ВСУ",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/27/putin-poblagodaril-spasateley-za-rabotu-v-donbasse-i-novorossii/",
-          "image": "https://icdn.lenta.ru/images/2026/12/27/01/20261227011216442/pic_fe11c751a0495e6af8066d3a29dfea4f.jpg",
-          "publishedAt": "2026-12-26T22:12:27.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/rossiyskiy-region-otrazil-ataku-vsu/",
+          "image": "https://icdn.lenta.ru/images/2026/12/27/09/20261227095150896/pic_ebf7abd00adb875be9a6b1314b0e2b24.jpg",
+          "publishedAt": "2026-12-27T06:57:28.000Z",
           "source": "Lenta.ru",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-7-1798322244000",
-          "title": "Погранслужба Финляндии сообщила, что связалась с коллегами из России",
-          "summary": "Погранслужба Финляндии связалась с Россией, заявление появилось после слов Стубба, что залетевший в страну объект мог быть российской ракетой. Россия указывала неоднократно, что не направляет ракеты и БПЛА в сторону Евро",
-          "url": "https://www.rbc.ru/politics/27/12/2026/6b2ff603bd1287b6fcafad1e",
-          "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/01/267983222459016.jpg",
-          "publishedAt": "2026-12-26T21:57:24.000Z",
-          "source": "РБК",
+          "id": "svo-6-1798354020000",
+          "title": "Над Тамбовской областью минувшей ночью сбиты более 30 БПЛА",
+          "summary": "Повреждена подстанция",
+          "url": "https://www.interfax.ru/russia/1139175",
+          "image": "https://www.interfax.ru/aspimg/1139175.jpg",
+          "publishedAt": "2026-12-27T06:47:00.000Z",
+          "source": "Интерфакс",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-7-1798353780000",
+          "title": "Более 130 БПЛА атаковали Белгородскую область за минувшие сутки",
+          "summary": "В течение прошедших суток украинские беспилотники атаковали населенные пункты Белгородской области более 130 раз, часть БПЛА была ликвидирована, сообщил региональный оперштаб в Мах.",
+          "url": "https://www.interfax.ru/russia/1139176",
+          "image": "https://www.interfax.ru/aspimg/1139176.jpg",
+          "publishedAt": "2026-12-27T06:43:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
@@ -1880,7 +1844,7 @@
       ]
     },
     "security-services": {
-      "lastFetchAt": "2026-12-27T01:05:11.440Z",
+      "lastFetchAt": "2026-12-27T07:56:58.543Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1888,97 +1852,97 @@
       "slug": "security-services",
       "articles": [
         {
-          "id": "security-services-0-1798309294000",
-          "title": "Удары после перемирия. Новый глава Мурманской области. Главное за день",
-          "summary": "Завершился первый этап праздничного перемирия. Минобороны России сообщило о новых ударах по регионам Украины. Владимир Путин назначил Семёна Машкауцана врио главы Мурманской области.",
-          "url": "https://www.rbc.ru/tv/26/12/2026/6b2fff726273cd14760cbc4f",
-          "image": "https://s0.rbk.ru/v6_top_pics/media/img/0/83/967983101520830.jpeg",
-          "publishedAt": "2026-12-26T18:21:34.000Z",
+          "id": "security-services-0-1798356269000",
+          "title": "Белоусов исполнит желание мальчика сыграть в шахматы с гроссмейстером",
+          "summary": "",
+          "url": "https://ria.ru/20261227/belousov-2141611902.html",
+          "image": "https://cdnn21.imgria.ru/images/07e6/0c/1b/1841651758_0:95:3226:1911_650x0_80_0_0_03c00d1074200dfab69f4db7aeb2aefa.jpg",
+          "publishedAt": "2026-12-27T07:24:29.000Z",
+          "source": "РИА Новости",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-1-1798352953000",
+          "title": "Минобороны сообщило о 153 сбитых за ночь украинских дронах",
+          "summary": "В ночь на 27 декабря дежурные средства ПВО сбили над Россией 153 украинских беспилотника самолетного типа, сообщает пресс-служба Минобороны.",
+          "url": "https://www.rbc.ru/rbcfreenews/6b30acaf1f4239db61dd56f2",
+          "image": "https://s0.rbk.ru/v6_top_pics/media/img/1/49/887983533032491.jpeg",
+          "publishedAt": "2026-12-27T06:29:13.000Z",
           "source": "РБК",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-1-1798306500000",
-          "title": "Минобороны сообщило об уничтожении над российскими регионами 172 дронов за день",
-          "summary": "Российскими военными с 8:00 субботы уничтожены 172 украинских беспилотника, заявили в Минобороны РФ.",
-          "url": "https://www.interfax.ru/russia/1139118",
-          "image": "https://www.interfax.ru/aspimg/1139118.jpg",
-          "publishedAt": "2026-12-26T17:35:00.000Z",
-          "source": "Интерфакс",
-          "categoryId": "security-services",
-          "categoryName": "Минобороны и спецслужбы",
-          "categorySlug": "security-services"
-        },
-        {
-          "id": "security-services-2-1798306118000",
-          "title": "Минобороны отчиталось об уничтожении 172 БПЛА над регионами за день",
-          "summary": "За день над российскими регионами и акваторией Черного моря перехватили и уничтожили 172 беспилотника, сообщает пресс-служба Минобороны. Речь идет об аппаратах самолетного типа.",
-          "url": "https://www.kommersant.ru/doc/9225039",
-          "image": "https://im2.kommersant.ru/SocialPics/9225039_49_0_143729529",
-          "publishedAt": "2026-12-26T17:28:38.000Z",
+          "id": "security-services-2-1798351568000",
+          "title": "Минобороны отчиталось об ударах по заводу «Супер» и сухогрузу в Черном море",
+          "summary": "Российские войска ночью нанесли удары беспилотниками по промышленным и энергетическим объектам Украины. В Черном море под удар попал сухогруз, перевозивший, по данным военного ведомства, грузы для ВСУ, сообщило Миноборон",
+          "url": "https://www.kommersant.ru/doc/9225077",
+          "image": "https://im2.kommersant.ru/SocialPics/9225077_49_0_1311742158",
+          "publishedAt": "2026-12-27T06:06:08.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-3-1798296971000",
-          "title": "Минобороны России сообщило об ударе по предприятию в Черкассах",
-          "summary": "Вооруженные силы России ударили беспилотниками по предприятию военной промышленности «Умные Боеприпасы» в Черкассах. Об этом сообщила пресс-служба ведомства.",
-          "url": "https://www.kommersant.ru/doc/9225026",
-          "image": "https://im2.kommersant.ru/SocialPics/9225026_49_0_564499159",
-          "publishedAt": "2026-12-26T14:56:11.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "security-services",
-          "categoryName": "Минобороны и спецслужбы",
-          "categorySlug": "security-services"
-        },
-        {
-          "id": "security-services-4-1798291488000",
-          "title": "Белоруссия усилила меры безопасности у границы с Украиной на время праздников",
-          "summary": "Министр внутренних дел Белоруссии Иван Кубраков сообщил о введении дополнительных мер безопасности во время праздников в приграничных районах, в том числе у границы с Украиной. Туда перебросили подразделения внутренних в",
-          "url": "https://www.kommersant.ru/doc/9224999",
-          "image": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/26/KMO_183321_00168_1_t219_162955.jpg",
-          "publishedAt": "2026-12-26T13:24:48.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "security-services",
-          "categoryName": "Минобороны и спецслужбы",
-          "categorySlug": "security-services"
-        },
-        {
-          "id": "security-services-5-1798290454000",
-          "title": "Сосед Украины стянул внутренние войска к ее границе",
+          "id": "security-services-3-1798351080000",
+          "title": "Минобороны раскрыло масштаб ночной атаки ВСУ на регионы России",
           "summary": "",
-          "url": "https://lenta.ru/news/2026/12/26/sosed-ukrainy-styanul-vnutrennie-voyska-k-ee-granitse/",
-          "image": "https://icdn.lenta.ru/images/2026/12/26/15/20261226155156701/pic_7f29865ece02e0ad1e77890e3620565d.jpg",
-          "publishedAt": "2026-12-26T13:07:34.000Z",
+          "url": "https://lenta.ru/news/2026/12/27/minoborony-raskrylo-masshtab-nochnoy-ataki-vsu-na-regiony-rossii/",
+          "image": "https://icdn.lenta.ru/images/2026/12/27/09/20261227090010971/pic_ffdc06f508b9dfac37afb27587699a4b.jpg",
+          "publishedAt": "2026-12-27T05:58:00.000Z",
           "source": "Lenta.ru",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-6-1798282372000",
-          "title": "Космические войска запустили с Плесецка ракету «Союз-2.1б»",
-          "summary": "Космические войска России запустили с космодрома Плесецк в Архангельской области ракету-носитель «Союз-2.1б» со спутником в интересах Минобороны РФ. Об успешном выведении аппарата на орбиту сообщило военное ведомство.",
-          "url": "https://www.kommersant.ru/doc/9224962",
-          "image": "https://im2.kommersant.ru/SocialPics/9224962_49_0_937261411",
-          "publishedAt": "2026-12-26T10:52:52.000Z",
-          "source": "Коммерсантъ",
+          "id": "security-services-4-1798350900000",
+          "title": "Российские военные сообщили об ударе по заводу \"Супер\" в Запорожье",
+          "summary": "Вооруженные силы РФ в ночь на воскресенье поразили беспилотниками завод сверхмощных трансформаторов \"Супер\" в Запорожье, сообщили в Минобороны России.\"В результате ударов поражены: завод сверхмощных трансформаторов \"Супе",
+          "url": "https://www.interfax.ru/russia/1139167",
+          "image": "https://www.interfax.ru/aspimg/1139167.jpg",
+          "publishedAt": "2026-12-27T05:55:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
         },
         {
-          "id": "security-services-7-1798281946000",
-          "title": "Telegraph узнала о планах Британии поднять золото с затонувшего корабля",
-          "summary": "Министерство обороны Великобритании обратилось к American Ocean Minerals (AOM) по поводу проведения операции по подъему груза с HMS Victory, пишет The Telegraph. На затонувшем в 1744 году корабле могут находиться золотые",
-          "url": "https://www.kommersant.ru/doc/9224963",
-          "image": "https://im2.kommersant.ru/SocialPics/9224963_49_0_1481172881",
-          "publishedAt": "2026-12-26T10:45:46.000Z",
-          "source": "Коммерсантъ",
+          "id": "security-services-5-1798350720000",
+          "title": "Минобороны РФ заявило об ударе по сухогрузу в Черном море",
+          "summary": "Вооруженные силы РФ минувшей ночью нанесли удар беспилотниками по судну с военными грузами в Черном море, сообщили в Минобороны РФ в воскресенье.\"В акватории Черного моря в 26 км северо-восточнее Одессы поражено морское ",
+          "url": "https://www.interfax.ru/russia/1139166",
+          "image": "https://www.interfax.ru/aspimg/1139166.jpg",
+          "publishedAt": "2026-12-27T05:52:00.000Z",
+          "source": "Интерфакс",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-6-1798350334000",
+          "title": "Минобороны назвало цели ударов по Украине",
+          "summary": "",
+          "url": "https://ria.ru/20261227/podstantsii-2141600099.html",
+          "image": "https://cdnn21.imgria.ru/images/sharing/article/2141600099.jpg?21416012841798351847",
+          "publishedAt": "2026-12-27T05:45:34.000Z",
+          "source": "РИА Новости",
+          "categoryId": "security-services",
+          "categoryName": "Минобороны и спецслужбы",
+          "categorySlug": "security-services"
+        },
+        {
+          "id": "security-services-7-1798350120000",
+          "title": "Минобороны РФ сообщило об уничтожении за ночь 153 дронов ВСУ",
+          "summary": "Дежурные средства ПВО в течение прошедшей ночи перехватили и уничтожили 153 украинских беспилотника самолетного типа, сообщило в воскресенье Министерство обороны РФ.",
+          "url": "https://www.interfax.ru/russia/1139162",
+          "image": "https://www.interfax.ru/aspimg/1139162.jpg",
+          "publishedAt": "2026-12-27T05:42:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "security-services",
           "categoryName": "Минобороны и спецслужбы",
           "categorySlug": "security-services"
