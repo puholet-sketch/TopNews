@@ -1,41 +1,48 @@
 {
-  "updatedAt": "2026-12-29T21:58:49.747Z",
-  "lastRunAt": "2026-12-29T21:58:49.747Z",
+  "updatedAt": "2026-12-30T02:38:45.917Z",
+  "lastRunAt": "2026-12-30T02:38:45.917Z",
   "totalCategories": 26,
   "fetchedNow": [
     "it",
-    "ai",
-    "cybersecurity",
     "business",
     "startups",
-    "science",
-    "medicine",
-    "health",
     "environment",
-    "energy",
-    "space",
-    "automotive",
     "gaming",
     "entertainment",
     "sports",
-    "football-russia",
-    "skiing",
-    "mma",
-    "basketball",
-    "politics",
     "svo",
     "security-services",
-    "law"
-  ],
-  "skippedNow": [
     "education",
     "realestate",
     "travel"
   ],
-  "failedNow": [],
+  "skippedNow": [
+    "ai",
+    "cybersecurity",
+    "science",
+    "health",
+    "energy",
+    "space",
+    "automotive",
+    "football-russia",
+    "skiing",
+    "mma",
+    "basketball",
+    "law"
+  ],
+  "failedNow": [
+    {
+      "id": "medicine",
+      "error": "Request timed out after 60000ms"
+    },
+    {
+      "id": "politics",
+      "error": "Request timed out after 60000ms"
+    }
+  ],
   "categories": {
     "it": {
-      "lastFetchAt": "2026-12-29T21:57:22.673Z",
+      "lastFetchAt": "2026-12-30T02:21:52.117Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -56,8 +63,8 @@
         },
         {
           "id": "it-1-1798576766000",
-          "title": "Ужасы Цифровой Обработки Сигналов (квазиматематические опусы)",
-          "summary": "Глава 1 Итак, что же такое происходит с делением на ноль? Исторические хроники умалчивают, чем закончилась научная полемика Инженера и Математика. Возможно, математик заявил, что деление на ноль – это табу, и его, как шу",
+          "title": "Ужасы цифровой обработки сигналов (квазиматематические опусы)",
+          "summary": "Глава 1 Итак, что же такое происходит с делением на ноль? Исторические хроники умалчивают, чем закончилась научная полемика Инженера и Математика. Возможно, математик заявил, что деление на ноль — это табу, и его, как шу",
           "url": "https://habr.com/ru/articles/1126822/?utm_campaign=1126822&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habr.com/share/publication/1126822/eb5bf49f94d2499606c66486ec699a72/",
           "publishedAt": "2026-12-29T20:39:26.000Z",
@@ -69,7 +76,7 @@
         {
           "id": "it-2-1798574859000",
           "title": "Насколько Astra 6.3 дороже Sol 6.2 по подписке?",
-          "summary": "В официальной таблице OpenAI лимиты Astra 6.3 и Sol 6.2 выглядят сопоставимо. А в моих замерах на Pro 20x Astra за одинаковую токеновую нагрузку расходует в 1,87 раза больше недельного лимита; за одну и ту же реальную за",
+          "summary": "Сколько на самом деле стоит 1% недельного лимита ChatGPT? Я взял журналы своих агентов: 14 381 запрос и 29 изменений полоски лимита. На одинаковых токенах GPT-6.3 Astra расходует в 1,87 раза больше лимита, чем GPT-6.2 So",
           "url": "https://habr.com/ru/articles/1126830/?utm_campaign=1126830&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/c7/6e/8e/c76e8e8d54719c48625756de53c64bd7.png",
           "publishedAt": "2026-12-29T20:07:39.000Z",
@@ -80,7 +87,7 @@
         },
         {
           "id": "it-3-1798574587000",
-          "title": "Внимание: в .NET 11 (decimal)1.23 уже не равно 1.23, и Math.Round округляет иначе",
+          "title": "Внимание: в.NET 11 (decimal) 1.23 уже не равно 1.23, и Math.Round округляет иначе",
           "summary": "Один и тот же код на C#, две версии .NET: Ошибки компиляции нет, предупреждения нет, исключения тоже. Меняется только число. Оба изменения Microsoft описала в списке ломающих. Мы сначала увидели красный тест, а описание ",
           "url": "https://habr.com/ru/articles/1126828/?utm_campaign=1126828&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/18/c5/85/18c585fab0103a9a321ea548065a07ec.png",
@@ -245,7 +252,7 @@
       ]
     },
     "business": {
-      "lastFetchAt": "2026-12-29T21:57:26.545Z",
+      "lastFetchAt": "2026-12-30T02:21:52.664Z",
       "intervalHours": 2,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -315,7 +322,7 @@
       ]
     },
     "startups": {
-      "lastFetchAt": "2026-12-29T21:57:28.455Z",
+      "lastFetchAt": "2026-12-30T02:21:54.187Z",
       "intervalHours": 4,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -583,7 +590,7 @@
       ]
     },
     "environment": {
-      "lastFetchAt": "2026-12-29T21:57:45.606Z",
+      "lastFetchAt": "2026-12-30T02:26:08.980Z",
       "intervalHours": 4,
       "source": "Росгидромет, НИА Экология, РИА",
       "siteUrl": "https://www.meteorf.gov.ru",
@@ -591,7 +598,19 @@
       "slug": "environment",
       "articles": [
         {
-          "id": "environment-0-1798566651000",
+          "id": "environment-0-1798590482000",
+          "title": "В Минприроды назвали дату начала добычи лития в Мурманской области",
+          "summary": "",
+          "url": "https://ria.ru/20261230/litiy-2142352280.html",
+          "image": "https://cdnn21.imgria.ru/images/07e5/09/06/1748934196_0:157:3077:1887_650x0_80_0_0_c75f628f986b6485be5f53dd02bfde44.jpg",
+          "publishedAt": "2026-12-30T00:28:02.000Z",
+          "source": "РИА Новости",
+          "categoryId": "environment",
+          "categoryName": "Экология России",
+          "categorySlug": "environment"
+        },
+        {
+          "id": "environment-1-1798566651000",
           "title": "После коммунальной аварии в Дудинке жителей прививают от гепатита А на дому",
           "summary": "Фельдшеры и медсёстры во время обходов выясняют, каким семьям нужна питьевая вода. В краевом минздраве пояснили, что прививки взрослым из групп риска делают для профилактики. Сообщение После коммунальной аварии в Дудинке",
           "url": "https://nia.eco/2026/12/29/159649/",
@@ -603,7 +622,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-1-1798564967000",
+          "id": "environment-2-1798564967000",
           "title": "В Норильске осудили двух бывших руководителей управления экологии за приёмку работ по ликвидации свалок",
           "summary": "За очистку участков в Снежногорске город заплатил 61,1 млн рублей. Часть мусора подрядчик сжёг в посёлке, остальное вывез на другие полигоны. Сообщение В Норильске осудили двух бывших руководителей управления экологии за",
           "url": "https://nia.eco/2026/12/29/159599/",
@@ -615,7 +634,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-2-1798563422000",
+          "id": "environment-3-1798563422000",
           "title": "В Подмосковье выявили 279 новых мест обитания краснокнижных видов",
           "summary": "Находки сделали в 43 муниципалитетах. Для одного только обыкновенного ремеза наблюдатели отметили 11 новых мест обитания. Сообщение В Подмосковье выявили 279 новых мест обитания краснокнижных видов появились сначала на Н",
           "url": "https://nia.eco/2026/12/29/159493/",
@@ -627,7 +646,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-3-1798561465000",
+          "id": "environment-4-1798561465000",
           "title": "В Красную книгу Алтайского края включили 414 видов. Среди новых — полярная сова и суслик Воронцова",
           "summary": "В перечни для нового издания добавили 40 видов. Большинство пополнений пришлось на растения и грибы. Сообщение В Красную книгу Алтайского края включили 414 видов. Среди новых — полярная сова и суслик Воронцова появились ",
           "url": "https://nia.eco/2026/12/29/159600/",
@@ -639,7 +658,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-4-1798559501000",
+          "id": "environment-5-1798559501000",
           "title": "У села Чагда в Якутии вновь нашли следы, похожие на тигриные",
           "summary": "В середине декабря отпечатки лап крупной кошки заметили в 60 км от села, теперь — в 7–8 км. Свежие следы ведут вдоль Алдана в сторону Кутаны Сообщение У села Чагда в Якутии вновь нашли следы, похожие на тигриные появилис",
           "url": "https://nia.eco/2026/12/29/159576/",
@@ -651,7 +670,7 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-5-1798558408000",
+          "id": "environment-6-1798558408000",
           "title": "В Калининграде поддержали создание ООПТ в зоне планируемой вырубки 5 268 деревьев",
           "summary": "У Литовского вала пройдёт годовое экологическое обследование. Контракт на строительство дороги к кампусу БФУ уже заключён, а вопрос о приостановке работ предстоит решить мэрии. Сообщение В Калининграде поддержали создани",
           "url": "https://nia.eco/2026/12/29/159567/",
@@ -663,24 +682,12 @@
           "categorySlug": "environment"
         },
         {
-          "id": "environment-6-1798558311000",
+          "id": "environment-7-1798558311000",
           "title": "В Сочи потушили зимний лесной пожар. У Головинки спасли мужчину с ожогами",
           "summary": "Огонь прошёл 0,2 га. К моменту возгорания пожароопасный сезон уже закрыли во всех регионах России. Сообщение В Сочи потушили зимний лесной пожар. У Головинки спасли мужчину с ожогами появились сначала на НИА \"Экология\".",
           "url": "https://nia.eco/2026/12/29/159587/",
           "image": "https://nia.eco/wp-content/uploads/nia-social-cards/159587-a8d1e07febcb8fbd.jpg",
           "publishedAt": "2026-12-29T15:31:51.000Z",
-          "source": "НИА Экология",
-          "categoryId": "environment",
-          "categoryName": "Экология России",
-          "categorySlug": "environment"
-        },
-        {
-          "id": "environment-7-1798556956000",
-          "title": "В России создадут реестр мелиорированных земель. Что изменится для аграриев",
-          "summary": "Если поле своё, а канал чужой, кто подаёт сведения о земле и кто оформляет паспорт оросительной системы? Разбираем новые правила, которые вступят в силу 1 сентября 2027 года. Сообщение В России создадут реестр мелиориров",
-          "url": "https://nia.eco/2026/12/29/159561/",
-          "image": "https://nia.eco/wp-content/uploads/nia-social-cards/159561-6364983682ab6163.jpg",
-          "publishedAt": "2026-12-29T15:09:16.000Z",
           "source": "НИА Экология",
           "categoryId": "environment",
           "categoryName": "Экология России",
@@ -887,7 +894,7 @@
       ]
     },
     "gaming": {
-      "lastFetchAt": "2026-12-29T21:57:53.913Z",
+      "lastFetchAt": "2026-12-30T02:26:10.022Z",
       "intervalHours": 4,
       "source": "Хабр",
       "siteUrl": "https://habr.com",
@@ -895,8 +902,20 @@
       "slug": "gaming",
       "articles": [
         {
-          "id": "gaming-0-1798551808000",
-          "title": "Игра для одного игрока, которую агенты сделали для меня за неделю",
+          "id": "gaming-0-1798586513000",
+          "title": "Скрытые гибридные консоли. От карты памяти Dreamcast до Nintendo Switch",
+          "summary": "Еще в 1998 году владельцы Sega Dreamcast могли перенести виртуального питомца из Sonic Adventure на карту памяти с экраном и взять его с собой. Почти двадцать лет спустя Nintendo предложила взять с собой саму домашнюю ко",
+          "url": "https://habr.com/ru/articles/1126856/?utm_campaign=1126856&utm_source=habrahabr&utm_medium=rss",
+          "image": "https://habrastorage.org/extt/fb/37/54/fb37546d66d2919c10404dfc82a60929.png",
+          "publishedAt": "2026-12-29T23:21:53.000Z",
+          "source": "Хабр",
+          "categoryId": "gaming",
+          "categoryName": "Игры",
+          "categorySlug": "gaming"
+        },
+        {
+          "id": "gaming-1-1798551808000",
+          "title": "Игра для одного игрока, которую агенты сделали для меня за неделю",
           "summary": "За неделю агенты сделали для меня Heirs of Rust, пошаговую стратегию про роботов. Она похожа на игры моего детства, Nether Earth и The Last Battle на ZX Spectrum. Играю в неё пока только я, и почти каждую ночь в ней появ",
           "url": "https://habr.com/ru/articles/1126714/?utm_campaign=1126714&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/db/24/b9/db24b908d723eee5a8b888398ac1a829.gif",
@@ -907,8 +926,8 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-1-1798549304000",
-          "title": "Итоги 2026 года в видеоиграх",
+          "id": "gaming-2-1798549304000",
+          "title": "Итоги 2026 года в видеоиграх",
           "summary": "Год пролетел очень быстро — вышло просто невероятное количество классных игр, а события, которые нас сопровождали, в будущем могут сильно изменить игровую индустрию. Вспомним же, чем запомнился 2026 год! Читать далее",
           "url": "https://habr.com/ru/companies/ruvds/articles/1125312/?utm_campaign=1125312&utm_source=habrahabr&utm_medium=rss",
           "image": "https://habrastorage.org/extt/85/5b/d8/855bd8df97269384d9dd171f3dedb7cf.jpg",
@@ -919,7 +938,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-2-1798540755000",
+          "id": "gaming-3-1798540755000",
           "title": "ChatGPT уже четыре года, а NPC всё ещё говорят по бумажке",
           "summary": "Есть такая игра, Teach My Little Sister How To Drive. Вы сидите на пассажирском сиденье и голосом учите младшую сестру водить машину. Сестрой управляет языковая модель. Вы говорите «налево», а она может уехать направо. О",
           "url": "https://habr.com/ru/articles/1126584/?utm_campaign=1126584&utm_source=habrahabr&utm_medium=rss",
@@ -931,7 +950,7 @@
           "categorySlug": "gaming"
         },
         {
-          "id": "gaming-3-1798539312000",
+          "id": "gaming-4-1798539312000",
           "title": "Valve ускорила верификацию разработчиков в Steam",
           "summary": "Valve ускорила процесс верификации разработчиков, который необходим для выпуска игр в Steam, пишет японское издание Automaton Media со ссылкой на сообщения разработчиков в социальной сети X. Новая система завершает прове",
           "url": "https://habr.com/ru/articles/1126572/?utm_campaign=1126572&utm_source=habrahabr&utm_medium=rss",
@@ -941,23 +960,11 @@
           "categoryId": "gaming",
           "categoryName": "Игры",
           "categorySlug": "gaming"
-        },
-        {
-          "id": "gaming-4-1798535037000",
-          "title": "Как я сделал пошаговую стратегию в духе HoMM без опыта в разработке на «железе» без видеокарты",
-          "summary": "Начну довольно банально — я не разработчик и уж тем более у меня нет опыта в разработке игр, но есть определенная насмотренность в игровой индустрии с самого детства, ну и общее понимания того, как делаются проекты, в об",
-          "url": "https://habr.com/ru/articles/1126520/?utm_campaign=1126520&utm_source=habrahabr&utm_medium=rss",
-          "image": "https://habrastorage.org/extt/b1/41/ae/b141ae836763ece0d8cdbe5abecab9e5.png",
-          "publishedAt": "2026-12-29T09:03:57.000Z",
-          "source": "Хабр",
-          "categoryId": "gaming",
-          "categoryName": "Игры",
-          "categorySlug": "gaming"
         }
       ]
     },
     "entertainment": {
-      "lastFetchAt": "2026-12-29T21:57:56.482Z",
+      "lastFetchAt": "2026-12-30T02:26:10.888Z",
       "intervalHours": 4,
       "source": "Коммерсантъ",
       "siteUrl": "https://www.kommersant.ru",
@@ -981,7 +988,7 @@
           "title": "Первые серии «Гарри Поттера» установили рекорд по просмотрам",
           "summary": "Премьерный эпизод сериала «Гарри Поттер и философский камень» посмотрели 46,8 млн зрителей в период рождественских праздников. Такой показатель стал рекордом для телеканала HBO, сообщает Bloomberg.",
           "url": "https://www.kommersant.ru/doc/9226104",
-          "image": "https://iv.kommersant.ru/SocialPics/9226104_49_3287938_804888310",
+          "image": "https://im2.kommersant.ru/SocialPics/9226104_49_3287938_804888310",
           "publishedAt": "2026-12-29T05:55:47.000Z",
           "source": "Коммерсантъ",
           "categoryId": "entertainment",
@@ -993,7 +1000,7 @@
           "title": "«Мстители» собрали в США $118 млн за рождественский уикенд",
           "summary": "В свой второй уикенд проката «Мстители: Судный день»/«Доктор Дум» от Disney/Marvel Studios собрал в США $118 млн. Как сообщает Deadline, фильм остается главным рождественским хитом.",
           "url": "https://www.kommersant.ru/doc/9225831",
-          "image": "https://iv.kommersant.ru/SocialPics/9225831_49_3287441_443708118",
+          "image": "https://im2.kommersant.ru/SocialPics/9225831_49_3287441_443708118",
           "publishedAt": "2026-12-28T13:35:04.000Z",
           "source": "Коммерсантъ",
           "categoryId": "entertainment",
@@ -1005,7 +1012,7 @@
           "title": "Неназванные гости // Возвращение России на Венецианскую биеннале вызвало скандал",
           "summary": "В этом году Россия впервые за четыре года вернулась на Венецианскую биеннале — главный мировой смотр современного искусства. Это возвращение спровоцировало громкий скандал.",
           "url": "https://www.kommersant.ru/doc/9207400",
-          "image": "https://iv.kommersant.ru/SocialPics/9207400_49_3283734_332301745",
+          "image": "https://im2.kommersant.ru/SocialPics/9207400_49_3283734_332301745",
           "publishedAt": "2026-12-27T22:25:36.000Z",
           "source": "Коммерсантъ",
           "categoryId": "entertainment",
@@ -1027,7 +1034,7 @@
       ]
     },
     "sports": {
-      "lastFetchAt": "2026-12-29T21:57:58.852Z",
+      "lastFetchAt": "2026-12-30T02:26:13.201Z",
       "intervalHours": 2,
       "source": "Sports.ru",
       "siteUrl": "https://www.sports.ru",
@@ -1035,60 +1042,60 @@
       "slug": "sports",
       "articles": [
         {
-          "id": "sports-0-1798581120000",
-          "title": "Кубок Шпенглера. 1/4 финала. Сборная NCAA разгромила «Мангейм», «Ильвес» победил «Давос»",
-          "summary": "В 1/4 финала Кубка Шпенглера «Ильвес» справился с « Давосом » (4:3), сборная NCAA, главной студенческой лиги США, разгромила « Мангейм » (8:1). Кубок Шпенглера « Ильвес » – «Давос» – 4:3 (0:1, 3:2, 1:0) 0:1 – 10 Задина 1",
-          "url": "https://www.sports.ru/hockey/1117528148-kubok-shpenglera-1-4-finala-ilves-sygraet-s-davosom-sbornaya-ncaa-vstr.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/752/814/8/share/7996db_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-29T21:52:00.000Z",
+          "id": "sports-0-1798596000000",
+          "title": "Финикс – Филадельфия – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 31 декабря 2026",
+          "summary": "В четверг, 31 декабря, « Финикс » и « Филадельфия » сыграют в рамках регулярного чемпионата НБА 2026/2027 . ➡ Бесплатные трансляции топовых матчей от Winline Начало встречи запланировано на 05:00 по московскому времени. ",
+          "url": "https://www.sports.ru/basketball/1117484498-finiks-filadelfiya-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-20.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/748/449/8/share/3b1a48_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-30T02:00:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-1-1798581060000",
-          "title": "Защитник СКА Зайцев после 1:3 с «Шанхаем»: «Не знаю, что произошло с нашей психологией. Нужно быть голодными до побед, иначе все просто катится в никуда»",
-          "summary": "Защитник СКА Никита Зайцев объяснил последние результаты команды проблемами с психологией. Во вторник СКА уступил « Шанхай Дрэгонс » в матче Фонбет КХЛ (1:3). Команда Андрея Разина проиграла 3 из 4 последних матчей. – Се",
-          "url": "https://www.sports.ru/hockey/1117530105-zashhitnik-ska-zajczev-posle-13-s-shanxaem-ne-znayu-chto-proizoshlo-s-.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/753/010/5/share/dd82e6_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-29T21:51:00.000Z",
+          "id": "sports-1-1798596000000",
+          "title": "Лейкерс – Хьюстон: смотреть онлайн прямую трансляцию матча, 30 декабря 2026",
+          "summary": "Сегодня, 30 декабря, « Лейкерс » и « Хьюстон » сыграют в рамках регулярного чемпионата НБА 2026/2027 . Встреча начнется в 06:30 по московскому времени и пройдет на Crypto.com Arena . Где смотреть прямую трансляцию матча ",
+          "url": "https://www.sports.ru/basketball/1117482948-lejkers-xyuston-smotret-onlajn-pryamuyu-translyacziyu-matcha-30-dekabr.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/748/294/8/share/c05fed_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-30T02:00:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-2-1798580855000",
-          "title": "«Манчестер Сити» играет в гостях с «Эвертоном» в 18-м туре АПЛ. Холанд в старте, Доннарумма в запасе",
-          "summary": "« Манчестер Сити » играет в гостях с « Эвертоном » в 18-м туре АПЛ. Матч проходит на стадионе «Хилл Дикинсон». Таблица АПЛ Статистика АПЛ",
-          "url": "https://www.sports.ru/football/1117526894-manchester-siti-sygraet-v-gostyax-s-evertonom-v-18-m-ture-apl-nachalo-.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/752/689/4/share/ce5759_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-29T21:47:35.000Z",
+          "id": "sports-2-1798596000000",
+          "title": "Юта – Нью-Йорк – во сколько и где смотреть трансляцию матча, НБА 2026/2027, 31 декабря 2026",
+          "summary": "В четверг, 31 декабря, « Юта » и « Нью-Йорк » сыграют в рамках регулярного чемпионата НБА 2026/2027 . ➡ Бесплатные трансляции топовых матчей от Winline Начало встречи запланировано на 05:00 по московскому времени. Где см",
+          "url": "https://www.sports.ru/basketball/1117484520-yuta-nyu-jork-vo-skolko-i-gde-smotret-translyacziyu-matcha-nba-2026-20.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/748/452/0/share/44f76f_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-30T02:00:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-3-1798575600000",
-          "title": "НХЛ. «Питтсбург» примет «Каролину», «Тампа» – «Нэшвилл», «Нью-Джерси» сыграет с «Ютой», «Рейнджерс» – с «Детройтом», «Оттава» – с «Далласом»",
-          "summary": "В регулярном чемпионате НХЛ « Питтсбург » примет «Каролину», « Тампа-Бэй » – « Нэшвилл », « Нью-Джерси » сыграет с «Ютой», « Рейнджерс » – с « Детройтом », « Оттава » – с « Далласом ». НХЛ ПРИМЕЧАНИЕ: время начала матчей",
-          "url": "https://www.sports.ru/hockey/1117529437-nxl-pittsburg-primet-karolinu-nyu-dzhersi-sygraet-s-yutoj-rejndzhers-s.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/752/943/7/share/b792c5_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-29T20:20:00.000Z",
+          "id": "sports-3-1798594200000",
+          "title": "Сакраменто – Филадельфия: смотреть онлайн прямую трансляцию матча, 30 декабря 2026",
+          "summary": "Сегодня, 30 декабря, « Сакраменто » и « Филадельфия » сыграют в рамках регулярного чемпионата НБА 2026/2027 . Встреча начнется в 06:00 по московскому времени и пройдет на арене Golden 1 Center . Где смотреть прямую транс",
+          "url": "https://www.sports.ru/basketball/1117482965-sakramento-filadelfiya-smotret-onlajn-pryamuyu-translyacziyu-matcha-30.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/748/296/5/share/70151b_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-30T01:30:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
           "categorySlug": "sports"
         },
         {
-          "id": "sports-4-1798580460000",
-          "title": "У вратаря «Бостона» Сваймена возникли проблемы с сердцем: «Тренер был обеспокоен и сказал: «Давайте проведем обследование». Мы обо всем позаботились»",
-          "summary": "Вратарь « Бостона » Джереми Сваймэн рассказал, что у него возникли проблемы с сердцем во время тренировки. 28-летний хоккеист пропустил матчи НХЛ против «Айлендерс» (5:2) и «Нью-Джерси» (4:1). «Итак, утром 26 декабря мы ",
-          "url": "https://www.sports.ru/hockey/1117530068-u-vratarya-bostona-svajmena-byli-problemy-s-serdczem-pochuvstvoval-utr.html",
-          "image": "https://www.sports.ru/dynamic_images/news/111/753/006/8/share/e51f4d_no_logo_no_text.jpg",
-          "publishedAt": "2026-12-29T21:41:00.000Z",
+          "id": "sports-4-1798594200000",
+          "title": "Портленд – Бруклин: смотреть онлайн прямую трансляцию матча, 30 декабря 2026",
+          "summary": "Сегодня, 30 декабря, « Портленд » и « Бруклин » сыграют в рамках регулярного чемпионата НБА 2026/2027 . Встреча начнется в 06:00 по московскому времени и пройдет на арене Moda Center . Где смотреть прямую трансляцию матч",
+          "url": "https://www.sports.ru/basketball/1117482959-portlend-bruklin-smotret-onlajn-pryamuyu-translyacziyu-matcha-30-dekab.html",
+          "image": "https://www.sports.ru/dynamic_images/news/111/748/295/9/share/60a24b_no_logo_no_text.jpg",
+          "publishedAt": "2026-12-30T01:30:00.000Z",
           "source": "Sports.ru",
           "categoryId": "sports",
           "categoryName": "Спорт",
@@ -1461,7 +1468,7 @@
       ]
     },
     "education": {
-      "lastFetchAt": "2026-12-29T14:27:36.588Z",
+      "lastFetchAt": "2026-12-30T02:36:39.577Z",
       "intervalHours": 8,
       "source": "VC.ru",
       "siteUrl": "https://vc.ru",
@@ -1540,7 +1547,7 @@
       ]
     },
     "realestate": {
-      "lastFetchAt": "2026-12-29T14:27:37.273Z",
+      "lastFetchAt": "2026-12-30T02:36:40.114Z",
       "intervalHours": 8,
       "source": "Ведомости",
       "siteUrl": "https://www.vedomosti.ru",
@@ -1548,7 +1555,19 @@
       "slug": "realestate",
       "articles": [
         {
-          "id": "realestate-0-1798475573000",
+          "id": "realestate-0-1798579946000",
+          "title": "Аренда жилья в городах-миллионниках за год подешевела почти на 3%",
+          "summary": "Это следствие роста предложения",
+          "url": "https://www.vedomosti.ru/realty/articles/2026/12/30/1425007-arenda-zhilya-podeshevela",
+          "image": "https://cdn5.vedomosti.ru/image/2026/a3/1drn74/normal-1shy.jpg",
+          "publishedAt": "2026-12-29T21:32:26.000Z",
+          "source": "Ведомости",
+          "categoryId": "realestate",
+          "categoryName": "Недвижимость",
+          "categorySlug": "realestate"
+        },
+        {
+          "id": "realestate-1-1798475573000",
           "title": "Москвичам предложили выбрать дизайн здания бывшего кинотеатра «Пушкинский»",
           "summary": "",
           "url": "https://www.vedomosti.ru/society/news/2026/12/28/1424641-dizain-zdaniya",
@@ -1560,7 +1579,7 @@
           "categorySlug": "realestate"
         },
         {
-          "id": "realestate-1-1798439801000",
+          "id": "realestate-2-1798439801000",
           "title": "«Известия»: рынок новостроек может сократиться на 30–35%",
           "summary": "",
           "url": "https://www.vedomosti.ru/finance/news/2026/12/28/1424394-rinok-novostroek",
@@ -1572,7 +1591,7 @@
           "categorySlug": "realestate"
         },
         {
-          "id": "realestate-2-1798405762000",
+          "id": "realestate-3-1798405762000",
           "title": "Вторичное жилье станет драйвером ипотеки через полтора года",
           "summary": "Этому способствуют изменение условий льготных программ и разрыв в ценах на жилплощадь новостроек и «вторички»",
           "url": "https://www.vedomosti.ru/finance/articles/2026/12/28/1424350-vtorichnoe-zhile-stanet-draiverom-ipoteki",
@@ -1584,7 +1603,7 @@
           "categorySlug": "realestate"
         },
         {
-          "id": "realestate-3-1798405716000",
+          "id": "realestate-4-1798405716000",
           "title": "Ввод складов в России по итогам 2026 года может сократиться почти на 15%",
           "summary": "Это результат высокой базы прошлого года и дорогого финансирования",
           "url": "https://www.vedomosti.ru/realty/articles/2026/12/28/1424339-vvod-skladov-mozhet-sokratitsya",
@@ -1594,23 +1613,11 @@
           "categoryId": "realestate",
           "categoryName": "Недвижимость",
           "categorySlug": "realestate"
-        },
-        {
-          "id": "realestate-4-1798405660000",
-          "title": "Parus Asset Management приобрела крупный склад в Красноярске",
-          "summary": "Сделка позволит компании увеличить портфель логистической недвижимости в регионе почти в три раза",
-          "url": "https://www.vedomosti.ru/realty/articles/2026/12/28/1424338-parus-asset-management-priobrela",
-          "image": "https://cdn5.vedomosti.ru/image/2026/a1/1ci6xi/normal-1qv3.jpg",
-          "publishedAt": "2026-12-27T21:07:40.000Z",
-          "source": "Ведомости",
-          "categoryId": "realestate",
-          "categoryName": "Недвижимость",
-          "categorySlug": "realestate"
         }
       ]
     },
     "travel": {
-      "lastFetchAt": "2026-12-29T14:29:42.309Z",
+      "lastFetchAt": "2026-12-30T02:38:45.916Z",
       "intervalHours": 8,
       "source": "Lenta.ru",
       "siteUrl": "https://lenta.ru",
@@ -1618,11 +1625,23 @@
       "slug": "travel",
       "articles": [
         {
-          "id": "travel-0-1798544179000",
+          "id": "travel-0-1798561328000",
+          "title": "В Анапе засыпка пляжей песком не будет возобновляться",
+          "summary": "Глава Краснодарского края Вениамин Кондратьев в ходе встречи с блогерами и журналистами сообщил, что засыпка береговой полосы Анапы песком в новом сезоне не планируется. После крушения танкеров с мазутом в декабре 2024 г",
+          "url": "https://www.kommersant.ru/doc/9226758",
+          "image": "https://im2.kommersant.ru/SocialPics/9226758_49_0_458499053",
+          "publishedAt": "2026-12-29T16:22:08.000Z",
+          "source": "Lenta.ru (резерв)",
+          "categoryId": "travel",
+          "categoryName": "Путешествия",
+          "categorySlug": "travel"
+        },
+        {
+          "id": "travel-1-1798544179000",
           "title": "Посольство РФ в Танзании опровергло данные о росте заболеваемости среди туристов",
           "summary": "Посольство России в Танзании, отвечая на запрос Российского союза туриндустрии (РСТ), не подтвердило информацию о росте заболеваемости среди российских туристов. У диппредставительства нет информации об ухудшении эпидеми",
           "url": "https://www.kommersant.ru/doc/9226487",
-          "image": "https://iv.kommersant.ru/SocialPics/9226487_49_0_1475446205",
+          "image": "https://im2.kommersant.ru/SocialPics/9226487_49_0_377422395",
           "publishedAt": "2026-12-29T11:36:19.000Z",
           "source": "Lenta.ru (резерв)",
           "categoryId": "travel",
@@ -1630,7 +1649,7 @@
           "categorySlug": "travel"
         },
         {
-          "id": "travel-1-1798445584000",
+          "id": "travel-2-1798445584000",
           "title": "РСТ: жалоб от российских туристов на Кубе после удара США не поступало",
           "summary": "Поток организованных российских туристов на Кубу с февраля 2026 года практически равен нулю, сообщили «РИА Новости» в Российском союзе туриндустрии. Причиной стал топливный кризис и проблемы с заправкой авиационным керос",
           "url": "https://www.kommersant.ru/doc/9225524",
@@ -1642,11 +1661,11 @@
           "categorySlug": "travel"
         },
         {
-          "id": "travel-2-1798443727000",
+          "id": "travel-3-1798443727000",
           "title": "РСТ: россияне не обращались к туроператорам из-за непогоды в Анталье",
           "summary": "Российские туристы не обращались к туроператорам из-за непогоды на Анталийском побережье, рассказали в Российском союзе туриндустрии (РСТ). Ранее в соцсетях появились сообщения о том, что в регионе прошли обильные дожди.",
           "url": "https://www.kommersant.ru/doc/9225483",
-          "image": "https://iv.kommersant.ru/SocialPics/9225483_49_0_308445668",
+          "image": "https://im2.kommersant.ru/SocialPics/9225483_49_0_308445668",
           "publishedAt": "2026-12-28T07:42:07.000Z",
           "source": "Lenta.ru (резерв)",
           "categoryId": "travel",
@@ -1654,24 +1673,12 @@
           "categorySlug": "travel"
         },
         {
-          "id": "travel-3-1798432448000",
+          "id": "travel-4-1798432448000",
           "title": "Идущей пешком из Москвы во Владивосток паре осталось пройти 96 км",
           "summary": "Супруги Павел Шабалин и Тамара Погосян, отправившиеся в январе в пешее путешествие из Москвы во Владивосток, преодолели более 9,6 тыс. км. До конечной точки маршрута им осталось около 96 км, сообщили путешественники в св",
           "url": "https://www.kommersant.ru/doc/9225360",
-          "image": "https://iv.kommersant.ru/SocialPics/9225360_49_0_673944029",
+          "image": "https://im2.kommersant.ru/SocialPics/9225360_49_0_673944029",
           "publishedAt": "2026-12-28T04:34:08.000Z",
-          "source": "Lenta.ru (резерв)",
-          "categoryId": "travel",
-          "categoryName": "Путешествия",
-          "categorySlug": "travel"
-        },
-        {
-          "id": "travel-4-1798347377000",
-          "title": "Чемезов: авиакомпании уже скоро получат импортозамещенные МС-21 и SJ-100",
-          "summary": "Российские авиакомпании в скором времени начнут получать новые отечественные лайнеры МС-21 и SJ-100. Об этом в интервью ТАСС сообщил глава госкорпорации «Ростех» Сергей Чемезов.",
-          "url": "https://www.kommersant.ru/doc/9225070",
-          "image": "https://iv.kommersant.ru/SocialPics/9225070_49_0_198212893",
-          "publishedAt": "2026-12-27T04:56:17.000Z",
           "source": "Lenta.ru (резерв)",
           "categoryId": "travel",
           "categoryName": "Путешествия",
@@ -1786,7 +1793,7 @@
       ]
     },
     "svo": {
-      "lastFetchAt": "2026-12-29T21:58:33.553Z",
+      "lastFetchAt": "2026-12-30T02:32:27.881Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1794,97 +1801,97 @@
       "slug": "svo",
       "articles": [
         {
-          "id": "svo-0-1798580117000",
-          "title": "Сотрудница ЗАЭС погибла при атаке БПЛА",
-          "summary": "Беспилотник 26 декабря ударил по пассажирскому автобусу на трассе Р-280 «Новороссия». Погибли три человека, в том числе сотрудница Запорожской атомной электростанции (ЗАЭС).",
-          "url": "https://www.kommersant.ru/doc/9226829",
-          "image": "https://iv.kommersant.ru/SocialPics/9226829_49_0_453563092",
-          "publishedAt": "2026-12-29T21:35:17.000Z",
-          "source": "Коммерсантъ",
-          "categoryId": "svo",
-          "categoryName": "СВО",
-          "categorySlug": "svo"
-        },
-        {
-          "id": "svo-1-1798576136000",
-          "title": "Число пострадавших от удара ВСУ по запорожскому селу Ивановка увеличилось",
+          "id": "svo-0-1798596580000",
+          "title": "ВСУ атаковали дронами эвакуировавшихся из Константиновки мирных жителей",
           "summary": "",
-          "url": "https://ria.ru/20261229/postradavshie-2142338375.html",
-          "image": "https://cdnn21.imgria.ru/images/153268/28/1532682869_0:256:2801:1832_650x0_80_0_0_a232834bf39e75241d614e7962e8096f.jpg",
-          "publishedAt": "2026-12-29T20:28:56.000Z",
+          "url": "https://ria.ru/20261230/vsu-2142357174.html",
+          "image": "https://cdnn21.imgria.ru/images/sharing/article/2142357174.jpg?21399023601798596582",
+          "publishedAt": "2026-12-30T02:09:40.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-2-1798575712000",
-          "title": "В ДНР за сутки пять человек пострадали при атаках украинских БПЛА",
+          "id": "svo-1-1798596518000",
+          "title": "Боец рассказал, где боевики ВСУ прятались в Лимане",
           "summary": "",
-          "url": "https://ria.ru/20261229/dnr-2142337600.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0a/06/2122501763_0:114:3072:1842_650x0_80_0_0_f12dd20c75717e11c24fe4e65885775a.jpg",
-          "publishedAt": "2026-12-29T20:21:52.000Z",
+          "url": "https://ria.ru/20261230/spetsoperatsiya-2142357035.html",
+          "image": "https://cdnn21.imgria.ru/images/sharing/article/2142357035.jpg?21399089601798596519",
+          "publishedAt": "2026-12-30T02:08:38.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-3-1798574940000",
-          "title": "ВСУ ударили по гражданскому автобусу в российском регионе. Есть погибшие и пострадавшие",
-          "summary": "",
-          "url": "https://lenta.ru/news/2026/12/29/long-nalet/",
-          "image": "https://icdn.lenta.ru/images/2026/12/29/23/20261229230648352/pic_71357a342986fd7ff92579db40a1d6c9.jpg",
-          "publishedAt": "2026-12-29T20:09:00.000Z",
-          "source": "Lenta.ru",
+          "id": "svo-2-1798596360000",
+          "title": "Российские военные уничтожили около ста пунктов управления беспилотниками ВСУ",
+          "summary": "Группировки войск \"Север\", \"Запад\", \"Южная\" и \"Восток\" в течение суток уничтожили 97 пунктов управления беспилотной авиацией ВСУ, заявили российские военные в среду.\"Вскрыты и уничтожены 33 пункта управления БПЛА, квадро",
+          "url": "https://www.interfax.ru/russia/1139708",
+          "image": "https://www.interfax.ru/aspimg/1139708.jpg",
+          "publishedAt": "2026-12-30T02:06:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-4-1798574797000",
-          "title": "ВСУ за три дня нанесли 17 ударов по объектам теплоснабжения Энергодара",
+          "id": "svo-3-1798595914000",
+          "title": "ПВО отражает атаку ВСУ на Севастополь, сбиты уже 15 БПЛА",
           "summary": "",
-          "url": "https://ria.ru/20261229/vsu-2142336497.html",
-          "image": "https://cdnn21.imgria.ru/images/07e9/02/0c/1998891171_219:310:3200:1987_650x0_80_0_0_007ce7ef54d511c67083dae9390f785b.jpg",
-          "publishedAt": "2026-12-29T20:06:37.000Z",
+          "url": "https://ria.ru/20261230/ataka-2142356273.html",
+          "image": "https://cdnn21.imgria.ru/images/07e9/02/1c/2002257952_0:0:3072:1728_650x0_80_0_0_8b4addbf505c93355139bd1009cd2bff.jpg",
+          "publishedAt": "2026-12-30T01:58:34.000Z",
           "source": "РИА Новости",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-5-1798572940000",
-          "title": "Axios: США согласовали план ударов по Кубе весной 2026 года",
-          "summary": "Руководство США согласовало удары по объектам Кубы, связанным с производством БПЛА, еще весной 2026 года. Об этом сообщил Axios со ссылкой на источники, знакомые с ходом обсуждений в американской администрации.",
-          "url": "https://www.kommersant.ru/doc/9226820",
-          "image": "https://iv.kommersant.ru/SocialPics/9226820_49_0_1063624963",
-          "publishedAt": "2026-12-29T19:35:40.000Z",
-          "source": "Коммерсантъ",
+          "id": "svo-4-1798595760000",
+          "title": "Над Севастополем сбиты 15 беспилотников",
+          "summary": "Глава Севастополя Михаил Развожаев сообщил, что над территорией города, предварительно, сбиты 15 беспилотников.\"По предварительной информации уже сбито 15 БПЛА\", - написал губернатор в своем канале в Мах.",
+          "url": "https://www.interfax.ru/russia/1139707",
+          "image": "https://www.interfax.ru/aspimg/1139707.jpg",
+          "publishedAt": "2026-12-30T01:56:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-6-1798571910000",
-          "title": "Балицкий сообщил о двух погибших при ударе ВСУ по автобусу",
-          "summary": "Два человека погибли, еще 12 получили ранения в результате атаки беспилотников ВСУ на село Ивановка Каменско-Днепровского муниципального округа Запорожской области.",
-          "url": "https://www.rbc.ru/rbcfreenews/6b3406dfb4fdd831c4ae1217",
-          "image": "https://s0.rbk.ru/v6_top_pics/media/img/6/02/587985737887026.png",
-          "publishedAt": "2026-12-29T19:18:30.000Z",
-          "source": "РБК",
+          "id": "svo-5-1798594080000",
+          "title": "Пять беспилотников сбиты в Севастополе",
+          "summary": "Губернатор Севастополя Михаил Развожаев сообщил, что в Гагаринском районе и в районе Северной стороны города, предварительно, ликвидированы пять БПЛА.\"По предварительной информации сбито пять БПЛА в Гагаринском районе и ",
+          "url": "https://www.interfax.ru/russia/1139705",
+          "image": "https://www.interfax.ru/aspimg/1139705.jpg",
+          "publishedAt": "2026-12-30T01:28:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
         },
         {
-          "id": "svo-7-1798571870000",
-          "title": "В Донецке мужчина пострадал при атаке украинского беспилотника",
+          "id": "svo-6-1798594008000",
+          "title": "ПВО отражает атаку ВСУ в Севастополе",
           "summary": "",
-          "url": "https://ria.ru/20261229/donetsk-2142330579.html",
-          "image": "https://cdnn21.imgria.ru/images/07ea/0a/06/2122500908_0:132:3148:1903_650x0_80_0_0_b9c73fa01af786a8153c5682a9adb533.jpg",
-          "publishedAt": "2026-12-29T19:17:50.000Z",
+          "url": "https://ria.ru/20261230/ataka-2142355573.html",
+          "image": "https://cdnn21.imgria.ru/images/07ea/0c/1c/2141967564_0:53:3072:1781_650x0_80_0_0_9dcaac71fefa0d642842ea818febf319.jpg",
+          "publishedAt": "2026-12-30T01:26:48.000Z",
           "source": "РИА Новости",
+          "categoryId": "svo",
+          "categoryName": "СВО",
+          "categorySlug": "svo"
+        },
+        {
+          "id": "svo-7-1798592340000",
+          "title": "Силы ПВО отражают атаку БПЛА на Новороссийск",
+          "summary": "Глава Новороссийска Андрей Кравченко предупредил горожан об отражении атаки беспилотников на город.\"В Новороссийске идёт отражение атаки БПЛА.",
+          "url": "https://www.interfax.ru/russia/1139703",
+          "image": "https://www.interfax.ru/aspimg/1139703.jpg",
+          "publishedAt": "2026-12-30T00:59:00.000Z",
+          "source": "Интерфакс",
           "categoryId": "svo",
           "categoryName": "СВО",
           "categorySlug": "svo"
@@ -1892,7 +1899,7 @@
       ]
     },
     "security-services": {
-      "lastFetchAt": "2026-12-29T21:58:46.305Z",
+      "lastFetchAt": "2026-12-30T02:36:37.895Z",
       "intervalHours": 2,
       "source": "РИА, Lenta, Интерфакс, Коммерсантъ",
       "siteUrl": "https://ria.ru",
@@ -1940,7 +1947,7 @@
           "title": "Финляндия закупит антидроновые радары на €80 млн",
           "summary": "Минобороны Финляндии одобрило закупку радиолокационной системы для противодействия беспилотникам. Стоимость контракта составит около €80 млн без учета НДС, сообщает финская общественная телерадиокомпания Yle со ссылкой н",
           "url": "https://www.kommersant.ru/doc/9226434",
-          "image": "https://iv.kommersant.ru/SocialPics/9226434_49_0_2099699012",
+          "image": "https://im2.kommersant.ru/SocialPics/9226434_49_0_1552185139",
           "publishedAt": "2026-12-29T10:37:48.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
@@ -1952,7 +1959,7 @@
           "title": "В Москве главу IT-компании заподозрили в сборе сведений для украинских спецслужб",
           "summary": "Сотрудники ФСБ задержали в Москве гражданина России 1981 года рождения. Его подозревают в передаче Службе безопасности Украины (СБУ) сведений о сотрудниках органов безопасности, Минобороны и их семей, сообщил Центр общес",
           "url": "https://www.kommersant.ru/doc/9226168",
-          "image": "https://iv.kommersant.ru/SocialPics/9226168_49_0_2010355674",
+          "image": "https://im2.kommersant.ru/SocialPics/9226168_49_0_875580846",
           "publishedAt": "2026-12-29T06:56:56.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
@@ -1964,7 +1971,7 @@
           "title": "На границе Румынии с Украиной дважды объявили воздушную тревогу",
           "summary": "В ночь на 29 декабря Румыния подняла в воздух два истребителя F-16 после обнаружения двух воздушных целей вблизи границы с Украиной. Об этом сообщило Минобороны страны, передает газета Adevrul.",
           "url": "https://www.kommersant.ru/doc/9226161",
-          "image": "https://iv.kommersant.ru/SocialPics/9226161_49_0_1876657135",
+          "image": "https://im2.kommersant.ru/SocialPics/9226161_49_0_1628946692",
           "publishedAt": "2026-12-29T06:46:25.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
@@ -1988,7 +1995,7 @@
           "title": "Минобороны России сообщило об ударе по инфраструктуре порта Килия",
           "summary": "Российские вооруженные силы поразили объекты инфраструктуры порта Килия Одесской области, сообщило Минобороны России. По его данным, в порту хранились грузы военного назначения.",
           "url": "https://www.kommersant.ru/doc/9226087",
-          "image": "https://iv.kommersant.ru/SocialPics/9226087_49_0_1059579888",
+          "image": "https://im2.kommersant.ru/SocialPics/9226087_49_0_812836577",
           "publishedAt": "2026-12-29T05:13:20.000Z",
           "source": "Коммерсантъ",
           "categoryId": "security-services",
